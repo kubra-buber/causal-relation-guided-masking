@@ -1,0 +1,57 @@
+# Final Project Assessment (Stages 1–10 Synthesis)
+
+**Project:** Causal-Relation-Guided Masking for Intermediate Pre-training  
+**Dataset & Encoder:** MAVEN-ERE v1.0 (`2,622` train / `291` internal_dev / `710` held_out_eval documents), `distilroberta-base`  
+**Scope:** Cumulative scientific synthesis across all ten stages (`Stages 1–10`) culminating in the locked 84-checkpoint `held_out_eval` test.
+
+---
+
+## 1. End-to-End Scientific Arc (Stages 1–10)
+
+| Stage | Focus | Decisive Empirical Finding |
+|---|---|---|
+| **Stage 1** | Data provenance, leakage-safe splitting, alignment, windowing & feasibility | `L=512, O=0%` covers `98.31%` of train causal edges (`vs 85.50%` at `L=256`). Only `8.47%` of subwords are event triggers and `4.19%` are causal triggers; naive `50%` event-cap policies caused `M2` and `M3` to select identical event positions in `90.13%` of windows. |
+| **Stage 2** | Shared event-budget (`25%` cap) exact-DP masking & audit (`M1–M4`) | Exact-DP shared event quota (`E ≤ R`) reduced `M2`/`M3` identical-window collapse from `90.13%` to `9.32%`, enforced exact event-token (`24.86%`) and shared non-event target parity across `M2–M4`, raised `M3` causal target share by `+65%` (`20.23%` vs `12.29%` in `M2`), and verified `0 / 44,820` violations. |
+| **Stage 3** | Leakage-safe downstream pair dataset, event-level evaluation & sanity baselines | Established extreme class imbalance (`2.46%` positive mention pairs, `39.7:1` neg:pos), event-level `mean_logit` aggregation, end-to-end vs candidate-restricted separation, and non-neural baseline (`16.21%` dev F1). |
+| **Stage 4** | Minimal `concat_h256` classifier & `M0` baseline (`seed=42`) | Verified `M0` (`33.07%` frozen / `36.13%` fine-tuned dev F1) and locked downstream training protocol (`pos_weight=10.0`, FP16 AMP, dev checkpoint + threshold selection). |
+| **Stage 5** | Matched 500-update intermediate MLM (`M1–M4`, `seed=42`) | `694,507` matched targets per run, `0` skips, bit-exact `0.0` MLM→downstream encoder transfer; fixed-dev MLM loss dropped `2.0466 → 1.52–1.55`, causal accuracy rose `52.4% → 59.6–60.0%`. |
+| **Stage 6** | Single-seed downstream comparison (`M0–M4`, `seed=42`) | No clear downstream advantage for `M3` over `M2` (`+0.07 pp` FT F1, `95% CI [-0.40, +0.53]`) or `M4` (`-0.02 pp`, `[-0.47, +0.46]`), and identical participant-matched edge AP (`53.20% / 53.25% / 53.41%`). |
+| **Stage 7** | Independent implementation audit, representation geometry & probes | Confirmed `0` implementation or transfer bugs (`max |Δhidden| = 0.0`). Revealed `M3` vs `M2` Layer-6 representations were `99.93%` cosine similar (`3.84%` rel-L2), fine-tuning moved representations `95.67%` rel-L2 (`25×` larger), `M3` saturated `40.35%` of causal positions on `100%` of exposures, and linear probes A–C were flat across `M2–M4`. |
+| **Stage 8A** | Reduced downstream supervision (`10%`, `25%`) & readout ablation (`relational_h128`) | Low-resource regimes detected genuine `M1-M0` and `M2-M1` gains yet zero `M3` separation. Parameter-matched `relational_h128` boosted **all** encoders uniformly (`+1.2–1.9 pp` AP) with negative `M3` interactions. |
+| **Stage 8B** | Actual causal-pair independent-set masking (`M5`) vs matched shuffled-edge control (`M6`) | Diagnosed `M3` co-masking `55.13%` of true edges. `M5` cut co-masked edges to `3.87%` and raised post-corruption causal partner visibility to `92.89%` (`vs 66.89%` in `M6`, `38.91%` in `M3`), improving causal MLM accuracy (`61.24%` vs `59.29%` `M6`), yet still gave no consistent downstream gain on `relational_h128` (`M5-M6 = -0.28 pp` F1). |
+| **Stage 9A** | Longer MLM scaling (`500 → 1,500 → 3,000` updates, `M1–M6`, `seed=42`) | `6×` longer MLM (`32.09` passes) doubled parameter movement from `M0` (`2.5%` rel-L2) and improved MLM loss, yet produced negative `3,000-vs-500` causal interactions and caused `M3` frozen AP saturation/degradation (`-0.86 pp` vs `M2`, `p = 0.005`). Proximity-matched partner sensitivity showed `M5 - M6 = +0.00009` CE (`p = 0.971`). |
+| **Stage 9B** | Multi-seed confirmation (`M0–M6` × `seeds 42, 137, 2026`, `500` updates, `internal_dev`) | Replicated the null causal-masking result across 3 full training seeds (`M3-M2 = -0.05 pp`, `M3-M4 = +0.06 pp`, `M5-M6 = -0.03 pp` F1; `M5-M6 = +0.27 pp` AP, `p = 0.165`) while confirming reproducible `M5` causal MLM accuracy gains and frozen `M2-M1` AP gains (`+0.42 pp`, `p = 0.005`). Locked the 84-checkpoint Stage 10 protocol. |
+| **Stage 10** | Locked held-out evaluation (`held_out_eval`, `710` docs, `84` checkpoints) | Confirmed zero causal-masking advantage on untouched held-out data (`finetuned relational_h128`: `M3-M2 = -0.29 pp` F1 / `-0.12 pp` AP; `M3-M4 = -0.46 pp` F1 / `-0.01 pp` AP; `M5-M2 = -0.04 pp` F1 / `-0.01 pp` AP; `M5-M6 = -0.15 pp` F1 / `-0.07 pp` AP; all `p_Holm ≥ 0.072`). Confirmed frozen `M1-M0` (`+0.96 pp` AP) and `M2-M1` (`+0.21 pp` AP) gains and `relational_h128` readout gains (`+1.19 pp` F1 / `+1.22 pp` AP). |
+
+---
+
+## 2. Reassessment of Competing Explanations
+
+The ten-stage investigation systematically evaluated six competing explanations for why causal-relation-guided masking fails to outperform generic event masking and matched controls. We distinguish carefully between explanations that have been **formally ruled out** by direct verification, explanations **substantially weakened** by controlled empirical ablations, and explanations that **remain the most plausible surviving account** within this experimental regime.
+
+### 1. Implementation, Alignment, or Weight-Transfer Errors — **Formally Ruled Out**
+- **Evidence:** Independent Stage 7 code audit, `0` parsing/alignment/label errors across all splits, `0` masking budget/span/leakage violations across every Stage 2, 5, 8B, 9A, and 9B run, `100%` SHA-256 verification of all `18` MLM and `84` downstream checkpoints, bit-exact `0.0` MLM→downstream hidden-state transfer difference, `0.0` repeat-inference logit difference across `419,552` held-out pairs, and `91` passing unit/integration tests.
+
+### 2. Insufficient Intermediate MLM Training Budget — **Strongly Weakened (Within This Corpus/Model)**
+- **Evidence:** Stage 9A extended matched MLM training `6×` from `500` (`5.35` passes) to `3,000` updates (`32.09` passes), doubling encoder parameter drift (`1.17% → 2.52%` rel-L2) and steadily reducing fixed-dev MLM loss. Instead of unlocking a causal advantage, longer training yielded negative `3,000-vs-500` interactions for both `M3` and `M5` and induced measurable exposure saturation/frozen degradation in `M3` (`-0.86 pp` AP vs `M2`, `p = 0.005`).
+- **Scope nuance:** This weakens insufficient-steps within the `2,622`-document MAVEN-ERE training corpus; it does **not** formally rule out that a vastly larger external corpus (orders of magnitude more documents with causal annotations) could behave differently.
+
+### 3. Downstream Fine-Tuning Overwhelming Encoder Differences — **Weakened as the Sole Cause (Partially Relevant for General MLM, Not for Causal Specificity)**
+- **Evidence:** Stage 7 showed fine-tuning shifts Layer-6 representations by `95.67%` rel-L2 (`25×` larger than pre-FT `M3 vs M2`), and Stage 10 confirms that fine-tuning *does* erase the frozen gains of general intermediate MLM (`M1 - M0`: `+0.96 pp` frozen AP $\to$ `-0.14 pp` fine-tuned AP) and generic event masking (`M2 - M1`: `+0.21 pp` frozen AP $\to$ `+0.06 pp` fine-tuned AP).
+- **Why it does NOT explain the null causal-guidance effect:** Even **before** fine-tuning—in Stage 7/9B Layer-6 linear probes (Probes A, B, C), in Stage 8A `10%` and `25%` low-supervision regimes, and in Stage 10 frozen `relational_h128` and `concat_h256` probes—neither `M3` nor `M5` outperforms `M2`, `M4`, or `M6` in threshold-free AP (`|ΔAP| ≤ 0.08 pp`, all `p_Holm ≥ 0.348`). Thus, fine-tuning does not mask a latent causal-guidance advantage that existed in the frozen representations; no such frozen advantage was created in the first place.
+
+### 4. Limited Downstream Readout Capacity — **Weakened / Refuted for Concatenation Bottleneck**
+- **Evidence:** Replacing `[h_A; h_B]` (`concat_h256`) with explicit pairwise interaction features `[h_A; h_B; h_A - h_B; h_A * h_B]` (`relational_h128`, parameter-matched) delivered large, consistent gains across every encoder on both `internal_dev` (`+1.2–1.9 pp` AP) and `held_out_eval` (`+1.19 pp` fine-tuned F1 / `+1.22 pp` AP). However, the gain was uniform across `M0–M6` with zero differential benefit for `M3` or `M5` (and `relational_h256` with `2×` parameters added no further fine-tuned gain).
+
+### 5. Co-Masking of Causal Endpoints (`M3` Design Flaw) — **Weakened as Sufficient Within Pure MLM**
+- **Evidence:** Stage 8B proved that unary participant masking (`M3`) genuinely suffered severe co-masking (`55.13%` of true causal edges had both endpoints masked). However, `M5` cleanly fixed this problem—reducing co-masked edges to `3.87%` and raising post-corruption causal partner visibility to `92.89%` (`+54 pp` over `M3`, `+26 pp` over `M6`)—and improved causal-trigger MLM accuracy reproducibly across 3 seeds, yet still failed to improve downstream ECI over `M6` or `M2` on both `internal_dev` and `held_out_eval` (`M5 - M6 = -0.15 pp` F1 / `-0.07 pp` AP).
+
+### 6. Mismatch Between Token-Level MLM and Pairwise Directed Relational Causality — **Primary Surviving Scientific Explanation**
+- **Evidence:** Standard MLM optimizes unary masked-token lexical prediction $P(x_i \mid x_{\setminus M})$ over the `50,265`-token vocabulary. Predicting the surface word of an event trigger (e.g., *died*, *damage*, *evacuated*)—even when its causal partner trigger remains visible in context—can largely be solved from local syntactic collocations, domain vocabulary, and event-type semantics shared by **all** event triggers (`M2`). It neither penalizes false causal links between co-occurring causal participants (`Group 2` negatives, where `M3` and `M5` fail to improve participant-matched AP: `52.73%` and `52.69%` vs `M2 = 53.19%` and `M6 = 53.17%`) nor teaches asymmetric cause-vs-effect directionality (`M0` achieves the highest directional ranking accuracy `93.82%`).
+- **Epistemic caution:** While objective mismatch is the most coherent surviving explanation consistent with Stages 1–10, negative results under pure MLM masking do **not** mathematically prove that every conceivable causal masking variant or encoder family must fail, nor do they guarantee that an auxiliary relational objective will automatically beat supervised fine-tuning without direct empirical testing.
+
+---
+
+## 3. Overall Scientific Conclusion
+
+Under matched data (`MAVEN-ERE v1.0`), matched `15%` MLM budgets, matched `25%` event-target quotas, and `distilroberta-base`, **causal-relation-guided masking (`M3` and `M5`) does not improve downstream event causality identification over generic event-trigger masking (`M2`) or matched shuffled controls (`M4`, `M6`)**. Generic domain-adaptive and event-aware intermediate MLM genuinely strengthen **frozen** encoder representations (`+0.96` to `+1.21 pp` held-out AP over `M0`, with `+0.14` to `+0.21 pp` AP from `M2` over `M1`), and explicit relational readout features (`relational_h128`) deliver substantial held-out improvements (`+1.19 pp` F1 / `+1.22 pp` AP) across all encoders—demonstrating that downstream relational architecture and supervised adaptation matter far more for event causality identification in this regime than prioritizing which event triggers are masked during pure MLM.

@@ -1,0 +1,303 @@
+{
+  "num_entries_checked": 27,
+  "all_verified": true,
+  "entries": [
+    {
+      "condition": "M0",
+      "seed": 42,
+      "source_stage": "base",
+      "checkpoint": "distilroberta-base",
+      "encoder_state_sha256": "5118a4661603ce130a813e9159491a6c56d927fbf60e6f32bdc6e282ee294dae",
+      "expected_sha256": null,
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M0",
+      "seed": 137,
+      "source_stage": "base",
+      "checkpoint": "distilroberta-base",
+      "encoder_state_sha256": "5118a4661603ce130a813e9159491a6c56d927fbf60e6f32bdc6e282ee294dae",
+      "expected_sha256": null,
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M0",
+      "seed": 2026,
+      "source_stage": "base",
+      "checkpoint": "distilroberta-base",
+      "encoder_state_sha256": "5118a4661603ce130a813e9159491a6c56d927fbf60e6f32bdc6e282ee294dae",
+      "expected_sha256": null,
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M2-S11",
+      "seed": 42,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M2/seed42",
+      "encoder_state_sha256": "99f44fb2e4bceb795e0de49460c224226ae89df41ffbe2260b9e0025d8d6b384",
+      "expected_sha256": "99f44fb2e4bceb795e0de49460c224226ae89df41ffbe2260b9e0025d8d6b384",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M2-S11",
+      "seed": 137,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M2/seed137",
+      "encoder_state_sha256": "97bfd31992bfee1e375e9fac62c88147360ee748d54d7952e6ed009e9df3ac5b",
+      "expected_sha256": "97bfd31992bfee1e375e9fac62c88147360ee748d54d7952e6ed009e9df3ac5b",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M2-S11",
+      "seed": 2026,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M2/seed2026",
+      "encoder_state_sha256": "da4bf06e6f5bfa07a0ff4c6621a19c7e076386138498201c8673d696b789a610",
+      "expected_sha256": "da4bf06e6f5bfa07a0ff4c6621a19c7e076386138498201c8673d696b789a610",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M7",
+      "seed": 42,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M7/seed42",
+      "encoder_state_sha256": "be0fa920d23330a0572357157d38d6c616542a27743f2fd4f62e111cedbf5f4b",
+      "expected_sha256": "be0fa920d23330a0572357157d38d6c616542a27743f2fd4f62e111cedbf5f4b",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M7",
+      "seed": 137,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M7/seed137",
+      "encoder_state_sha256": "24535f68ecef0155dcfdae855ffea85431b2cae102d25882ad0b95fb7b035a0c",
+      "expected_sha256": "24535f68ecef0155dcfdae855ffea85431b2cae102d25882ad0b95fb7b035a0c",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M7",
+      "seed": 2026,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M7/seed2026",
+      "encoder_state_sha256": "725a39896bc3bd0ce932f6cacfd1a4cc87a6992452a242cce22d1d5f18858880",
+      "expected_sha256": "725a39896bc3bd0ce932f6cacfd1a4cc87a6992452a242cce22d1d5f18858880",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M8",
+      "seed": 42,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M8/seed42",
+      "encoder_state_sha256": "03ffd70e43c46fbe00a153c9ca3e2cda9af640324c3419a9ebfde934bf20d3f0",
+      "expected_sha256": "03ffd70e43c46fbe00a153c9ca3e2cda9af640324c3419a9ebfde934bf20d3f0",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M8",
+      "seed": 137,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M8/seed137",
+      "encoder_state_sha256": "b14e8c57bd487bd420c0218e42aa8a71545096c224e016b96706470026f2c09d",
+      "expected_sha256": "b14e8c57bd487bd420c0218e42aa8a71545096c224e016b96706470026f2c09d",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M8",
+      "seed": 2026,
+      "source_stage": "stage11",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage11/mlm/M8/seed2026",
+      "encoder_state_sha256": "9e9f389005a2c87c5fc3146b3eb2a6f8c849b3ca96d772015aed2a0d1069de42",
+      "expected_sha256": "9e9f389005a2c87c5fc3146b3eb2a6f8c849b3ca96d772015aed2a0d1069de42",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M2-S9B",
+      "seed": 42,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage5/M2/seed42",
+      "encoder_state_sha256": "d951b4e78f1ced65e5206ffbde365d1963a3f459ebfb345d72df986b32ac66d1",
+      "expected_sha256": "d951b4e78f1ced65e5206ffbde365d1963a3f459ebfb345d72df986b32ac66d1",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M2-S9B",
+      "seed": 137,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M2/seed137",
+      "encoder_state_sha256": "cd3b2bdb7abf1d7971f749d9f49fa0dda6379b9905a0c98c0eeac407dbbf4fc7",
+      "expected_sha256": "cd3b2bdb7abf1d7971f749d9f49fa0dda6379b9905a0c98c0eeac407dbbf4fc7",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M2-S9B",
+      "seed": 2026,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M2/seed2026",
+      "encoder_state_sha256": "9e6febf52cf3beb3d5f8490d21dd4b315dbf4110d3fc1089f975d2b9f749d69e",
+      "expected_sha256": "9e6febf52cf3beb3d5f8490d21dd4b315dbf4110d3fc1089f975d2b9f749d69e",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M3",
+      "seed": 42,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage5/M3/seed42",
+      "encoder_state_sha256": "40f1dd47f66b8398001165eca5d5dd2388a28dc33c7c9abfa8e33ee9d959eba3",
+      "expected_sha256": "40f1dd47f66b8398001165eca5d5dd2388a28dc33c7c9abfa8e33ee9d959eba3",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M3",
+      "seed": 137,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M3/seed137",
+      "encoder_state_sha256": "e880f62f22313a353aaccc8ad98694cfbe3561a745955038c585793c2b948703",
+      "expected_sha256": "e880f62f22313a353aaccc8ad98694cfbe3561a745955038c585793c2b948703",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M3",
+      "seed": 2026,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M3/seed2026",
+      "encoder_state_sha256": "8519636f629604c41ca84aabb53024dd52f6de817b6b39006f6ae69e8667391c",
+      "expected_sha256": "8519636f629604c41ca84aabb53024dd52f6de817b6b39006f6ae69e8667391c",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M4",
+      "seed": 42,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage5/M4/seed42",
+      "encoder_state_sha256": "f111dde99f6ea36c110471e06fc97309720cb4a6a01917a1f1f1c7224926909a",
+      "expected_sha256": "f111dde99f6ea36c110471e06fc97309720cb4a6a01917a1f1f1c7224926909a",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M4",
+      "seed": 137,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M4/seed137",
+      "encoder_state_sha256": "bfe65df70f161851031fd2e31add709e5f634017f2575f5585688fdeb9ab0e92",
+      "expected_sha256": "bfe65df70f161851031fd2e31add709e5f634017f2575f5585688fdeb9ab0e92",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M4",
+      "seed": 2026,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M4/seed2026",
+      "encoder_state_sha256": "fe829350b2332786e5b7bedef5b9b1ae32008010d2950cb0e8c94928e1c78788",
+      "expected_sha256": "fe829350b2332786e5b7bedef5b9b1ae32008010d2950cb0e8c94928e1c78788",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M5",
+      "seed": 42,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage8b/mlm/M5/seed42",
+      "encoder_state_sha256": "4c01b9381a32a7d7ac0efc96adeba5a208b0e977f79fdd2db0556ab07288fd81",
+      "expected_sha256": "4c01b9381a32a7d7ac0efc96adeba5a208b0e977f79fdd2db0556ab07288fd81",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M5",
+      "seed": 137,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M5/seed137",
+      "encoder_state_sha256": "c89fc903922325a011c2f4a6732f5b015d66b3831bf002dd02460a669eaddd20",
+      "expected_sha256": "c89fc903922325a011c2f4a6732f5b015d66b3831bf002dd02460a669eaddd20",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M5",
+      "seed": 2026,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M5/seed2026",
+      "encoder_state_sha256": "ceac3c9f047d04d32271008d4570332638029040d77aca4f45a7f578048d332d",
+      "expected_sha256": "ceac3c9f047d04d32271008d4570332638029040d77aca4f45a7f578048d332d",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M6",
+      "seed": 42,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage8b/mlm/M6/seed42",
+      "encoder_state_sha256": "a81b313b7e2b1bfeec93249b617f13d211e8dd7205508963793c54e77a0bc7c8",
+      "expected_sha256": "a81b313b7e2b1bfeec93249b617f13d211e8dd7205508963793c54e77a0bc7c8",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M6",
+      "seed": 137,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M6/seed137",
+      "encoder_state_sha256": "a05484068c309b7d99e9c58a8fcc67747a05462c3cd6fb27bfd7997e2cd4b845",
+      "expected_sha256": "a05484068c309b7d99e9c58a8fcc67747a05462c3cd6fb27bfd7997e2cd4b845",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    },
+    {
+      "condition": "M6",
+      "seed": 2026,
+      "source_stage": "stage9b",
+      "checkpoint": "/home/kubra/cmpe586/checkpoints/stage9b/mlm/M6/seed2026",
+      "encoder_state_sha256": "fd997cdbf49d8d80d6687669a36282aabc76093adf3223a3efbef68bef97a8d5",
+      "expected_sha256": "fd997cdbf49d8d80d6687669a36282aabc76093adf3223a3efbef68bef97a8d5",
+      "sha256_match": true,
+      "aux_head_keys_found": 0,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-12-18T10:25:44.129652+00:00",
+  "stage": "12",
+  "maven_held_out_eval_accessed": false,
+  "total_fold_runs": 270,
+  "total_pooled_seed_runs": 54,
+  "all_frozen_encoders_immutable": true,
+  "all_paired_init_pair_head_identical": true,
+  "all_test_fold_candidate_counts_identical": true,
+  "total_nonfinite_amp_skips": 0,
+  "total_train_eval_wall_seconds": 1786.93,
+  "all_fairness_invariants_passed": true
+}

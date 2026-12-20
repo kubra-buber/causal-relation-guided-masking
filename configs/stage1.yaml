@@ -1,0 +1,43 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 1
+
+dataset:
+  name: MAVEN-ERE
+  version: "1.0"
+  official_repo: "https://github.com/THU-KEG/MAVEN-ERE"
+  official_paper: "https://aclanthology.org/2022.emnlp-main.60/"
+  raw_dir: "data/raw/maven_ere"
+  processed_dir: "data/processed"
+  splits_dir: "data/splits"
+  causal_relation_types:
+    - CAUSE
+    - PRECONDITION
+
+splits:
+  seed: 42
+  train_fraction: 0.90
+  # Official train.jsonl -> 90% train, 10% internal_dev
+  # Official valid.jsonl -> held_out_eval (reserved; never used for design tuning)
+  # Official test.jsonl -> excluded (unlabeled)
+
+tokenizer:
+  model_name: "distilroberta-base"
+  use_fast: true
+  add_prefix_space: true
+
+windowing:
+  max_lengths: [128, 256, 512]
+  overlap_fractions: [0.0, 0.25]
+
+masking_audit:
+  mlm_rate: 0.15
+  causal_allocations: [0.25, 0.50, 0.75]
+  # Rounding convention: round(mlm_rate * num_eligible_tokens), using standard
+  # half-to-even or floor/round — explicitly implemented as round_half_up (int(x + 0.5))
+  # with minimum 0 (and at most num_eligible_tokens), documented everywhere.
+  rounding: "round_half_up"
+
+outputs:
+  report_dir: "reports/stage1"
+  figures_dir: "reports/stage1/figures"

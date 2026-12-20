@@ -1,0 +1,2860 @@
+[
+  {
+    "source": "real_maven_ere_train_split",
+    "seed": 42,
+    "exposure_id": 0,
+    "category": "strong_causal_contrast",
+    "description": "Readable single-window document where M2, M3, and M4 select the exact same event quota E and identical non-event background tokens, while M3 concentrates heavily on true causal triggers compared to M2 (generic event) and M4 (shuffled event control).",
+    "doc_id": "01146e5a8b99d4415166a9ac5f1e72be",
+    "title": "Empezar desde Cero Tour 2008",
+    "window_id": "01146e5a8b99d4415166a9ac5f1e72be__L512_O00_W000",
+    "seq_len": 184,
+    "num_eligible_tokens": 182,
+    "original_text": " The Empezar Desde Cero World Tour is the fourth concert tour of Mexican music group RBD . It kicked off on February 15 , 2008 in Hidalgo , United States to support their November 2007 studio album , `` Empezar Desde Cero '' ( 2007 ) . The group embarked on a 39 city tour that will take them through the USA , Mexico , Central America , South America , as well as Europe . RBD embarked on a five show tour throughout Slovenia , Romania and Serbia , selling out 3/5 with over 40,500 tickets and a gross of over 1.9 million . The Boxscore sales can be viewed on Billboard.com issue 25 October 2008 . In this tour they also broke a record in Brazil 's capital , Brasília in April at the Esplanada dos Ministérios . This is a continuation of the group 's Tour Celestial .",
+    "event_triggers": [
+      {
+        "mention_id": "41802a5301e8cabf9bf217ada9613b1a",
+        "event_id": "EVENT_90ca2c441bf8a9ae7c6d069087a5647e",
+        "trigger_word": "Tour",
+        "window_subword_span": [
+          10,
+          11
+        ],
+        "tokens": [
+          "ĠTour"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "5cde09d2d3d3ae6f59ec72ed4533500a",
+        "event_id": "EVENT_32ad90a43d67d1eaffd4e210a2c0efe6",
+        "trigger_word": "concert",
+        "window_subword_span": [
+          14,
+          15
+        ],
+        "tokens": [
+          "Ġconcert"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "8f9c89e969b5374e41ce865e34c6c24c",
+        "event_id": "EVENT_90ca2c441bf8a9ae7c6d069087a5647e",
+        "trigger_word": "tour",
+        "window_subword_span": [
+          15,
+          16
+        ],
+        "tokens": [
+          "Ġtour"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "e4d7d729330be7305ea4bb7f63ee0f1e",
+        "event_id": "EVENT_c4bbdd0a0ecd8964797bc8c2e16260a6",
+        "trigger_word": "kicked off",
+        "window_subword_span": [
+          24,
+          26
+        ],
+        "tokens": [
+          "Ġkicked",
+          "Ġoff"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "0e8f695e61e206dbfc7b913332604e83",
+        "event_id": "EVENT_3863a3de9bc0ce2a34a3f43c3aacd9aa",
+        "trigger_word": "support",
+        "window_subword_span": [
+          39,
+          40
+        ],
+        "tokens": [
+          "Ġsupport"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "8ed095b28adbb17f636b6212b7b754a1",
+        "event_id": "EVENT_08d1052da822630ae00ea5f57039b89d",
+        "trigger_word": "embarked",
+        "window_subword_span": [
+          61,
+          62
+        ],
+        "tokens": [
+          "Ġembarked"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "9d5bf6225dc43a1dad906622556a9dee",
+        "event_id": "EVENT_90ca2c441bf8a9ae7c6d069087a5647e",
+        "trigger_word": "tour",
+        "window_subword_span": [
+          66,
+          67
+        ],
+        "tokens": [
+          "Ġtour"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "525b450f928abd24de3490702e4132ce",
+        "event_id": "EVENT_001347722345f6583684b1c21b76ba1d",
+        "trigger_word": "take",
+        "window_subword_span": [
+          69,
+          70
+        ],
+        "tokens": [
+          "Ġtake"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "2c8d69994388e4e53cebd1b1d8917771",
+        "event_id": "EVENT_ea9772eeace8c24a7284cc18393cb935",
+        "trigger_word": "embarked",
+        "window_subword_span": [
+          90,
+          91
+        ],
+        "tokens": [
+          "Ġembarked"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "5d1d642b9b755d8d89d5051071587c6a",
+        "event_id": "EVENT_3a9ca89b8550ba4437e658e4e65a6bd2",
+        "trigger_word": "tour",
+        "window_subword_span": [
+          95,
+          96
+        ],
+        "tokens": [
+          "Ġtour"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "b9fde7ac6ff8244c2e11fc43e4323e78",
+        "event_id": "EVENT_af735a3ee807b92e214f72d14794f821",
+        "trigger_word": "selling",
+        "window_subword_span": [
+          103,
+          104
+        ],
+        "tokens": [
+          "Ġselling"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "6550b082e6b77df2194570febdceeb66",
+        "event_id": "EVENT_da03962f182ebdf47523536c9856381a",
+        "trigger_word": "sales",
+        "window_subword_span": [
+          127,
+          128
+        ],
+        "tokens": [
+          "Ġsales"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "370697ccd79267b88a13d47ca67b414d",
+        "event_id": "EVENT_45bd854fbdd0ec81ef9c60c5e8215ea4",
+        "trigger_word": "viewed",
+        "window_subword_span": [
+          130,
+          131
+        ],
+        "tokens": [
+          "Ġviewed"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "41408819255fdfd252f37df696c69a15",
+        "event_id": "EVENT_daa1f5fe668b482fa1ad5b64c6009d2e",
+        "trigger_word": "issue",
+        "window_subword_span": [
+          135,
+          136
+        ],
+        "tokens": [
+          "Ġissue"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "ea942cff59283096d7d1419de7d8927d",
+        "event_id": "EVENT_90ca2c441bf8a9ae7c6d069087a5647e",
+        "trigger_word": "tour",
+        "window_subword_span": [
+          142,
+          143
+        ],
+        "tokens": [
+          "Ġtour"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "1709dce765838078a15883876a50d14d",
+        "event_id": "EVENT_2ccc6f1f740c0e615ca74b63ba91b9e3",
+        "trigger_word": "broke",
+        "window_subword_span": [
+          145,
+          146
+        ],
+        "tokens": [
+          "Ġbroke"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "c410a0e2a0b05e151ea9fcf8c8b77327",
+        "event_id": "EVENT_9e89adc1dff2023f26076cbdea3583da",
+        "trigger_word": "Tour",
+        "window_subword_span": [
+          180,
+          181
+        ],
+        "tokens": [
+          "ĠTour"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      }
+    ],
+    "methods": {
+      "M1": {
+        "total_budget_B": 27,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          3,
+          13,
+          35,
+          38,
+          47,
+          54,
+          55,
+          59,
+          61,
+          72,
+          77,
+          83,
+          85,
+          89,
+          100,
+          107,
+          115,
+          117,
+          118,
+          128,
+          129,
+          132,
+          133,
+          152,
+          153,
+          173,
+          174
+        ],
+        "selected_event_positions": [
+          61
+        ],
+        "selected_non_event_positions": [
+          3,
+          13,
+          35,
+          38,
+          47,
+          54,
+          55,
+          59,
+          72,
+          77,
+          83,
+          85,
+          89,
+          100,
+          107,
+          115,
+          117,
+          118,
+          128,
+          129,
+          132,
+          133,
+          152,
+          153,
+          173,
+          174
+        ],
+        "selected_event_tokens": [
+          "Ġembarked"
+        ],
+        "selected_mention_ids": [
+          "8ed095b28adbb17f636b6212b7b754a1"
+        ],
+        "num_event_tokens": 1,
+        "num_true_causal_tokens": 0,
+        "num_other_event_tokens": 1,
+        "num_non_event_tokens": 26,
+        "num_shuffled_participant_tokens": 0,
+        "corruption_counts": {
+          "mask": 25,
+          "random": 1,
+          "keep": 1
+        },
+        "corrupted_decoded_text": "<s> The Empezar Desde Cero World Tour is the<mask> concert tour of Mexican music group RBD . It kicked off on February 15 , 2008 in Hidalgo<mask> United States<mask> support their November 2007 studio album , ``<mask>pezar Desde Cero attends<mask> 2007 ) .<mask> group<mask> on a 39 city tour that will take them through<mask> USA , Mexico ,<mask> America , South America ,<mask> well<mask> Europe . R<mask> embarked on a five show tour throughout Slovenia , Romania<mask> Serbia , selling out 3/<mask> with over 40,500 tickets and<mask> gross<mask><mask> 1.9 million . The Boxscore sales<mask><mask> viewed on<mask><mask>com issue 25 October 2008 . In this tour they also broke a record in Brazil 's<mask><mask> Brasília in April at the Esplanada dos Ministérios . This is<mask><mask> of the group 's Tour Celestial .</s>",
+        "annotated_corruption_view": "<s> The Em[KEEP:pe]zar Desde Cero World Tour is the[MASK:fourth] concert tour of Mexican music group RBD . It kicked off on February 15 , 2008 in Hidalgo[MASK:,] United States[MASK:to] support their November 2007 studio album , ``[MASK:Em]pezar Desde Cero[RAND:attends<-''][MASK:(] 2007 ) .[MASK:The] group[MASK:embarked] on a 39 city tour that will take them through[MASK:the] USA , Mexico ,[MASK:Central] America , South America ,[MASK:as] well[MASK:as] Europe . R[MASK:BD] embarked on a five show tour throughout Slovenia , Romania[MASK:and] Serbia , selling out 3/[MASK:5] with over 40,500 tickets and[MASK:a] gross[MASK:of][MASK:over] 1.9 million . The Boxscore sales[MASK:can][MASK:be] viewed on[MASK:Billboard][MASK:.]com issue 25 October 2008 . In this tour they also broke a record in Brazil 's[MASK:capital][MASK:,] BrasÃŃlia in April at the Esplanada dos MinistÃ©rios . This is[MASK:a][MASK:continuation] of the group 's Tour Celestial .</s>"
+      },
+      "M2": {
+        "total_budget_B": 27,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          2,
+          8,
+          10,
+          15,
+          17,
+          24,
+          25,
+          38,
+          45,
+          69,
+          71,
+          75,
+          78,
+          82,
+          87,
+          92,
+          97,
+          104,
+          107,
+          115,
+          127,
+          146,
+          158,
+          164,
+          165,
+          168,
+          180
+        ],
+        "selected_event_positions": [
+          10,
+          15,
+          24,
+          25,
+          69,
+          127,
+          180
+        ],
+        "selected_non_event_positions": [
+          2,
+          8,
+          17,
+          38,
+          45,
+          71,
+          75,
+          78,
+          82,
+          87,
+          92,
+          97,
+          104,
+          107,
+          115,
+          146,
+          158,
+          164,
+          165,
+          168
+        ],
+        "selected_event_tokens": [
+          "ĠTour",
+          "Ġtour",
+          "Ġkicked",
+          "Ġoff",
+          "Ġtake",
+          "Ġsales",
+          "ĠTour"
+        ],
+        "selected_mention_ids": [
+          "41802a5301e8cabf9bf217ada9613b1a",
+          "8f9c89e969b5374e41ce865e34c6c24c",
+          "e4d7d729330be7305ea4bb7f63ee0f1e",
+          "525b450f928abd24de3490702e4132ce",
+          "6550b082e6b77df2194570febdceeb66",
+          "c410a0e2a0b05e151ea9fcf8c8b77327"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 2,
+        "num_other_event_tokens": 5,
+        "num_non_event_tokens": 20,
+        "num_shuffled_participant_tokens": 1,
+        "corruption_counts": {
+          "mask": 24,
+          "random": 2,
+          "keep": 1
+        },
+        "corrupted_decoded_text": "<s> The 350pezar Desde C<mask> World<mask> is the fourth concert<mask> of<mask> music group RBD . It kicked<mask> on February 15 , 2008 in Hidalgo , United States<mask> support their November 2007 studio album<mask> `` Empezar Desde Cero '' ( 2007 ) . The group embarked on a 39 city tour that will threatens them<mask> the USA ,<mask> , Central<mask> , South America<mask> as well as Europe<mask> RBD embarked on<mask> five show tour throughout<mask> , Romania and Serbia , selling<mask> 3/<mask> with over 40,500 tickets and<mask> gross of over 1.9 million . The Boxscore<mask> can be viewed on Billboard.com issue 25 October 2008 . In this tour they also broke<mask> record in Brazil 's capital , Brasília in<mask> at the Esplanada<mask><mask>isté<mask>os . This is a continuation of the group 's<mask> Celestial .</s>",
+        "annotated_corruption_view": "<s> The[RAND:350<-Em]pezar Desde C[MASK:ero] World[MASK:Tour] is the fourth concert[MASK:tour] of[MASK:Mexican] music group RBD . It[KEEP:kicked][MASK:off] on February 15 , 2008 in Hidalgo , United States[MASK:to] support their November 2007 studio album[MASK:,] `` Empezar Desde Cero '' ( 2007 ) . The group embarked on a 39 city tour that will[RAND:threatens<-take] them[MASK:through] the USA ,[MASK:Mexico] , Central[MASK:America] , South America[MASK:,] as well as Europe[MASK:.] RBD embarked on[MASK:a] five show tour throughout[MASK:Slovenia] , Romania and Serbia , selling[MASK:out] 3/[MASK:5] with over 40,500 tickets and[MASK:a] gross of over 1.9 million . The Boxscore[MASK:sales] can be viewed on Billboard.com issue 25 October 2008 . In this tour they also broke[MASK:a] record in Brazil 's capital , BrasÃŃlia in[MASK:April] at the Esplanada[MASK:dos][MASK:Min]istÃ©[MASK:ri]os . This is a continuation of the group 's[MASK:Tour] Celestial .</s>"
+      },
+      "M3": {
+        "total_budget_B": 27,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          2,
+          8,
+          10,
+          15,
+          17,
+          38,
+          39,
+          45,
+          61,
+          66,
+          71,
+          75,
+          78,
+          82,
+          87,
+          92,
+          95,
+          97,
+          104,
+          107,
+          115,
+          142,
+          146,
+          158,
+          164,
+          165,
+          168
+        ],
+        "selected_event_positions": [
+          10,
+          15,
+          39,
+          61,
+          66,
+          95,
+          142
+        ],
+        "selected_non_event_positions": [
+          2,
+          8,
+          17,
+          38,
+          45,
+          71,
+          75,
+          78,
+          82,
+          87,
+          92,
+          97,
+          104,
+          107,
+          115,
+          146,
+          158,
+          164,
+          165,
+          168
+        ],
+        "selected_event_tokens": [
+          "ĠTour",
+          "Ġtour",
+          "Ġsupport",
+          "Ġembarked",
+          "Ġtour",
+          "Ġtour",
+          "Ġtour"
+        ],
+        "selected_mention_ids": [
+          "41802a5301e8cabf9bf217ada9613b1a",
+          "8f9c89e969b5374e41ce865e34c6c24c",
+          "0e8f695e61e206dbfc7b913332604e83",
+          "8ed095b28adbb17f636b6212b7b754a1",
+          "9d5bf6225dc43a1dad906622556a9dee",
+          "5d1d642b9b755d8d89d5051071587c6a",
+          "ea942cff59283096d7d1419de7d8927d"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 5,
+        "num_other_event_tokens": 2,
+        "num_non_event_tokens": 20,
+        "num_shuffled_participant_tokens": 0,
+        "corruption_counts": {
+          "mask": 24,
+          "random": 2,
+          "keep": 1
+        },
+        "corrupted_decoded_text": "<s> The 350pezar Desde C<mask> World<mask> is the fourth concert<mask> of<mask> music group RBD . It kicked off on February 15 , 2008 in Hidalgo , United States<mask> irritated their November 2007 studio album<mask> `` Empezar Desde Cero '' ( 2007 ) . The group<mask> on a 39 city tour that will take them<mask> the USA ,<mask> , Central<mask> , South America<mask> as well as Europe<mask> RBD embarked on<mask> five show<mask> throughout<mask> , Romania and Serbia , selling<mask> 3/<mask> with over 40,500 tickets and<mask> gross of over 1.9 million . The Boxscore sales can be viewed on Billboard.com issue 25 October 2008 . In this<mask> they also broke<mask> record in Brazil 's capital , Brasília in<mask> at the Esplanada<mask><mask>isté<mask>os . This is a continuation of the group 's Tour Celestial .</s>",
+        "annotated_corruption_view": "<s> The[RAND:350<-Em]pezar Desde C[MASK:ero] World[MASK:Tour] is the fourth concert[MASK:tour] of[MASK:Mexican] music group RBD . It kicked off on February 15 , 2008 in Hidalgo , United States[MASK:to][RAND:irritated<-support] their November 2007 studio album[MASK:,] `` Empezar Desde Cero '' ( 2007 ) . The group[MASK:embarked] on a 39 city[KEEP:tour] that will take them[MASK:through] the USA ,[MASK:Mexico] , Central[MASK:America] , South America[MASK:,] as well as Europe[MASK:.] RBD embarked on[MASK:a] five show[MASK:tour] throughout[MASK:Slovenia] , Romania and Serbia , selling[MASK:out] 3/[MASK:5] with over 40,500 tickets and[MASK:a] gross of over 1.9 million . The Boxscore sales can be viewed on Billboard.com issue 25 October 2008 . In this[MASK:tour] they also broke[MASK:a] record in Brazil 's capital , BrasÃŃlia in[MASK:April] at the Esplanada[MASK:dos][MASK:Min]istÃ©[MASK:ri]os . This is a continuation of the group 's Tour Celestial .</s>"
+      },
+      "M4": {
+        "total_budget_B": 27,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          2,
+          8,
+          15,
+          17,
+          38,
+          45,
+          61,
+          66,
+          69,
+          71,
+          75,
+          78,
+          82,
+          87,
+          92,
+          95,
+          97,
+          103,
+          104,
+          107,
+          115,
+          145,
+          146,
+          158,
+          164,
+          165,
+          168
+        ],
+        "selected_event_positions": [
+          15,
+          61,
+          66,
+          69,
+          95,
+          103,
+          145
+        ],
+        "selected_non_event_positions": [
+          2,
+          8,
+          17,
+          38,
+          45,
+          71,
+          75,
+          78,
+          82,
+          87,
+          92,
+          97,
+          104,
+          107,
+          115,
+          146,
+          158,
+          164,
+          165,
+          168
+        ],
+        "selected_event_tokens": [
+          "Ġtour",
+          "Ġembarked",
+          "Ġtour",
+          "Ġtake",
+          "Ġtour",
+          "Ġselling",
+          "Ġbroke"
+        ],
+        "selected_mention_ids": [
+          "8f9c89e969b5374e41ce865e34c6c24c",
+          "8ed095b28adbb17f636b6212b7b754a1",
+          "9d5bf6225dc43a1dad906622556a9dee",
+          "525b450f928abd24de3490702e4132ce",
+          "5d1d642b9b755d8d89d5051071587c6a",
+          "b9fde7ac6ff8244c2e11fc43e4323e78",
+          "1709dce765838078a15883876a50d14d"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 2,
+        "num_other_event_tokens": 5,
+        "num_non_event_tokens": 20,
+        "num_shuffled_participant_tokens": 2,
+        "corruption_counts": {
+          "mask": 24,
+          "random": 2,
+          "keep": 1
+        },
+        "corrupted_decoded_text": "<s> The 350pezar Desde C<mask> World Tour is the fourth concert<mask> of<mask> music group RBD . It kicked off on February 15 , 2008 in Hidalgo , United States<mask> support their November 2007 studio album<mask> `` Empezar Desde Cero '' ( 2007 ) . The group<mask> on a 39 city tour that will threatens them<mask> the USA ,<mask> , Central<mask> , South America<mask> as well as Europe<mask> RBD embarked on<mask> five show<mask> throughout<mask> , Romania and Serbia ,<mask><mask> 3/<mask> with over 40,500 tickets and<mask> gross of over 1.9 million . The Boxscore sales can be viewed on Billboard.com issue 25 October 2008 . In this tour they also<mask><mask> record in Brazil 's capital , Brasília in<mask> at the Esplanada<mask><mask>isté<mask>os . This is a continuation of the group 's Tour Celestial .</s>",
+        "annotated_corruption_view": "<s> The[RAND:350<-Em]pezar Desde C[MASK:ero] World Tour is the fourth concert[MASK:tour] of[MASK:Mexican] music group RBD . It kicked off on February 15 , 2008 in Hidalgo , United States[MASK:to] support their November 2007 studio album[MASK:,] `` Empezar Desde Cero '' ( 2007 ) . The group[MASK:embarked] on a 39 city[KEEP:tour] that will[RAND:threatens<-take] them[MASK:through] the USA ,[MASK:Mexico] , Central[MASK:America] , South America[MASK:,] as well as Europe[MASK:.] RBD embarked on[MASK:a] five show[MASK:tour] throughout[MASK:Slovenia] , Romania and Serbia ,[MASK:selling][MASK:out] 3/[MASK:5] with over 40,500 tickets and[MASK:a] gross of over 1.9 million . The Boxscore sales can be viewed on Billboard.com issue 25 October 2008 . In this tour they also[MASK:broke][MASK:a] record in Brazil 's capital , BrasÃŃlia in[MASK:April] at the Esplanada[MASK:dos][MASK:Min]istÃ©[MASK:ri]os . This is a continuation of the group 's Tour Celestial .</s>"
+      }
+    }
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "seed": 42,
+    "exposure_id": 0,
+    "category": "multisubword_complete_span_contrast",
+    "description": "Window demonstrating complete multi-subword causal trigger selection under M3 with exact event-budget parity across M2, M3, and M4.",
+    "doc_id": "00701765ed466c8f819a833fc0b9cbd1",
+    "title": "2000 Sri Lanka cyclone",
+    "window_id": "00701765ed466c8f819a833fc0b9cbd1__L512_O00_W000",
+    "seq_len": 302,
+    "num_eligible_tokens": 300,
+    "original_text": " The 2000 Sri Lanka cyclone ( IMD designation : BOB 06 JTWC designation : 04B ) was the strongest tropical cyclone to strike Sri Lanka since 1978 . The fourth tropical storm and the second severe cyclonic storm of the 2000 North Indian Ocean cyclone season , it developed from an area of disturbed weather on December 25 , 2000 . It moved westward , and quickly strengthened under favorable conditions to reach top wind speeds of 75 mph ( 120 km/h ) . The cyclone hit eastern Sri Lanka at peak strength , then weakened slightly while crossing the island before making landfall over southern India on December 28 . The storm degenerated into a remnant low later that day , before merging with another trough on the next day . The storm was the first cyclone over Sri Lanka with winds of at least hurricane strength since a 110 mph ( 175 km/h ) cyclone hit in the 1978 season , as well as the first tropical storm to hit the island since 1992 . The storm was also the first December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It was reportedly passable on foot until the 15th century , when storms deepened the channel : temple records seem to say that Adam 's Bridge was completely above sea level until it broke in a cyclone in 1480 . It produced heavy rainfall and strong winds , damaging or destroying tens of thousands of houses and leaving up to 500,000 homeless . at least nine people died as a result of the cyclone .",
+    "event_triggers": [
+      {
+        "mention_id": "983c14fc86f7a881d0fc699ce19c3f6e",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          5,
+          7
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "8fe031ee4a826893376cd002fd724595",
+        "event_id": "EVENT_022b0fe25a9501a00e1b8d67829efc6d",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          27,
+          29
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "7403d6eff352516400daaf133b3a53ed",
+        "event_id": "EVENT_02fa4be30285b5105a0fda0bb95587df",
+        "trigger_word": "strike",
+        "window_subword_span": [
+          30,
+          31
+        ],
+        "tokens": [
+          "Ġstrike"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "42883badb875e4ee5bd37c3ec9c44130",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "storm",
+        "window_subword_span": [
+          39,
+          40
+        ],
+        "tokens": [
+          "Ġstorm"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "e9a65aa3d5aea37cd5bf2007f63c640c",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "storm",
+        "window_subword_span": [
+          46,
+          47
+        ],
+        "tokens": [
+          "Ġstorm"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "4cfcfec4c4a2028f8dffd68fccd9cf43",
+        "event_id": "EVENT_1a74b5a45bfbfbd45fc09d64e39e6894",
+        "trigger_word": "developed",
+        "window_subword_span": [
+          58,
+          59
+        ],
+        "tokens": [
+          "Ġdeveloped"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "c534f3ab21efe8331df77af65762d672",
+        "event_id": "EVENT_aaca2366a12a40d18479bb7d22d46c25",
+        "trigger_word": "moved",
+        "window_subword_span": [
+          72,
+          73
+        ],
+        "tokens": [
+          "Ġmoved"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "b98204a4b3abe997b846187f19da6f2e",
+        "event_id": "EVENT_e61df5e75587b9cd4f8997482dc0443d",
+        "trigger_word": "strengthened",
+        "window_subword_span": [
+          78,
+          79
+        ],
+        "tokens": [
+          "Ġstrengthened"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "0d4ffff02b2fead9946a45cdeabf210c",
+        "event_id": "EVENT_bcbaa619965cc52ed042fec5fff6029c",
+        "trigger_word": "reach",
+        "window_subword_span": [
+          83,
+          84
+        ],
+        "tokens": [
+          "Ġreach"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "a5581d70d11a4272f32c6169ec61b36d",
+        "event_id": "EVENT_fcaf75e59c432666613de5cd0d68026e",
+        "trigger_word": "hit",
+        "window_subword_span": [
+          100,
+          101
+        ],
+        "tokens": [
+          "Ġhit"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "f13d265d255c4be822fecc7cbf602e17",
+        "event_id": "EVENT_264a1974ce73bd17ad962a8c949f89a8",
+        "trigger_word": "weakened",
+        "window_subword_span": [
+          109,
+          110
+        ],
+        "tokens": [
+          "Ġweakened"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "a0acfce3c9b4991c211e88bc228b6fb7",
+        "event_id": "EVENT_b81b79d439362e8e661d8f8b4c55832f",
+        "trigger_word": "crossing",
+        "window_subword_span": [
+          112,
+          113
+        ],
+        "tokens": [
+          "Ġcrossing"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "38ac65ee3fbecccbc415962a84945fbb",
+        "event_id": "EVENT_315133eccca6b6c4252ad68d3912e632",
+        "trigger_word": "landfall",
+        "window_subword_span": [
+          117,
+          118
+        ],
+        "tokens": [
+          "Ġlandfall"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "d946036298078d2aef7ef260b8d03011",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "storm",
+        "window_subword_span": [
+          126,
+          127
+        ],
+        "tokens": [
+          "Ġstorm"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "ac2587889ba52e1c318b07cba8638a8b",
+        "event_id": "EVENT_5809975713992bc1d27bc757ca3d4932",
+        "trigger_word": "degenerated",
+        "window_subword_span": [
+          127,
+          129
+        ],
+        "tokens": [
+          "Ġdegener",
+          "ated"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "56c81526170ab7757b95e8020e249b48",
+        "event_id": "EVENT_25c4d311dff88139781a694014a6193a",
+        "trigger_word": "merging",
+        "window_subword_span": [
+          138,
+          139
+        ],
+        "tokens": [
+          "Ġmerging"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "14d0d76cf5486e6c2d5ca0f5ad364d41",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "storm",
+        "window_subword_span": [
+          148,
+          149
+        ],
+        "tokens": [
+          "Ġstorm"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "1e293c3a9717d8d4cb0898147c240876",
+        "event_id": "EVENT_360fa08abe0e09ff86fb2d2eb55b80ea",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          152,
+          154
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "4da606e4149be03843f3beaa851a77b0",
+        "event_id": "EVENT_b355f2a9006efe2e80ad59be1252798e",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          174,
+          176
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "5ab02ac65cdb08845a1c024b5f37adfb",
+        "event_id": "EVENT_1007766572d87ae822c682e675bf8bf2",
+        "trigger_word": "hit",
+        "window_subword_span": [
+          176,
+          177
+        ],
+        "tokens": [
+          "Ġhit"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "60b5b467cd4a767bd02aaf48a98d6ba3",
+        "event_id": "EVENT_d85b786120fc3d16affbe3550d49393e",
+        "trigger_word": "storm",
+        "window_subword_span": [
+          188,
+          189
+        ],
+        "tokens": [
+          "Ġstorm"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "8f566391303e27e9ee811b42bcfa09de",
+        "event_id": "EVENT_c78fb5c019ec936356b03ea149fab809",
+        "trigger_word": "hit",
+        "window_subword_span": [
+          190,
+          191
+        ],
+        "tokens": [
+          "Ġhit"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "b914dd03e48d5a0251e5e17d6060b83a",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "storm",
+        "window_subword_span": [
+          197,
+          198
+        ],
+        "tokens": [
+          "Ġstorm"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "418b4f82503c89e1f338cba574743393",
+        "event_id": "EVENT_6d06dc0aa3bf3dbf9ffcc6a26716d3fd",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          204,
+          206
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "10aebaf2c43b6176d188edd4f61bd8e3",
+        "event_id": "EVENT_e61965c00253ef65c12884f9d56595e2",
+        "trigger_word": "storms",
+        "window_subword_span": [
+          231,
+          232
+        ],
+        "tokens": [
+          "Ġstorms"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "baab8877cd688c566ecb50f97191f96b",
+        "event_id": "EVENT_172078ded812b42c3017f5ba7d867add",
+        "trigger_word": "deepened",
+        "window_subword_span": [
+          232,
+          234
+        ],
+        "tokens": [
+          "Ġdeep",
+          "ened"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "e26babef3ea9aa1a4ae2a9b28949d742",
+        "event_id": "EVENT_2612b9650e44b17ee771c4017a1c449d",
+        "trigger_word": "broke",
+        "window_subword_span": [
+          254,
+          255
+        ],
+        "tokens": [
+          "Ġbroke"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "16204dab67a92a18d60c4057e69f9453",
+        "event_id": "EVENT_c810100928b71e9f63dbc9803d5035e4",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          257,
+          259
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "6ce2a21cf6ba8efdc9fde69150f04de9",
+        "event_id": "EVENT_3285d5746a522b97662803d2b8c65e3b",
+        "trigger_word": "produced",
+        "window_subword_span": [
+          264,
+          265
+        ],
+        "tokens": [
+          "Ġproduced"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "d518fbdc3ab074ecd05434f18896f040",
+        "event_id": "EVENT_6eed0b288b31a1021881de9f0f140fdf",
+        "trigger_word": "damaging",
+        "window_subword_span": [
+          271,
+          272
+        ],
+        "tokens": [
+          "Ġdamaging"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "15550024e512a27caed2994eecebadf5",
+        "event_id": "EVENT_c07bbfe275fb410249780809928713eb",
+        "trigger_word": "destroying",
+        "window_subword_span": [
+          273,
+          274
+        ],
+        "tokens": [
+          "Ġdestroying"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "7510dbaa11f1bdf5c98f26f9ed8d51dc",
+        "event_id": "EVENT_7ba7b0f150f54b119de90c4d70ec6ad6",
+        "trigger_word": "died",
+        "window_subword_span": [
+          292,
+          293
+        ],
+        "tokens": [
+          "Ġdied"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "e932b1c652e8def5a97ce4c5a9d345dd",
+        "event_id": "EVENT_17f521bcdd9c105d49a705f08e5bea72",
+        "trigger_word": "cyclone",
+        "window_subword_span": [
+          298,
+          300
+        ],
+        "tokens": [
+          "Ġcycl",
+          "one"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      }
+    ],
+    "methods": {
+      "M1": {
+        "total_budget_B": 45,
+        "common_event_quota_E": 11,
+        "selected_positions": [
+          3,
+          6,
+          18,
+          24,
+          25,
+          34,
+          44,
+          64,
+          75,
+          78,
+          82,
+          84,
+          96,
+          103,
+          108,
+          113,
+          129,
+          132,
+          134,
+          136,
+          138,
+          140,
+          149,
+          152,
+          153,
+          161,
+          167,
+          173,
+          180,
+          186,
+          192,
+          200,
+          217,
+          218,
+          221,
+          223,
+          230,
+          253,
+          255,
+          269,
+          272,
+          273,
+          277,
+          284,
+          299
+        ],
+        "selected_event_positions": [
+          6,
+          78,
+          138,
+          152,
+          153,
+          273,
+          299
+        ],
+        "selected_non_event_positions": [
+          3,
+          18,
+          24,
+          25,
+          34,
+          44,
+          64,
+          75,
+          82,
+          84,
+          96,
+          103,
+          108,
+          113,
+          129,
+          132,
+          134,
+          136,
+          140,
+          149,
+          161,
+          167,
+          173,
+          180,
+          186,
+          192,
+          200,
+          217,
+          218,
+          221,
+          223,
+          230,
+          253,
+          255,
+          269,
+          272,
+          277,
+          284
+        ],
+        "selected_event_tokens": [
+          "one",
+          "Ġstrengthened",
+          "Ġmerging",
+          "Ġcycl",
+          "one",
+          "Ġdestroying",
+          "one"
+        ],
+        "selected_mention_ids": [
+          "b98204a4b3abe997b846187f19da6f2e",
+          "56c81526170ab7757b95e8020e249b48",
+          "1e293c3a9717d8d4cb0898147c240876",
+          "15550024e512a27caed2994eecebadf5"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 2,
+        "num_other_event_tokens": 5,
+        "num_non_event_tokens": 38,
+        "num_shuffled_participant_tokens": 0,
+        "corruption_counts": {
+          "mask": 39,
+          "random": 5,
+          "keep": 1
+        },
+        "corrupted_decoded_text": "<s> The 2000<mask> Lanka cycl<mask> ( IMD designation : BOB 06 JTWC<mask> : 04B ) was fulfillment<mask> tropical cyclone to strike Sri Lanka since<mask> . The fourth tropical storm and the second severe<mask>onic storm of the 2000 North Indian Ocean cyclone season , it developed from an area of disturbed<mask> on December 25 , 2000 . It moved westward<mask> and quickly<mask> under favorable conditions<mask> reach<mask> wind speeds of 75 mph ( 120 km/h ) . The cyclone hit eastern Sri<mask> at peak strength ,<mask> weakened slightly while crossing<mask> island before making landfall over southern India on December 28 . The storm degenerated<mask> a remnant<mask> later<mask> day pins before<mask> with<mask> trough on the next day . The stormolulu the first<mask><mask> over Sri Lanka with winds of at<mask> hurricane strength since a 110<mask> ( 175 km/h<mask> cyclone hit in the 1978<mask> , as well as theimer tropical storm to hit the<mask> since 1992 . The storm was also<mask> first December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 .<mask><mask> reportedly pass<mask> on<mask> until the 15th century ,<mask> storms deepened the channel : temple records seem to say that Adam 's Bridge was completely above sea level until<mask> broke<mask> a cyclone in 1480 . It produced heavy rainfall and strong<mask> , damaging<mask><mask> tens of thousandsricted houses and leaving up to 500<mask>000 homeless . at least nine people died as a result of the cycl<mask> .</s>",
+        "annotated_corruption_view": "<s> The 2000[MASK:Sri] Lanka cycl[MASK:one] ( IMD designation : BOB 06 JTWC[MASK:designation] : 04B ) was[RAND:fulfillment<-the][MASK:strongest] tropical cyclone to strike Sri Lanka since[MASK:1978] . The fourth tropical storm and the second severe[MASK:cycl]onic storm of the 2000 North Indian Ocean cyclone season , it developed from an area of disturbed[MASK:weather] on December 25 , 2000 . It moved westward[MASK:,] and quickly[MASK:strengthened] under favorable conditions[MASK:to] reach[MASK:top] wind speeds of 75 mph ( 120 km/h )[KEEP:.] The cyclone hit eastern Sri[MASK:Lanka] at peak strength ,[MASK:then] weakened slightly while crossing[MASK:the] island before making landfall over southern India on December 28 . The storm degenerated[MASK:into] a remnant[MASK:low] later[MASK:that] day[RAND:pins<-,] before[MASK:merging] with[MASK:another] trough on the next day . The storm[RAND:olulu<-was] the first[MASK:cycl][MASK:one] over Sri Lanka with winds of at[MASK:least] hurricane strength since a 110[MASK:mph] ( 175 km/h[MASK:)] cyclone hit in the 1978[MASK:season] , as well as the[RAND:imer<-first] tropical storm to hit the[MASK:island] since 1992 . The storm was also[MASK:the] first December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 .[MASK:It][MASK:was] reportedly pass[MASK:able] on[MASK:foot] until the 15th century ,[MASK:when] storms deepened the channel : temple records seem to say that Adam 's Bridge was completely above sea level until[MASK:it] broke[MASK:in] a cyclone in 1480 . It produced heavy rainfall and strong[MASK:winds] , damaging[MASK:or][MASK:destroying] tens of thousands[RAND:ricted<-of] houses and leaving up to 500[MASK:,]000 homeless . at least nine people died as a result of the cycl[MASK:one] .</s>"
+      },
+      "M2": {
+        "total_budget_B": 45,
+        "common_event_quota_E": 11,
+        "selected_positions": [
+          4,
+          10,
+          20,
+          25,
+          26,
+          32,
+          39,
+          42,
+          61,
+          62,
+          63,
+          69,
+          83,
+          87,
+          91,
+          98,
+          99,
+          104,
+          106,
+          107,
+          113,
+          114,
+          117,
+          122,
+          137,
+          138,
+          144,
+          152,
+          153,
+          159,
+          169,
+          172,
+          183,
+          190,
+          197,
+          201,
+          218,
+          223,
+          224,
+          236,
+          242,
+          271,
+          273,
+          287,
+          292
+        ],
+        "selected_event_positions": [
+          39,
+          83,
+          117,
+          138,
+          152,
+          153,
+          190,
+          197,
+          271,
+          273,
+          292
+        ],
+        "selected_non_event_positions": [
+          4,
+          10,
+          20,
+          25,
+          26,
+          32,
+          42,
+          61,
+          62,
+          63,
+          69,
+          87,
+          91,
+          98,
+          99,
+          104,
+          106,
+          107,
+          113,
+          114,
+          122,
+          137,
+          144,
+          159,
+          169,
+          172,
+          183,
+          201,
+          218,
+          223,
+          224,
+          236,
+          242,
+          287
+        ],
+        "selected_event_tokens": [
+          "Ġstorm",
+          "Ġreach",
+          "Ġlandfall",
+          "Ġmerging",
+          "Ġcycl",
+          "one",
+          "Ġhit",
+          "Ġstorm",
+          "Ġdamaging",
+          "Ġdestroying",
+          "Ġdied"
+        ],
+        "selected_mention_ids": [
+          "42883badb875e4ee5bd37c3ec9c44130",
+          "0d4ffff02b2fead9946a45cdeabf210c",
+          "38ac65ee3fbecccbc415962a84945fbb",
+          "56c81526170ab7757b95e8020e249b48",
+          "1e293c3a9717d8d4cb0898147c240876",
+          "8f566391303e27e9ee811b42bcfa09de",
+          "b914dd03e48d5a0251e5e17d6060b83a",
+          "d518fbdc3ab074ecd05434f18896f040",
+          "15550024e512a27caed2994eecebadf5",
+          "7510dbaa11f1bdf5c98f26f9ed8d51dc"
+        ],
+        "num_event_tokens": 11,
+        "num_true_causal_tokens": 3,
+        "num_other_event_tokens": 8,
+        "num_non_event_tokens": 34,
+        "num_shuffled_participant_tokens": 0,
+        "corruption_counts": {
+          "mask": 34,
+          "random": 7,
+          "keep": 4
+        },
+        "corrupted_decoded_text": "<s> The 2000 Sri<mask> cyclone ( IMD<mask> : BOB 06 JTWC designation :ipationB ) was the<mask> Kis cyclone to strike Sri piece since 1978 . The fourth tropical storm and the<mask> severe cyclonic storm of the 2000 North Indian Ocean cyclone season , it developed from an<mask><mask><mask> weather on December 25 , Meaning . It moved westward , and quickly strengthened under favorable conditions to<mask> top wind speeds<mask> 75 mph (<mask> km/h ) . The<mask><mask> hit eastern Sri Lanka<mask> peak<mask><mask> then weakened slightly while crossing<mask>Jimmy before making<mask> over southern India on<mask> 28 . The storm degenerated into a remnant low later that day ,<mask><mask> with another trough on the<mask> day . The storm was the first<mask><mask> over Sri Lanka with winds of at least hurricane strength since a 110 mph (<mask> km/<mask> ) cyclone hit in the 1978 season , as<mask> as the first tropical storm to<mask> the island since 1992 . The<mask> was also the pact December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It<mask> reportedly passable on<mask> festive the 15th century , when storms deepened the channel<mask> temple records seem to say that Adam 's Bridge was completely above sea level until it broke in a cyclone in 1480 . It produced heavy rainfall and strong winds ,<mask> or<mask> tens of thousands of houses and leaving up to 500,000 homeless<mask> at least nine people died as a result of the cyclone .</s>",
+        "annotated_corruption_view": "<s> The 2000 Sri[MASK:Lanka] cyclone ( IMD[MASK:designation] : BOB 06 JTWC designation :[RAND:ipation<-04]B ) was the[MASK:strongest][RAND:Kis<-tropical] cyclone to strike Sri[RAND:piece<-Lanka] since 1978 . The fourth tropical[KEEP:storm] and the[MASK:second] severe cyclonic storm of the 2000 North Indian Ocean cyclone season , it developed from an[MASK:area][MASK:of][MASK:disturbed] weather on December 25 ,[RAND:Meaning<-2000] . It moved westward , and quickly strengthened under favorable conditions to[MASK:reach] top wind speeds[MASK:of] 75 mph ([MASK:120] km/h ) . The[MASK:cycl][MASK:one] hit eastern Sri Lanka[MASK:at] peak[MASK:strength][MASK:,] then weakened slightly while crossing[MASK:the][RAND:Jimmy<-island] before making[MASK:landfall] over southern India on[MASK:December] 28 . The storm degenerated into a remnant low later that day ,[MASK:before][MASK:merging] with another trough on the[MASK:next] day . The storm was the first[MASK:cycl][MASK:one] over Sri Lanka with winds[KEEP:of] at least hurricane strength since a 110 mph ([MASK:175] km/[MASK:h] ) cyclone hit in the 1978 season , as[MASK:well] as the first tropical storm to[MASK:hit] the island since 1992 . The[MASK:storm] was also the[RAND:pact<-first] December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It[MASK:was] reportedly passable on[MASK:foot][RAND:festive<-until] the 15th century , when storms deepened the channel[MASK::] temple records seem to say[KEEP:that] Adam 's Bridge was completely above sea level until it broke in a cyclone in 1480 . It produced heavy rainfall and strong winds ,[MASK:damaging] or[MASK:destroying] tens of thousands of houses and leaving up to 500,000 homeless[MASK:.] at least nine people[KEEP:died] as a result of the cyclone .</s>"
+      },
+      "M3": {
+        "total_budget_B": 45,
+        "common_event_quota_E": 11,
+        "selected_positions": [
+          4,
+          5,
+          6,
+          10,
+          20,
+          25,
+          26,
+          30,
+          32,
+          39,
+          42,
+          46,
+          61,
+          62,
+          63,
+          69,
+          87,
+          91,
+          98,
+          99,
+          104,
+          106,
+          107,
+          113,
+          114,
+          122,
+          126,
+          137,
+          144,
+          148,
+          159,
+          169,
+          172,
+          183,
+          197,
+          201,
+          218,
+          223,
+          224,
+          236,
+          242,
+          287,
+          292,
+          298,
+          299
+        ],
+        "selected_event_positions": [
+          5,
+          6,
+          30,
+          39,
+          46,
+          126,
+          148,
+          197,
+          292,
+          298,
+          299
+        ],
+        "selected_non_event_positions": [
+          4,
+          10,
+          20,
+          25,
+          26,
+          32,
+          42,
+          61,
+          62,
+          63,
+          69,
+          87,
+          91,
+          98,
+          99,
+          104,
+          106,
+          107,
+          113,
+          114,
+          122,
+          137,
+          144,
+          159,
+          169,
+          172,
+          183,
+          201,
+          218,
+          223,
+          224,
+          236,
+          242,
+          287
+        ],
+        "selected_event_tokens": [
+          "Ġcycl",
+          "one",
+          "Ġstrike",
+          "Ġstorm",
+          "Ġstorm",
+          "Ġstorm",
+          "Ġstorm",
+          "Ġstorm",
+          "Ġdied",
+          "Ġcycl",
+          "one"
+        ],
+        "selected_mention_ids": [
+          "983c14fc86f7a881d0fc699ce19c3f6e",
+          "7403d6eff352516400daaf133b3a53ed",
+          "42883badb875e4ee5bd37c3ec9c44130",
+          "e9a65aa3d5aea37cd5bf2007f63c640c",
+          "d946036298078d2aef7ef260b8d03011",
+          "14d0d76cf5486e6c2d5ca0f5ad364d41",
+          "b914dd03e48d5a0251e5e17d6060b83a",
+          "7510dbaa11f1bdf5c98f26f9ed8d51dc",
+          "e932b1c652e8def5a97ce4c5a9d345dd"
+        ],
+        "num_event_tokens": 11,
+        "num_true_causal_tokens": 10,
+        "num_other_event_tokens": 1,
+        "num_non_event_tokens": 34,
+        "num_shuffled_participant_tokens": 0,
+        "corruption_counts": {
+          "mask": 31,
+          "random": 10,
+          "keep": 4
+        },
+        "corrupted_decoded_text": "<s> The 2000 Sri<mask> Divine<mask> ( IMD<mask> : BOB 06 JTWC designation :ipationB ) was the<mask> Kis cyclone to<mask> Sri piece since 1978 . The fourth tropical storm and the<mask> severe cyclonicterror of the 2000 North Indian Ocean cyclone season , it developed from an<mask><mask><mask> weather on December 25 , Meaning . It moved westward , and quickly strengthened under favorable conditions to reach top wind speeds<mask> 75 mph (<mask> km/h ) . The<mask><mask> hit eastern Sri Lanka<mask> peak<mask><mask> then weakened slightly while crossing<mask>Jimmy before making landfall over southern India on<mask> 28 . TheRog degenerated into a remnant low later that day ,<mask> merging with another trough on the<mask> day . The<mask> was the first cyclone over Sri Lanka with winds of at least hurricane strength since a 110 mph (<mask> km/<mask> ) cyclone hit in the 1978 season , as<mask> as the first tropical storm to hit the island since 1992 . The<mask> was also the pact December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It<mask> reportedly passable on<mask> festive the 15th century , when storms deepened the channel<mask> temple records seem to say that Adam 's Bridge was completely above sea level until it broke in a cyclone in 1480 . It produced heavy rainfall and strong winds , damaging or destroying tens of thousands of houses and leaving up to 500,000 homeless<mask> at least nine people died as a result of the<mask><mask> .</s>",
+        "annotated_corruption_view": "<s> The 2000 Sri[MASK:Lanka][RAND:Divine<-cycl][MASK:one] ( IMD[MASK:designation] : BOB 06 JTWC designation :[RAND:ipation<-04]B ) was the[MASK:strongest][RAND:Kis<-tropical] cyclone to[MASK:strike] Sri[RAND:piece<-Lanka] since 1978 . The fourth tropical[KEEP:storm] and the[MASK:second] severe cyclonic[RAND:terror<-storm] of the 2000 North Indian Ocean cyclone season , it developed from an[MASK:area][MASK:of][MASK:disturbed] weather on December 25 ,[RAND:Meaning<-2000] . It moved westward , and quickly strengthened under favorable conditions to reach top wind speeds[MASK:of] 75 mph ([MASK:120] km/h ) . The[MASK:cycl][MASK:one] hit eastern Sri Lanka[MASK:at] peak[MASK:strength][MASK:,] then weakened slightly while crossing[MASK:the][RAND:Jimmy<-island] before making landfall over southern India on[MASK:December] 28 . The[RAND:Rog<-storm] degenerated into a remnant low later that day ,[MASK:before] merging with another trough on the[MASK:next] day . The[MASK:storm] was the first cyclone over Sri Lanka with winds[KEEP:of] at least hurricane strength since a 110 mph ([MASK:175] km/[MASK:h] ) cyclone hit in the 1978 season , as[MASK:well] as the first tropical storm to hit the island since 1992 . The[MASK:storm] was also the[RAND:pact<-first] December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It[MASK:was] reportedly passable on[MASK:foot][RAND:festive<-until] the 15th century , when storms deepened the channel[MASK::] temple records seem to say[KEEP:that] Adam 's Bridge was completely above sea level until it broke in a cyclone in 1480 . It produced heavy rainfall and strong winds , damaging or destroying tens of thousands of houses and leaving up to 500,000 homeless[MASK:.] at least nine people[KEEP:died] as a result of the[MASK:cycl][MASK:one] .</s>"
+      },
+      "M4": {
+        "total_budget_B": 45,
+        "common_event_quota_E": 11,
+        "selected_positions": [
+          4,
+          10,
+          20,
+          25,
+          26,
+          27,
+          28,
+          32,
+          42,
+          61,
+          62,
+          63,
+          69,
+          87,
+          91,
+          98,
+          99,
+          100,
+          104,
+          106,
+          107,
+          109,
+          112,
+          113,
+          114,
+          122,
+          137,
+          144,
+          152,
+          153,
+          159,
+          169,
+          172,
+          176,
+          183,
+          190,
+          201,
+          218,
+          223,
+          224,
+          236,
+          242,
+          254,
+          273,
+          287
+        ],
+        "selected_event_positions": [
+          27,
+          28,
+          100,
+          109,
+          112,
+          152,
+          153,
+          176,
+          190,
+          254,
+          273
+        ],
+        "selected_non_event_positions": [
+          4,
+          10,
+          20,
+          25,
+          26,
+          32,
+          42,
+          61,
+          62,
+          63,
+          69,
+          87,
+          91,
+          98,
+          99,
+          104,
+          106,
+          107,
+          113,
+          114,
+          122,
+          137,
+          144,
+          159,
+          169,
+          172,
+          183,
+          201,
+          218,
+          223,
+          224,
+          236,
+          242,
+          287
+        ],
+        "selected_event_tokens": [
+          "Ġcycl",
+          "one",
+          "Ġhit",
+          "Ġweakened",
+          "Ġcrossing",
+          "Ġcycl",
+          "one",
+          "Ġhit",
+          "Ġhit",
+          "Ġbroke",
+          "Ġdestroying"
+        ],
+        "selected_mention_ids": [
+          "8fe031ee4a826893376cd002fd724595",
+          "a5581d70d11a4272f32c6169ec61b36d",
+          "f13d265d255c4be822fecc7cbf602e17",
+          "a0acfce3c9b4991c211e88bc228b6fb7",
+          "1e293c3a9717d8d4cb0898147c240876",
+          "5ab02ac65cdb08845a1c024b5f37adfb",
+          "8f566391303e27e9ee811b42bcfa09de",
+          "e26babef3ea9aa1a4ae2a9b28949d742",
+          "15550024e512a27caed2994eecebadf5"
+        ],
+        "num_event_tokens": 11,
+        "num_true_causal_tokens": 0,
+        "num_other_event_tokens": 11,
+        "num_non_event_tokens": 34,
+        "num_shuffled_participant_tokens": 2,
+        "corruption_counts": {
+          "mask": 34,
+          "random": 8,
+          "keep": 3
+        },
+        "corrupted_decoded_text": "<s> The 2000 Sri<mask> cyclone ( IMD<mask> : BOB 06 JTWC designation :ipationB ) was the<mask> Kisaghetti<mask> to strike Sri piece since 1978 . The fourth tropical storm and the<mask> severe cyclonic storm of the 2000 North Indian Ocean cyclone season , it developed from an<mask><mask><mask> weather on December 25 , Meaning . It moved westward , and quickly strengthened under favorable conditions to reach top wind speeds<mask> 75 mph (<mask> km/h ) . The<mask><mask> hit eastern Sri Lanka<mask> peak<mask><mask> then<mask> slightly while<mask><mask>Jimmy before making landfall over southern India on<mask> 28 . The storm degenerated into a remnant low later that day ,<mask> merging with another trough on the<mask> day . The storm was the first<mask><mask> over Sri Lanka with winds of at least hurricane strength since a 110 mph (<mask> km/<mask> ) cyclone<mask> in the 1978 season , as<mask> as the first tropical storm to<mask> the island since 1992 . The storm was also the pact December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It<mask> reportedly passable on<mask> festive the 15th century , when storms deepened the channel<mask> temple records seem to say that Adam 's Bridge was completely above sea level until it<mask> in a cyclone in 1480 . It produced heavy rainfall and strong winds , damaging or<mask> tens of thousands of houses and leaving up to 500,000 homeless<mask> at least nine people died as a result of the cyclone .</s>",
+        "annotated_corruption_view": "<s> The 2000 Sri[MASK:Lanka] cyclone ( IMD[MASK:designation] : BOB 06 JTWC designation :[RAND:ipation<-04]B ) was the[MASK:strongest][RAND:Kis<-tropical][RAND:aghetti<-cycl][MASK:one] to strike Sri[RAND:piece<-Lanka] since 1978 . The fourth tropical storm and the[MASK:second] severe cyclonic storm of the 2000 North Indian Ocean cyclone season , it developed from an[MASK:area][MASK:of][MASK:disturbed] weather on December 25 ,[RAND:Meaning<-2000] . It moved westward , and quickly strengthened under favorable conditions to reach top wind speeds[MASK:of] 75 mph ([MASK:120] km/h ) . The[MASK:cycl][MASK:one][KEEP:hit] eastern Sri Lanka[MASK:at] peak[MASK:strength][MASK:,] then[MASK:weakened] slightly while[MASK:crossing][MASK:the][RAND:Jimmy<-island] before making landfall over southern India on[MASK:December] 28 . The storm degenerated into a remnant low later that day ,[MASK:before] merging with another trough on the[MASK:next] day . The storm was the first[MASK:cycl][MASK:one] over Sri Lanka with winds[KEEP:of] at least hurricane strength since a 110 mph ([MASK:175] km/[MASK:h] ) cyclone[MASK:hit] in the 1978 season , as[MASK:well] as the first tropical storm to[MASK:hit] the island since 1992 . The storm was also the[RAND:pact<-first] December tropical cyclone of hurricane intensity in the Bay of Bengal since 1996 . It[MASK:was] reportedly passable on[MASK:foot][RAND:festive<-until] the 15th century , when storms deepened the channel[MASK::] temple records seem to say[KEEP:that] Adam 's Bridge was completely above sea level until it[MASK:broke] in a cyclone in 1480 . It produced heavy rainfall and strong winds , damaging or[MASK:destroying] tens of thousands of houses and leaving up to 500,000 homeless[MASK:.] at least nine people died as a result of the cyclone .</s>"
+      }
+    }
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "seed": 42,
+    "exposure_id": 0,
+    "category": "limited_event_availability_collapse",
+    "description": "Window with fewer total event tokens than nominal cap R: all three event-aware methods (M2, M3, M4) naturally select the exact same complete event triggers and fall back identically.",
+    "doc_id": "0da93a338159066f9c860d0fc4c92b30",
+    "title": "1960 VFL Grand Final",
+    "window_id": "0da93a338159066f9c860d0fc4c92b30__L512_O00_W000",
+    "seq_len": 261,
+    "num_eligible_tokens": 259,
+    "original_text": " The 1960 VFL Grand Final was an Australian rules football game contested between the Melbourne Football Club and Collingwood Football Club , held at the Melbourne Cricket Ground in Melbourne on 24 September 1960 in extremely wet conditions due to persistent rain during the previous week . It was the 64th annual Grand Final of the Victorian Football League , staged to determine the premiers for the 1960 VFL season . The match , attended despite the conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points , marking that club 's 11th premiership victory . Collingwood ’ s score stands as the lowest it has kicked since the sixth round of `` 1900 '' , and its sixth-lowest ever . Their four scoring shots is the second-lowest by any team since the tenth round of 1908 , with only Fitzroy against Footscray in 1953 having fewer . Even the two goals the Magpies did score were regarded as very lucky . One was from a long kick that just made the distance , and the other was after an easy mark by Melbourne full back Tassie Johnson was dropped in the goal square . This was Melbourne 's seventh premiership appearance in successive seasons , having won all these contests except the 1954 VFL Grand Final and 1958 VFL Grand Final .",
+    "event_triggers": [
+      {
+        "mention_id": "c1bf5b8d0a90067862545100f94367ea",
+        "event_id": "EVENT_7da09631fd556a6b723e3fdc07a85139",
+        "trigger_word": "contested",
+        "window_subword_span": [
+          13,
+          14
+        ],
+        "tokens": [
+          "Ġcontested"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "c0ea555e8c2de0a3761ab35f2c33ed1a",
+        "event_id": "EVENT_7e1410f18f396b4dcb1cf96b899917fa",
+        "trigger_word": "determine",
+        "window_subword_span": [
+          67,
+          68
+        ],
+        "tokens": [
+          "Ġdetermine"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "b0343573e4ea9c89f9934c8bd5879dd4",
+        "event_id": "EVENT_b4c8842fe5b7445930b7d2a7285cfca6",
+        "trigger_word": "marking",
+        "window_subword_span": [
+          102,
+          103
+        ],
+        "tokens": [
+          "Ġmarking"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "f70dcb14688004fc6d0c69f01fc344fd",
+        "event_id": "EVENT_7c1056dcd66a5001a9258f0f7dcc50ea",
+        "trigger_word": "shots",
+        "window_subword_span": [
+          147,
+          148
+        ],
+        "tokens": [
+          "Ġshots"
+        ],
+        "is_true_causal": false,
+        "causal_role": "neither",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "05882ac819dd3ae5ff7e06decaa68753",
+        "event_id": "EVENT_5b03f202011b5b1c9089ca18f5317f1d",
+        "trigger_word": "score",
+        "window_subword_span": [
+          186,
+          187
+        ],
+        "tokens": [
+          "Ġscore"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "1ff43fc47b3308f4fa910ab9f88333a1",
+        "event_id": "EVENT_014506577b3ab41488641abfc39fbde6",
+        "trigger_word": "kick",
+        "window_subword_span": [
+          198,
+          199
+        ],
+        "tokens": [
+          "Ġkick"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": false
+      },
+      {
+        "mention_id": "5a583aa0b7fda21f77f40f001c69b7ae",
+        "event_id": "EVENT_92a406c9a0583363f30a7f8aaf3637b6",
+        "trigger_word": "made",
+        "window_subword_span": [
+          201,
+          202
+        ],
+        "tokens": [
+          "Ġmade"
+        ],
+        "is_true_causal": true,
+        "causal_role": "both",
+        "is_m4_shuffled_participant": true
+      }
+    ],
+    "methods": {
+      "M1": {
+        "total_budget_B": 39,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          12,
+          13,
+          23,
+          45,
+          61,
+          67,
+          79,
+          83,
+          90,
+          91,
+          97,
+          107,
+          110,
+          123,
+          124,
+          125,
+          133,
+          142,
+          148,
+          151,
+          161,
+          172,
+          180,
+          187,
+          188,
+          192,
+          196,
+          198,
+          201,
+          206,
+          207,
+          214,
+          216,
+          225,
+          232,
+          234,
+          247,
+          254,
+          257
+        ],
+        "selected_event_positions": [
+          13,
+          67,
+          198,
+          201
+        ],
+        "selected_non_event_positions": [
+          12,
+          23,
+          45,
+          61,
+          79,
+          83,
+          90,
+          91,
+          97,
+          107,
+          110,
+          123,
+          124,
+          125,
+          133,
+          142,
+          148,
+          151,
+          161,
+          172,
+          180,
+          187,
+          188,
+          192,
+          196,
+          206,
+          207,
+          214,
+          216,
+          225,
+          232,
+          234,
+          247,
+          254,
+          257
+        ],
+        "selected_event_tokens": [
+          "Ġcontested",
+          "Ġdetermine",
+          "Ġkick",
+          "Ġmade"
+        ],
+        "selected_mention_ids": [
+          "c1bf5b8d0a90067862545100f94367ea",
+          "c0ea555e8c2de0a3761ab35f2c33ed1a",
+          "1ff43fc47b3308f4fa910ab9f88333a1",
+          "5a583aa0b7fda21f77f40f001c69b7ae"
+        ],
+        "num_event_tokens": 4,
+        "num_true_causal_tokens": 3,
+        "num_other_event_tokens": 1,
+        "num_non_event_tokens": 35,
+        "num_shuffled_participant_tokens": 3,
+        "corruption_counts": {
+          "mask": 34,
+          "random": 2,
+          "keep": 3
+        },
+        "corrupted_decoded_text": "<s> The 1960 VFL Grand Final was an Australian rules football<mask>576 between the Melbourne Football Club and Collingwood<mask> Club , held at the Melbourne Cricket Ground in Melbourne on 24 September 1960 in extremely wet conditions due to persistent<mask> during the previous week . It was the 64th annual Grand Final of the<mask> Football League , staged to<mask> the premiers for the 1960 VFL season . The<mask> , attended despite<mask> conditions by 97,457 spectators<mask> was won by Melbourne by a<mask> of 48 points , marking that club 's<mask>th prem<mask> victory . Collingwood ’ s score stands as theiets<mask><mask> kicked since the sixth round of ``<mask> '' , and its sixth-lowest<mask> . Their four scoring shots<mask> the second<mask>lowest by any team since the tenth round<mask> 1908 , with only Fitzroy against Footscray<mask> 1953 having fewer . Even the two<mask> the Magpies did score<mask><mask> as very lucky<mask> One was from<mask> long<mask> that just<mask> the distance , and<mask><mask> was after an easy mark by<mask> full back Tassie Johnson was dropped in the<mask> square . This was Melbourne '<mask> seventh<mask>iership appearance in successive seasons , having won all these contests except the 1954 VFL Grand Final and<mask> VFL<mask> Final .</s>",
+        "annotated_corruption_view": "<s> The 1960 VFL Grand Final was an Australian rules football[MASK:game][RAND:576<-contested] between the Melbourne Football Club and Collingwood[MASK:Football] Club , held at the Melbourne Cricket Ground in Melbourne on 24 September 1960 in extremely wet conditions due to persistent[MASK:rain] during the previous week . It was the 64th annual Grand Final of the[MASK:Victorian] Football League , staged to[MASK:determine] the premiers for the 1960 VFL season . The[MASK:match] , attended despite[MASK:the] conditions by 97,457 spectators[MASK:,][KEEP:was] won by Melbourne by a[MASK:margin] of 48 points , marking that club 's[MASK:11]th prem[MASK:iership] victory . Collingwood âĢĻ s score stands as the[RAND:iets<-lowest][MASK:it][MASK:has] kicked since the sixth round of ``[MASK:1900] '' , and its sixth-lowest[MASK:ever] . Their four scoring shots[MASK:is] the second[MASK:-]lowest by any team since the tenth round[MASK:of] 1908 , with only Fitzroy against Footscray[MASK:in] 1953 having fewer . Even the two[MASK:goals] the Magpies did score[MASK:were][MASK:regarded] as very lucky[MASK:.] One was from[MASK:a] long[MASK:kick] that just[MASK:made] the distance , and[MASK:the][MASK:other] was after an easy mark by[MASK:Melbourne] full[KEEP:back] Tassie Johnson was dropped in the[MASK:goal] square . This was Melbourne '[MASK:s] seventh[MASK:prem]iership appearance in successive seasons , having won all these contests except[KEEP:the] 1954 VFL Grand Final and[MASK:1958] VFL[MASK:Grand] Final .</s>"
+      },
+      "M2": {
+        "total_budget_B": 39,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          9,
+          13,
+          19,
+          23,
+          31,
+          43,
+          47,
+          48,
+          53,
+          59,
+          63,
+          64,
+          65,
+          67,
+          68,
+          71,
+          76,
+          83,
+          102,
+          107,
+          108,
+          111,
+          124,
+          131,
+          141,
+          147,
+          153,
+          162,
+          171,
+          183,
+          186,
+          198,
+          201,
+          208,
+          212,
+          227,
+          236,
+          247,
+          252
+        ],
+        "selected_event_positions": [
+          13,
+          67,
+          102,
+          147,
+          186,
+          198,
+          201
+        ],
+        "selected_non_event_positions": [
+          9,
+          19,
+          23,
+          31,
+          43,
+          47,
+          48,
+          53,
+          59,
+          63,
+          64,
+          65,
+          68,
+          71,
+          76,
+          83,
+          107,
+          108,
+          111,
+          124,
+          131,
+          141,
+          153,
+          162,
+          171,
+          183,
+          208,
+          212,
+          227,
+          236,
+          247,
+          252
+        ],
+        "selected_event_tokens": [
+          "Ġcontested",
+          "Ġdetermine",
+          "Ġmarking",
+          "Ġshots",
+          "Ġscore",
+          "Ġkick",
+          "Ġmade"
+        ],
+        "selected_mention_ids": [
+          "c1bf5b8d0a90067862545100f94367ea",
+          "c0ea555e8c2de0a3761ab35f2c33ed1a",
+          "b0343573e4ea9c89f9934c8bd5879dd4",
+          "f70dcb14688004fc6d0c69f01fc344fd",
+          "05882ac819dd3ae5ff7e06decaa68753",
+          "1ff43fc47b3308f4fa910ab9f88333a1",
+          "5a583aa0b7fda21f77f40f001c69b7ae"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 5,
+        "num_other_event_tokens": 2,
+        "num_non_event_tokens": 32,
+        "num_shuffled_participant_tokens": 5,
+        "corruption_counts": {
+          "mask": 33,
+          "random": 4,
+          "keep": 2
+        },
+        "corrupted_decoded_text": "<s> The 1960 VFL Grand Final was an<mask> rules football game576 between the Melbourne Football Club<mask> Collingwood<mask> Club , held at the Melbourne Cricket<mask> in Melbourne on 24 September 1960 in extremely wet conditions due<mask> persistent rain during<mask><mask> week . It was AU 64th annual Grand Final<mask> the Victorian Football<mask><mask><mask> to<mask><mask> premiers<mask> the 1960 VFL<mask> . The match , attended despite<mask> conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points ,952 that club 's<mask><mask> premiership<mask> . Collingwood ’ s score stands as the lowest<mask> has kicked since the sixth round<mask> `` 1900 '' , and its sixth-low<mask> ever . Their four scoring<mask> is the second-low<mask> by any team since the tenth round of 1908 , with only Fitzroy against Footscpayment in 1953 having fewer . Even the two goals the Mag<mask>ies did<mask> were regarded as very lucky . One was from a long<mask> that just<mask> the distance , and the other<mask> after an easy<mask> by Melbourne full back Tassie Johnson was dropped in the goal square<mask> This was Melbourne 's seventh premiership<mask> in successive seasons , having won all these contests except the 1954 VFL Grand<mask> and 1958 VFL Grand Final .</s>",
+        "annotated_corruption_view": "<s> The 1960 VFL Grand Final was an[MASK:Australian] rules football game[RAND:576<-contested] between the Melbourne Football Club[MASK:and] Collingwood[MASK:Football] Club , held at the Melbourne Cricket[MASK:Ground] in Melbourne on 24 September 1960 in extremely wet conditions due[MASK:to] persistent rain during[MASK:the][MASK:previous] week . It was[RAND:AU<-the] 64th annual Grand Final[MASK:of] the Victorian Football[MASK:League][MASK:,][MASK:staged] to[MASK:determine][MASK:the] premiers[MASK:for] the 1960 VFL[MASK:season] . The match , attended despite[MASK:the] conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points ,[RAND:952<-marking] that club 's[MASK:11][MASK:th] premiership[MASK:victory] . Collingwood âĢĻ s score stands as the lowest[MASK:it] has kicked since the sixth round[MASK:of] `` 1900 '' , and its sixth-low[MASK:est] ever . Their four scoring[MASK:shots] is the second-low[MASK:est] by any team since the tenth round of[KEEP:1908] , with only Fitzroy against Footsc[RAND:payment<-ray] in 1953 having fewer . Even the two goals the Mag[MASK:p]ies did[MASK:score] were regarded as very lucky . One was from a long[MASK:kick] that just[MASK:made] the distance , and the other[MASK:was] after an easy[MASK:mark] by Melbourne full back Tassie Johnson was dropped in the goal square[MASK:.] This was Melbourne 's seventh premiership[MASK:appearance] in successive seasons , having won all these contests except[KEEP:the] 1954 VFL Grand[MASK:Final] and 1958 VFL Grand Final .</s>"
+      },
+      "M3": {
+        "total_budget_B": 39,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          9,
+          13,
+          19,
+          23,
+          31,
+          43,
+          47,
+          48,
+          53,
+          59,
+          63,
+          64,
+          65,
+          67,
+          68,
+          71,
+          76,
+          83,
+          102,
+          107,
+          108,
+          111,
+          124,
+          131,
+          141,
+          147,
+          153,
+          162,
+          171,
+          183,
+          186,
+          198,
+          201,
+          208,
+          212,
+          227,
+          236,
+          247,
+          252
+        ],
+        "selected_event_positions": [
+          13,
+          67,
+          102,
+          147,
+          186,
+          198,
+          201
+        ],
+        "selected_non_event_positions": [
+          9,
+          19,
+          23,
+          31,
+          43,
+          47,
+          48,
+          53,
+          59,
+          63,
+          64,
+          65,
+          68,
+          71,
+          76,
+          83,
+          107,
+          108,
+          111,
+          124,
+          131,
+          141,
+          153,
+          162,
+          171,
+          183,
+          208,
+          212,
+          227,
+          236,
+          247,
+          252
+        ],
+        "selected_event_tokens": [
+          "Ġcontested",
+          "Ġdetermine",
+          "Ġmarking",
+          "Ġshots",
+          "Ġscore",
+          "Ġkick",
+          "Ġmade"
+        ],
+        "selected_mention_ids": [
+          "c1bf5b8d0a90067862545100f94367ea",
+          "c0ea555e8c2de0a3761ab35f2c33ed1a",
+          "b0343573e4ea9c89f9934c8bd5879dd4",
+          "f70dcb14688004fc6d0c69f01fc344fd",
+          "05882ac819dd3ae5ff7e06decaa68753",
+          "1ff43fc47b3308f4fa910ab9f88333a1",
+          "5a583aa0b7fda21f77f40f001c69b7ae"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 5,
+        "num_other_event_tokens": 2,
+        "num_non_event_tokens": 32,
+        "num_shuffled_participant_tokens": 5,
+        "corruption_counts": {
+          "mask": 33,
+          "random": 4,
+          "keep": 2
+        },
+        "corrupted_decoded_text": "<s> The 1960 VFL Grand Final was an<mask> rules football game576 between the Melbourne Football Club<mask> Collingwood<mask> Club , held at the Melbourne Cricket<mask> in Melbourne on 24 September 1960 in extremely wet conditions due<mask> persistent rain during<mask><mask> week . It was AU 64th annual Grand Final<mask> the Victorian Football<mask><mask><mask> to<mask><mask> premiers<mask> the 1960 VFL<mask> . The match , attended despite<mask> conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points ,952 that club 's<mask><mask> premiership<mask> . Collingwood ’ s score stands as the lowest<mask> has kicked since the sixth round<mask> `` 1900 '' , and its sixth-low<mask> ever . Their four scoring<mask> is the second-low<mask> by any team since the tenth round of 1908 , with only Fitzroy against Footscpayment in 1953 having fewer . Even the two goals the Mag<mask>ies did<mask> were regarded as very lucky . One was from a long<mask> that just<mask> the distance , and the other<mask> after an easy<mask> by Melbourne full back Tassie Johnson was dropped in the goal square<mask> This was Melbourne 's seventh premiership<mask> in successive seasons , having won all these contests except the 1954 VFL Grand<mask> and 1958 VFL Grand Final .</s>",
+        "annotated_corruption_view": "<s> The 1960 VFL Grand Final was an[MASK:Australian] rules football game[RAND:576<-contested] between the Melbourne Football Club[MASK:and] Collingwood[MASK:Football] Club , held at the Melbourne Cricket[MASK:Ground] in Melbourne on 24 September 1960 in extremely wet conditions due[MASK:to] persistent rain during[MASK:the][MASK:previous] week . It was[RAND:AU<-the] 64th annual Grand Final[MASK:of] the Victorian Football[MASK:League][MASK:,][MASK:staged] to[MASK:determine][MASK:the] premiers[MASK:for] the 1960 VFL[MASK:season] . The match , attended despite[MASK:the] conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points ,[RAND:952<-marking] that club 's[MASK:11][MASK:th] premiership[MASK:victory] . Collingwood âĢĻ s score stands as the lowest[MASK:it] has kicked since the sixth round[MASK:of] `` 1900 '' , and its sixth-low[MASK:est] ever . Their four scoring[MASK:shots] is the second-low[MASK:est] by any team since the tenth round of[KEEP:1908] , with only Fitzroy against Footsc[RAND:payment<-ray] in 1953 having fewer . Even the two goals the Mag[MASK:p]ies did[MASK:score] were regarded as very lucky . One was from a long[MASK:kick] that just[MASK:made] the distance , and the other[MASK:was] after an easy[MASK:mark] by Melbourne full back Tassie Johnson was dropped in the goal square[MASK:.] This was Melbourne 's seventh premiership[MASK:appearance] in successive seasons , having won all these contests except[KEEP:the] 1954 VFL Grand[MASK:Final] and 1958 VFL Grand Final .</s>"
+      },
+      "M4": {
+        "total_budget_B": 39,
+        "common_event_quota_E": 7,
+        "selected_positions": [
+          9,
+          13,
+          19,
+          23,
+          31,
+          43,
+          47,
+          48,
+          53,
+          59,
+          63,
+          64,
+          65,
+          67,
+          68,
+          71,
+          76,
+          83,
+          102,
+          107,
+          108,
+          111,
+          124,
+          131,
+          141,
+          147,
+          153,
+          162,
+          171,
+          183,
+          186,
+          198,
+          201,
+          208,
+          212,
+          227,
+          236,
+          247,
+          252
+        ],
+        "selected_event_positions": [
+          13,
+          67,
+          102,
+          147,
+          186,
+          198,
+          201
+        ],
+        "selected_non_event_positions": [
+          9,
+          19,
+          23,
+          31,
+          43,
+          47,
+          48,
+          53,
+          59,
+          63,
+          64,
+          65,
+          68,
+          71,
+          76,
+          83,
+          107,
+          108,
+          111,
+          124,
+          131,
+          141,
+          153,
+          162,
+          171,
+          183,
+          208,
+          212,
+          227,
+          236,
+          247,
+          252
+        ],
+        "selected_event_tokens": [
+          "Ġcontested",
+          "Ġdetermine",
+          "Ġmarking",
+          "Ġshots",
+          "Ġscore",
+          "Ġkick",
+          "Ġmade"
+        ],
+        "selected_mention_ids": [
+          "c1bf5b8d0a90067862545100f94367ea",
+          "c0ea555e8c2de0a3761ab35f2c33ed1a",
+          "b0343573e4ea9c89f9934c8bd5879dd4",
+          "f70dcb14688004fc6d0c69f01fc344fd",
+          "05882ac819dd3ae5ff7e06decaa68753",
+          "1ff43fc47b3308f4fa910ab9f88333a1",
+          "5a583aa0b7fda21f77f40f001c69b7ae"
+        ],
+        "num_event_tokens": 7,
+        "num_true_causal_tokens": 5,
+        "num_other_event_tokens": 2,
+        "num_non_event_tokens": 32,
+        "num_shuffled_participant_tokens": 5,
+        "corruption_counts": {
+          "mask": 33,
+          "random": 4,
+          "keep": 2
+        },
+        "corrupted_decoded_text": "<s> The 1960 VFL Grand Final was an<mask> rules football game576 between the Melbourne Football Club<mask> Collingwood<mask> Club , held at the Melbourne Cricket<mask> in Melbourne on 24 September 1960 in extremely wet conditions due<mask> persistent rain during<mask><mask> week . It was AU 64th annual Grand Final<mask> the Victorian Football<mask><mask><mask> to<mask><mask> premiers<mask> the 1960 VFL<mask> . The match , attended despite<mask> conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points ,952 that club 's<mask><mask> premiership<mask> . Collingwood ’ s score stands as the lowest<mask> has kicked since the sixth round<mask> `` 1900 '' , and its sixth-low<mask> ever . Their four scoring<mask> is the second-low<mask> by any team since the tenth round of 1908 , with only Fitzroy against Footscpayment in 1953 having fewer . Even the two goals the Mag<mask>ies did<mask> were regarded as very lucky . One was from a long<mask> that just<mask> the distance , and the other<mask> after an easy<mask> by Melbourne full back Tassie Johnson was dropped in the goal square<mask> This was Melbourne 's seventh premiership<mask> in successive seasons , having won all these contests except the 1954 VFL Grand<mask> and 1958 VFL Grand Final .</s>",
+        "annotated_corruption_view": "<s> The 1960 VFL Grand Final was an[MASK:Australian] rules football game[RAND:576<-contested] between the Melbourne Football Club[MASK:and] Collingwood[MASK:Football] Club , held at the Melbourne Cricket[MASK:Ground] in Melbourne on 24 September 1960 in extremely wet conditions due[MASK:to] persistent rain during[MASK:the][MASK:previous] week . It was[RAND:AU<-the] 64th annual Grand Final[MASK:of] the Victorian Football[MASK:League][MASK:,][MASK:staged] to[MASK:determine][MASK:the] premiers[MASK:for] the 1960 VFL[MASK:season] . The match , attended despite[MASK:the] conditions by 97,457 spectators , was won by Melbourne by a margin of 48 points ,[RAND:952<-marking] that club 's[MASK:11][MASK:th] premiership[MASK:victory] . Collingwood âĢĻ s score stands as the lowest[MASK:it] has kicked since the sixth round[MASK:of] `` 1900 '' , and its sixth-low[MASK:est] ever . Their four scoring[MASK:shots] is the second-low[MASK:est] by any team since the tenth round of[KEEP:1908] , with only Fitzroy against Footsc[RAND:payment<-ray] in 1953 having fewer . Even the two goals the Mag[MASK:p]ies did[MASK:score] were regarded as very lucky . One was from a long[MASK:kick] that just[MASK:made] the distance , and the other[MASK:was] after an easy[MASK:mark] by Melbourne full back Tassie Johnson was dropped in the goal square[MASK:.] This was Melbourne 's seventh premiership[MASK:appearance] in successive seasons , having won all these contests except[KEEP:the] 1954 VFL Grand[MASK:Final] and 1958 VFL Grand Final .</s>"
+      }
+    }
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "seed": 42,
+    "exposure_id": 0,
+    "category": "degenerate_all_causal_document",
+    "description": "Document where 100% of annotated events are causal participants: event-level shuffling preserves all labels naturally, so M2, M3, and M4 all draw from 100% causal triggers.",
+    "doc_id": "2bdc769324f0ac7517c207c22f555e9f",
+    "title": "Hurricane Ignacio (1985)",
+    "window_id": "2bdc769324f0ac7517c207c22f555e9f__L512_O00_W000",
+    "seq_len": 150,
+    "num_eligible_tokens": 148,
+    "original_text": " Hurricane Ignacio threatened Hawaii during July 1985 . A tropical depression formed on July 21 far from land . it became tropical storm ignacio later that day . Ignacio then rapidly intensified and peaked with 130 mph ( 215 km/h ) winds on July 24 . Ignacio weakened quickly , though it briefly leveled off in intensity as a Category 2 hurricane . Ignacio was downgraded into a tropical storm on July 26 while passing south of Hawaii . Continuing to weaken , Ignacio dissipated on July 27 . A hurricane watch was briefly issued for the Hawaiian Islands even though the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light rainfall to the islands . A few roads were closed , but otherwise , damage was minimal .",
+    "event_triggers": [
+      {
+        "mention_id": "060e30fd36f58ed8e3d686d33f66d3a1",
+        "event_id": "EVENT_4faf65d6260a4dcbb8d48a37803e6b74",
+        "trigger_word": "threatened",
+        "window_subword_span": [
+          4,
+          5
+        ],
+        "tokens": [
+          "Ġthreatened"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "debe47db2aad4666f3712b7b6da7f172",
+        "event_id": "EVENT_16b8f0b1de2d9469c7203779440f40f0",
+        "trigger_word": "formed",
+        "window_subword_span": [
+          13,
+          14
+        ],
+        "tokens": [
+          "Ġformed"
+        ],
+        "is_true_causal": true,
+        "causal_role": "source",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "ccf51679539a13d3f3bfc938db513997",
+        "event_id": "EVENT_7be49d0e35e9de551b3e4eae91dfd721",
+        "trigger_word": "became",
+        "window_subword_span": [
+          22,
+          23
+        ],
+        "tokens": [
+          "Ġbecame"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "01bac496cb65bdca55099e5257993485",
+        "event_id": "EVENT_c16c683301992041faa23c14562b3ef5",
+        "trigger_word": "intensified",
+        "window_subword_span": [
+          35,
+          36
+        ],
+        "tokens": [
+          "Ġintensified"
+        ],
+        "is_true_causal": true,
+        "causal_role": "both",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "c7ea660b31012e754c1a0456e5f6c1e4",
+        "event_id": "EVENT_ea9cac68574c89c538cb9641ac9c956c",
+        "trigger_word": "peaked",
+        "window_subword_span": [
+          37,
+          38
+        ],
+        "tokens": [
+          "Ġpeaked"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "bcd39fce8775013e80d2150fcdc8af2f",
+        "event_id": "EVENT_3d9c76becac7eed528e16bd774097898",
+        "trigger_word": "weakened",
+        "window_subword_span": [
+          54,
+          55
+        ],
+        "tokens": [
+          "Ġweakened"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "f06f1fcc7a84a299f7c9852903a53507",
+        "event_id": "EVENT_1e50c140ef453f509c9a5faafbaba37b",
+        "trigger_word": "leveled",
+        "window_subword_span": [
+          60,
+          61
+        ],
+        "tokens": [
+          "Ġleveled"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "6f457b00317cf1eaaf991eda10203ebe",
+        "event_id": "EVENT_db291baa7c3dd4280993920535886a04",
+        "trigger_word": "downgraded",
+        "window_subword_span": [
+          73,
+          75
+        ],
+        "tokens": [
+          "Ġdown",
+          "graded"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "a2fa610512e5c1124895ee6d59a1d6f1",
+        "event_id": "EVENT_a99e4ba7ce281127492ba12fc5a5ab5e",
+        "trigger_word": "passing",
+        "window_subword_span": [
+          83,
+          84
+        ],
+        "tokens": [
+          "Ġpassing"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "ba1ef8931761e678151d228e85c5f9d6",
+        "event_id": "EVENT_c08e0b801461ad18ba1d3f6d8c2be3eb",
+        "trigger_word": "weaken",
+        "window_subword_span": [
+          90,
+          91
+        ],
+        "tokens": [
+          "Ġweaken"
+        ],
+        "is_true_causal": true,
+        "causal_role": "both",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "37276a555e454f7e8a92b542f637c081",
+        "event_id": "EVENT_9af5bc7c699917ffddc1cec2adbb73a8",
+        "trigger_word": "dissipated",
+        "window_subword_span": [
+          94,
+          96
+        ],
+        "tokens": [
+          "Ġdissip",
+          "ated"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "7dba647dc99f6adb5285df9c074e2ba7",
+        "event_id": "EVENT_479c7f1b50fd6e630f1ce573a94b1e45",
+        "trigger_word": "issued",
+        "window_subword_span": [
+          105,
+          106
+        ],
+        "tokens": [
+          "Ġissued"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "c835d0114a7a67e669e50dd3d8acb5cb",
+        "event_id": "EVENT_dbf7480c8c00373102af8de9094b2a51",
+        "trigger_word": "dropped",
+        "window_subword_span": [
+          115,
+          116
+        ],
+        "tokens": [
+          "Ġdropped"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "0aeed3fb38a63a950371985a2159cfc4",
+        "event_id": "EVENT_a1bcb4315bd9f6d96b365d7531a15caa",
+        "trigger_word": "weakened",
+        "window_subword_span": [
+          119,
+          120
+        ],
+        "tokens": [
+          "Ġweakened"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "f5ec6da3c3e9beadb774cbfabba9345e",
+        "event_id": "EVENT_abc6a55995b00f3a45cfba00d7cca5f2",
+        "trigger_word": "brought",
+        "window_subword_span": [
+          126,
+          127
+        ],
+        "tokens": [
+          "Ġbrought"
+        ],
+        "is_true_causal": true,
+        "causal_role": "both",
+        "is_m4_shuffled_participant": true
+      },
+      {
+        "mention_id": "25b0efb123559c3101d8c112375274bf",
+        "event_id": "EVENT_878fda11d8edaede5b20fc61737e2738",
+        "trigger_word": "closed",
+        "window_subword_span": [
+          140,
+          141
+        ],
+        "tokens": [
+          "Ġclosed"
+        ],
+        "is_true_causal": true,
+        "causal_role": "target",
+        "is_m4_shuffled_participant": true
+      }
+    ],
+    "methods": {
+      "M1": {
+        "total_budget_B": 22,
+        "common_event_quota_E": 6,
+        "selected_positions": [
+          4,
+          25,
+          26,
+          36,
+          37,
+          46,
+          48,
+          50,
+          51,
+          71,
+          84,
+          88,
+          92,
+          94,
+          101,
+          104,
+          106,
+          109,
+          110,
+          111,
+          133,
+          141
+        ],
+        "selected_event_positions": [
+          4,
+          37,
+          94
+        ],
+        "selected_non_event_positions": [
+          25,
+          26,
+          36,
+          46,
+          48,
+          50,
+          51,
+          71,
+          84,
+          88,
+          92,
+          101,
+          104,
+          106,
+          109,
+          110,
+          111,
+          133,
+          141
+        ],
+        "selected_event_tokens": [
+          "Ġthreatened",
+          "Ġpeaked",
+          "Ġdissip"
+        ],
+        "selected_mention_ids": [
+          "060e30fd36f58ed8e3d686d33f66d3a1",
+          "c7ea660b31012e754c1a0456e5f6c1e4"
+        ],
+        "num_event_tokens": 3,
+        "num_true_causal_tokens": 3,
+        "num_other_event_tokens": 0,
+        "num_non_event_tokens": 19,
+        "num_shuffled_participant_tokens": 3,
+        "corruption_counts": {
+          "mask": 17,
+          "random": 4,
+          "keep": 1
+        },
+        "corrupted_decoded_text": "<s> Hurricane Ignacio<mask> Hawaii during July 1985 . A tropical depression formed on July 21 far from land . it became tropical storm<mask> needless later that day . Ignacio then rapidly intensified<mask><mask> with 130 mph ( 215 km/h<mask> winds unexpl July<mask><mask> Ignacio weakened quickly , though it briefly leveled off in intensity as a Category 2 hurricane . Ign unbelievable was downgraded into a tropical storm on July 26 while passing<mask> of Hawaii .<mask> to weaken ,<mask>acio Undeadated on July 27 . A<mask> watch was briefly issued<mask> the Hawaiian<mask><mask><mask> the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light rainfall to<mask> islands . A few roads were closed<mask> but otherwise , damage was minimal .</s>",
+        "annotated_corruption_view": "<s> Hurricane Ignacio[MASK:threatened] Hawaii during July 1985 . A tropical depression formed on July 21 far from land . it became tropical storm[MASK:ign][RAND:needless<-acio] later that day . Ignacio then rapidly intensified[MASK:and][MASK:peaked] with 130 mph ( 215 km/h[MASK:)] winds[RAND:unexpl<-on] July[MASK:24][MASK:.] Ignacio weakened quickly , though it briefly leveled off in intensity as a Category 2 hurricane . Ign[RAND:unbelievable<-acio] was downgraded into a tropical storm on July 26 while passing[MASK:south] of Hawaii .[MASK:Continuing] to weaken ,[MASK:Ign]acio[RAND:Undead<-dissip]ated on July 27 . A[MASK:hurricane] watch was[KEEP:briefly] issued[MASK:for] the Hawaiian[MASK:Islands][MASK:even][MASK:though] the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light rainfall to[MASK:the] islands . A few roads were closed[MASK:,] but otherwise , damage was minimal .</s>"
+      },
+      "M2": {
+        "total_budget_B": 22,
+        "common_event_quota_E": 6,
+        "selected_positions": [
+          10,
+          12,
+          13,
+          21,
+          23,
+          29,
+          38,
+          42,
+          54,
+          56,
+          58,
+          68,
+          85,
+          90,
+          92,
+          94,
+          95,
+          105,
+          106,
+          131,
+          138,
+          142
+        ],
+        "selected_event_positions": [
+          13,
+          54,
+          90,
+          94,
+          95,
+          105
+        ],
+        "selected_non_event_positions": [
+          10,
+          12,
+          21,
+          23,
+          29,
+          38,
+          42,
+          56,
+          58,
+          68,
+          85,
+          92,
+          106,
+          131,
+          138,
+          142
+        ],
+        "selected_event_tokens": [
+          "Ġformed",
+          "Ġweakened",
+          "Ġweaken",
+          "Ġdissip",
+          "ated",
+          "Ġissued"
+        ],
+        "selected_mention_ids": [
+          "debe47db2aad4666f3712b7b6da7f172",
+          "bcd39fce8775013e80d2150fcdc8af2f",
+          "ba1ef8931761e678151d228e85c5f9d6",
+          "37276a555e454f7e8a92b542f637c081",
+          "7dba647dc99f6adb5285df9c074e2ba7"
+        ],
+        "num_event_tokens": 6,
+        "num_true_causal_tokens": 6,
+        "num_other_event_tokens": 0,
+        "num_non_event_tokens": 16,
+        "num_shuffled_participant_tokens": 6,
+        "corruption_counts": {
+          "mask": 16,
+          "random": 4,
+          "keep": 2
+        },
+        "corrupted_decoded_text": "<s> Hurricane Ignacio threatened Hawaii during July 1985 .<mask> tropical<mask> Sicily on July 21 far from land .<mask> became<mask> storm ignacio later that<mask> . Ignacio then rapidly intensified and peaked with 130 mph (<mask> km/h ) winds on July 24 . Ignacio<mask> quickly exposes though it briefly leveled off in intensity as a Category 2<mask> . Ignacio was downgraded into a tropical storm on July 26 while passing south<mask> Hawaii . Continuing to embold ,<mask>acio Undead<mask> on July 27 . A hurricane watch was briefly<mask><mask> the Hawaiian Islands even though the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light<mask> to the islands . A few<mask> were closed ,<mask> otherwise , damage was minimal .</s>",
+        "annotated_corruption_view": "<s> Hurricane Ignacio threatened Hawaii during July 1985 .[MASK:A] tropical[MASK:depression][RAND:Sicily<-formed] on July 21 far from land .[MASK:it] became[MASK:tropical] storm ignacio later that[MASK:day] . Ignacio then rapidly intensified and peaked[KEEP:with] 130 mph ([MASK:215] km/h ) winds on July 24 . Ignacio[MASK:weakened] quickly[RAND:exposes<-,] though[KEEP:it] briefly leveled off in intensity as a Category 2[MASK:hurricane] . Ignacio was downgraded into a tropical storm on July 26 while passing south[MASK:of] Hawaii . Continuing to[RAND:embold<-weaken] ,[MASK:Ign]acio[RAND:Undead<-dissip][MASK:ated] on July 27 . A hurricane watch was briefly[MASK:issued][MASK:for] the Hawaiian Islands even though the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light[MASK:rainfall] to the islands . A few[MASK:roads] were closed ,[MASK:but] otherwise , damage was minimal .</s>"
+      },
+      "M3": {
+        "total_budget_B": 22,
+        "common_event_quota_E": 6,
+        "selected_positions": [
+          4,
+          10,
+          12,
+          13,
+          21,
+          23,
+          29,
+          38,
+          42,
+          56,
+          58,
+          68,
+          83,
+          85,
+          90,
+          92,
+          94,
+          95,
+          106,
+          131,
+          138,
+          142
+        ],
+        "selected_event_positions": [
+          4,
+          13,
+          83,
+          90,
+          94,
+          95
+        ],
+        "selected_non_event_positions": [
+          10,
+          12,
+          21,
+          23,
+          29,
+          38,
+          42,
+          56,
+          58,
+          68,
+          85,
+          92,
+          106,
+          131,
+          138,
+          142
+        ],
+        "selected_event_tokens": [
+          "Ġthreatened",
+          "Ġformed",
+          "Ġpassing",
+          "Ġweaken",
+          "Ġdissip",
+          "ated"
+        ],
+        "selected_mention_ids": [
+          "060e30fd36f58ed8e3d686d33f66d3a1",
+          "debe47db2aad4666f3712b7b6da7f172",
+          "a2fa610512e5c1124895ee6d59a1d6f1",
+          "ba1ef8931761e678151d228e85c5f9d6",
+          "37276a555e454f7e8a92b542f637c081"
+        ],
+        "num_event_tokens": 6,
+        "num_true_causal_tokens": 6,
+        "num_other_event_tokens": 0,
+        "num_non_event_tokens": 16,
+        "num_shuffled_participant_tokens": 6,
+        "corruption_counts": {
+          "mask": 16,
+          "random": 4,
+          "keep": 2
+        },
+        "corrupted_decoded_text": "<s> Hurricane Ignacio<mask> Hawaii during July 1985 .<mask> tropical<mask> Sicily on July 21 far from land .<mask> became<mask> storm ignacio later that<mask> . Ignacio then rapidly intensified and peaked with 130 mph (<mask> km/h ) winds on July 24 . Ignacio weakened quickly exposes though it briefly leveled off in intensity as a Category 2<mask> . Ignacio was downgraded into a tropical storm on July 26 while<mask> south<mask> Hawaii . Continuing to embold ,<mask>acio Undead<mask> on July 27 . A hurricane watch was briefly issued<mask> the Hawaiian Islands even though the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light<mask> to the islands . A few<mask> were closed ,<mask> otherwise , damage was minimal .</s>",
+        "annotated_corruption_view": "<s> Hurricane Ignacio[MASK:threatened] Hawaii during July 1985 .[MASK:A] tropical[MASK:depression][RAND:Sicily<-formed] on July 21 far from land .[MASK:it] became[MASK:tropical] storm ignacio later that[MASK:day] . Ignacio then rapidly intensified and peaked[KEEP:with] 130 mph ([MASK:215] km/h ) winds on July 24 . Ignacio weakened quickly[RAND:exposes<-,] though[KEEP:it] briefly leveled off in intensity as a Category 2[MASK:hurricane] . Ignacio was downgraded into a tropical storm on July 26 while[MASK:passing] south[MASK:of] Hawaii . Continuing to[RAND:embold<-weaken] ,[MASK:Ign]acio[RAND:Undead<-dissip][MASK:ated] on July 27 . A hurricane watch was briefly issued[MASK:for] the Hawaiian Islands even though the watch was dropped when Ignacio weakened . However , Ignacio still brought high waves and light[MASK:rainfall] to the islands . A few[MASK:roads] were closed ,[MASK:but] otherwise , damage was minimal .</s>"
+      },
+      "M4": {
+        "total_budget_B": 22,
+        "common_event_quota_E": 6,
+        "selected_positions": [
+          10,
+          12,
+          21,
+          23,
+          29,
+          37,
+          38,
+          42,
+          56,
+          58,
+          68,
+          73,
+          74,
+          85,
+          90,
+          92,
+          106,
+          115,
+          119,
+          131,
+          138,
+          142
+        ],
+        "selected_event_positions": [
+          37,
+          73,
+          74,
+          90,
+          115,
+          119
+        ],
+        "selected_non_event_positions": [
+          10,
+          12,
+          21,
+          23,
+          29,
+          38,
+          42,
+          56,
+          58,
+          68,
+          85,
+          92,
+          106,
+          131,
+          138,
+          142
+        ],
+        "selected_event_tokens": [
+          "Ġpeaked",
+          "Ġdown",
+          "graded",
+          "Ġweaken",
+          "Ġdropped",
+          "Ġweakened"
+        ],
+        "selected_mention_ids": [
+          "c7ea660b31012e754c1a0456e5f6c1e4",
+          "6f457b00317cf1eaaf991eda10203ebe",
+          "ba1ef8931761e678151d228e85c5f9d6",
+          "c835d0114a7a67e669e50dd3d8acb5cb",
+          "0aeed3fb38a63a950371985a2159cfc4"
+        ],
+        "num_event_tokens": 6,
+        "num_true_causal_tokens": 6,
+        "num_other_event_tokens": 0,
+        "num_non_event_tokens": 16,
+        "num_shuffled_participant_tokens": 6,
+        "corruption_counts": {
+          "mask": 17,
+          "random": 3,
+          "keep": 2
+        },
+        "corrupted_decoded_text": "<s> Hurricane Ignacio threatened Hawaii during July 1985 .<mask> tropical<mask> formed on July 21 far from land .<mask> became<mask> storm ignacio later that<mask> . Ignacio then rapidly intensified and<mask> with 130 mph (<mask> km/h ) winds on July 24 . Ignacio weakened quickly exposes though it briefly leveled off in intensity as a Category 2<mask> . Ignacio was<mask> Vance into a tropical storm on July 26 while passing south<mask> Hawaii . Continuing to embold ,<mask>acio dissipated on July 27 . A hurricane watch was briefly issued<mask> the Hawaiian Islands even though the watch was<mask> when Ignacio<mask> . However , Ignacio still brought high waves and light<mask> to the islands . A few<mask> were closed ,<mask> otherwise , damage was minimal .</s>",
+        "annotated_corruption_view": "<s> Hurricane Ignacio threatened Hawaii during July 1985 .[MASK:A] tropical[MASK:depression] formed on July 21 far from land .[MASK:it] became[MASK:tropical] storm ignacio later that[MASK:day] . Ignacio then rapidly intensified and[MASK:peaked][KEEP:with] 130 mph ([MASK:215] km/h ) winds on July 24 . Ignacio weakened quickly[RAND:exposes<-,] though[KEEP:it] briefly leveled off in intensity as a Category 2[MASK:hurricane] . Ignacio was[MASK:down][RAND:Vance<-graded] into a tropical storm on July 26 while passing south[MASK:of] Hawaii . Continuing to[RAND:embold<-weaken] ,[MASK:Ign]acio dissipated on July 27 . A hurricane watch was briefly issued[MASK:for] the Hawaiian Islands even though the watch was[MASK:dropped] when Ignacio[MASK:weakened] . However , Ignacio still brought high waves and light[MASK:rainfall] to the islands . A few[MASK:roads] were closed ,[MASK:but] otherwise , damage was minimal .</s>"
+      }
+    }
+  }
+]

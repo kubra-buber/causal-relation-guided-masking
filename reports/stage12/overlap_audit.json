@@ -1,0 +1,450 @@
+{
+  "generated_utc": "2026-12-18T09:24:52.374536+00:00",
+  "maven_split_checked": "train_only",
+  "held_out_eval_accessed": false,
+  "esl_docs_checked": 258,
+  "maven_train_docs_checked": 2622,
+  "source_corpus_separation": {
+    "maven_ere_source": "English Wikipedia articles",
+    "esl_source": "ECB+ multi-outlet web news articles (e.g., BBC, NY Daily News, USA Today, LA Times, Fox News, Daily Mail)",
+    "top_esl_domains": [
+      {
+        "domain": "www.bbc.co.uk",
+        "doc_count": 9
+      },
+      {
+        "domain": "www.nydailynews.com",
+        "doc_count": 8
+      },
+      {
+        "domain": "usatoday30.usatoday.com",
+        "doc_count": 6
+      },
+      {
+        "domain": "mybroadband.co.za",
+        "doc_count": 6
+      },
+      {
+        "domain": "articles.latimes.com",
+        "doc_count": 5
+      },
+      {
+        "domain": "www.foxnews.com",
+        "doc_count": 4
+      },
+      {
+        "domain": "www.huffingtonpost.com",
+        "doc_count": 4
+      },
+      {
+        "domain": "www.dailymail.co.uk",
+        "doc_count": 4
+      },
+      {
+        "domain": "www.itv.com",
+        "doc_count": 4
+      },
+      {
+        "domain": "www.utsandiego.com",
+        "doc_count": 3
+      },
+      {
+        "domain": "sports.espn.go.com",
+        "doc_count": 3
+      },
+      {
+        "domain": "news.sky.com",
+        "doc_count": 3
+      },
+      {
+        "domain": "voices.yahoo.com",
+        "doc_count": 3
+      },
+      {
+        "domain": "www.nytimes.com",
+        "doc_count": 3
+      },
+      {
+        "domain": "www.nbcphiladelphia.com",
+        "doc_count": 3
+      }
+    ],
+    "wikipedia_url_docs_in_esl": 0
+  },
+  "article_text_duplication": {
+    "exact_normalized_text_matches": 0,
+    "exact_match_pairs": [],
+    "near_duplicates_8gram_jaccard_ge_0_20": 0,
+    "near_duplicate_pairs": [],
+    "max_8gram_jaccard_overall": 0.004505,
+    "max_5gram_jaccard_overall": 0.013986,
+    "pairs_with_8gram_ge_0_05_or_5plus_shared": [],
+    "duplicate_removal_rule": "Drop any ESL doc with exact match or 8-gram Jaccard >= 0.20 against MAVEN-ERE train; 0 ESL docs triggered removal.",
+    "esl_docs_removed_for_duplication": 0
+  },
+  "shared_real_world_event_topics_diagnostic": {
+    "note": "Shared real-world events between Wikipedia and news articles are NOT document leakage; reported separately for transparency.",
+    "topics_with_2plus_title_keyword_hits": 11,
+    "details": [
+      {
+        "esl_topic": "3",
+        "top_esl_keywords": [
+          "comeaux",
+          "prison",
+          "texas",
+          "after",
+          "escaped",
+          "arcade",
+          "joseph",
+          "aggravated",
+          "convicted",
+          "escape"
+        ],
+        "candidate_maven_titles_count": 1,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "234fa02f55d5c84810eb0d1001cb843d",
+            "title": "Sexual assault of Savannah Dietrich",
+            "overlap_words": [
+              "assault",
+              "sexual"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "8",
+        "top_esl_keywords": [
+          "police",
+          "people",
+          "athens",
+          "greek",
+          "three",
+          "measures",
+          "government",
+          "greece",
+          "parliament",
+          "strike"
+        ],
+        "candidate_maven_titles_count": 1,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "ac554419cb34a00b44909dc8f1a23c8c",
+            "title": "Minneapolis general strike of 1934",
+            "overlap_words": [
+              "general",
+              "strike"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "13",
+        "top_esl_keywords": [
+          "building",
+          "palmer",
+          "dairy",
+          "matanuska",
+          "state",
+          "alaska",
+          "there",
+          "valley",
+          "creamery",
+          "palin"
+        ],
+        "candidate_maven_titles_count": 2,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "719abd6cce4b66a368e62a916e1a8c66",
+            "title": "1997 Empire State Building shooting",
+            "overlap_words": [
+              "building",
+              "state"
+            ]
+          },
+          {
+            "maven_doc_id": "7741d6fca0330c605074989cd4cdd50b",
+            "title": "Tanana Valley State Fair",
+            "overlap_words": [
+              "state",
+              "valley"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "18",
+        "top_esl_keywords": [
+          "police",
+          "lacalamita",
+          "office",
+          "building",
+          "after",
+          "shotgun",
+          "three",
+          "accounting",
+          "monday",
+          "kafoury"
+        ],
+        "candidate_maven_titles_count": 1,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "719abd6cce4b66a368e62a916e1a8c66",
+            "title": "1997 Empire State Building shooting",
+            "overlap_words": [
+              "building",
+              "shooting"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "19",
+        "top_esl_keywords": [
+          "police",
+          "officers",
+          "shooting",
+          "after",
+          "kimani",
+          "brooklyn",
+          "people",
+          "community",
+          "vigil",
+          "times"
+        ],
+        "candidate_maven_titles_count": 2,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "79aeeced9a182d125024217697ed519b",
+            "title": "2014 People's Climate March",
+            "overlap_words": [
+              "march",
+              "people"
+            ]
+          },
+          {
+            "maven_doc_id": "b0edc8f42345aa2d4a65c136a608707e",
+            "title": "Charleston church shooting",
+            "overlap_words": [
+              "church",
+              "shooting"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "22",
+        "top_esl_keywords": [
+          "hiller",
+          "kraft",
+          "police",
+          "workers",
+          "shooting",
+          "after",
+          "plant",
+          "murder",
+          "philadelphia",
+          "other"
+        ],
+        "candidate_maven_titles_count": 1,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "719abd6cce4b66a368e62a916e1a8c66",
+            "title": "1997 Empire State Building shooting",
+            "overlap_words": [
+              "building",
+              "shooting"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "23",
+        "top_esl_keywords": [
+          "zealand",
+          "gaskin",
+          "buckley",
+          "after",
+          "rescue",
+          "climber",
+          "death",
+          "police",
+          "helicopter",
+          "about"
+        ],
+        "candidate_maven_titles_count": 3,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "1f8a15a21aec97c5d1499d5b86d92b8a",
+            "title": "1946 Australian National Airways DC-3 crash",
+            "overlap_words": [
+              "australian",
+              "national"
+            ]
+          },
+          {
+            "maven_doc_id": "3c7e3def2c8fae9d83dbffce6b67a3cf",
+            "title": "1945 Australian National Airways Stinson crash",
+            "overlap_words": [
+              "australian",
+              "national"
+            ]
+          },
+          {
+            "maven_doc_id": "56c0bdacab16dccaee1ca822e6b3d90b",
+            "title": "Question Time British National Party controversy",
+            "overlap_words": [
+              "british",
+              "national"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "33",
+        "top_esl_keywords": [
+          "horton",
+          "lopez",
+          "brooklyn",
+          "mother",
+          "zurana",
+          "shooting",
+          "trial",
+          "armstead",
+          "andrew",
+          "carrasquillo"
+        ],
+        "candidate_maven_titles_count": 1,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "51962f39236252b489e81fe21c82ccf3",
+            "title": "Chardon High School shooting",
+            "overlap_words": [
+              "school",
+              "shooting"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "35",
+        "top_esl_keywords": [
+          "williams",
+          "chargers",
+          "arrested",
+          "driving",
+          "jamal",
+          "diego",
+          "blood",
+          "suspicion",
+          "jackson",
+          "released"
+        ],
+        "candidate_maven_titles_count": 1,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "959d99db90c9d94d9aac3dcbd0c2fe0a",
+            "title": "May 2014 San Diego County wildfires",
+            "overlap_words": [
+              "county",
+              "diego"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "37",
+        "top_esl_keywords": [
+          "people",
+          "quake",
+          "injured",
+          "indonesia",
+          "province",
+          "houses",
+          "magnitude",
+          "earthquake",
+          "district",
+          "sumatra"
+        ],
+        "candidate_maven_titles_count": 3,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "0456407c93caa0add765f5f68011ec9d",
+            "title": "1931 Southwest Sumatra earthquake",
+            "overlap_words": [
+              "earthquake",
+              "sumatra"
+            ]
+          },
+          {
+            "maven_doc_id": "4866e1aa296dedb655a354cb79bec963",
+            "title": "2011 T\u014dhoku earthquake and tsunami",
+            "overlap_words": [
+              "earthquake",
+              "tsunami"
+            ]
+          },
+          {
+            "maven_doc_id": "8307a6b61b84d4eea42c1dd5e6e2cdba",
+            "title": "2006 Pangandaran earthquake and tsunami",
+            "overlap_words": [
+              "earthquake",
+              "tsunami"
+            ]
+          }
+        ]
+      },
+      {
+        "esl_topic": "41",
+        "top_esl_keywords": [
+          "sudan",
+          "south",
+          "border",
+          "state",
+          "sudanese",
+          "government",
+          "refugee",
+          "bombs",
+          "there",
+          "khartoum"
+        ],
+        "candidate_maven_titles_count": 3,
+        "sample_maven_titles": [
+          {
+            "maven_doc_id": "3a685bf531a0a729ac46836353dffd54",
+            "title": "South Sudanese Civil War",
+            "overlap_words": [
+              "south",
+              "sudanese"
+            ]
+          },
+          {
+            "maven_doc_id": "64c41d1c61e71984efd4543c0bb2a7c3",
+            "title": "North Dakota State Fair",
+            "overlap_words": [
+              "north",
+              "state"
+            ]
+          },
+          {
+            "maven_doc_id": "76207d0fdf8f2852807463b833f787a4",
+            "title": "South African Border War",
+            "overlap_words": [
+              "border",
+              "south"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "trigger_lexical_overlap_with_maven_train": {
+    "maven_train_unique_triggers": 5473,
+    "esl_unique_triggers": 1623,
+    "esl_unique_triggers_seen_in_maven_train": 921,
+    "esl_unique_trigger_type_overlap_pct": 56.75,
+    "esl_mention_occurrences_seen_in_maven_train": 3952,
+    "esl_mention_occurrence_overlap_pct": 74.09
+  },
+  "base_pretrained_model_caveat": "DistilRoBERTa-base was originally pre-trained on OpenWebText (2019), which may contain web news articles from 2012-2014 overlapping ECB+/ESL sources. Stage 12 makes NO claim that ESL text was unseen by DistilRoBERTa-base; all intermediate conditions (M0, M2-S11, M7, M8, M2-S9B, M3-M6) share the exact same DistilRoBERTa-base starting weights."
+}

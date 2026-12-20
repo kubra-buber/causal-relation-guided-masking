@@ -1,0 +1,16 @@
+{
+  "phase_timings_seconds": {
+    "downstream_frozen": 3235.01,
+    "downstream_ft_rel": 519.09,
+    "downstream_ft_concat": 430.96
+  },
+  "held_out_eval_accessed": false,
+  "unresolved_errors": [],
+  "python_version": "3.10.20",
+  "torch_version": "2.5.1+cu121",
+  "cuda_device": "NVIDIA GeForce RTX 4090",
+  "last_command": "scripts/run_stage9b.py --config configs/stage9b.yaml --phase downstream_ft_concat",
+  "total_recorded_seconds": 4185.06,
+  "total_recorded_minutes": 69.75,
+  "generated_utc": "2026-12-17T14:58:53.666228+00:00"
+}

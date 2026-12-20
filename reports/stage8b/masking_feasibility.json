@@ -1,0 +1,164 @@
+{
+  "num_train_windows": 2988,
+  "windows_with_ge_1_causal_edge": 2749,
+  "windows_with_ge_1_causal_edge_pct": 92.0,
+  "windows_with_ge_2_causal_edges": 2580,
+  "windows_with_ge_2_causal_edges_pct": 86.35,
+  "total_eligible_directed_edges": 32257,
+  "total_eligible_undirected_edges": 32257,
+  "edge_type_counts": {
+    "CAUSE": 6052,
+    "PRECONDITION": 26205
+  },
+  "cause_share_pct": 18.76,
+  "precondition_share_pct": 81.24,
+  "within_sentence_edges": 12152,
+  "cross_sentence_edges": 20105,
+  "within_sentence_pct": 37.67,
+  "forward_order_edges": 27985,
+  "backward_order_edges": 4272,
+  "forward_order_pct": 86.76,
+  "token_distance_stats": {
+    "p10": 5.0,
+    "p25": 12.0,
+    "p50": 31.0,
+    "p75": 91.0,
+    "p90": 187.0,
+    "p99": 386.0,
+    "mean": 67.492,
+    "min": 1.0,
+    "max": 502.0
+  },
+  "sentence_distance_stats": {
+    "p10": 0.0,
+    "p25": 0.0,
+    "p50": 1.0,
+    "p75": 3.0,
+    "p90": 7.0,
+    "p99": 14.0,
+    "mean": 2.254,
+    "min": 0.0,
+    "max": 22.0
+  },
+  "source_mentions_per_edge": {
+    "mean": 1.4211,
+    "max": 17,
+    "gt_1_pct": 13.24
+  },
+  "target_mentions_per_edge": {
+    "mean": 1.0317,
+    "max": 10,
+    "gt_1_pct": 1.75
+  },
+  "trigger_subword_length_distribution_all": {
+    "1": 61290,
+    "2": 4811,
+    "3": 543,
+    "4": 70,
+    "5": 21,
+    "6": 5
+  },
+  "trigger_subword_length_distribution_causal": {
+    "1": 30583,
+    "2": 2201,
+    "3": 292,
+    "4": 39,
+    "5": 15,
+    "6": 4
+  },
+  "causal_event_degree_stats": {
+    "p10": 1.0,
+    "p25": 1.0,
+    "p50": 1.0,
+    "p75": 2.0,
+    "p90": 4.0,
+    "p99": 12.0,
+    "mean": 2.159,
+    "min": 0.0,
+    "max": 37.0
+  },
+  "causal_event_out_degree_stats": {
+    "p10": 0.0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 1.0,
+    "p90": 3.0,
+    "p99": 11.15,
+    "mean": 1.079,
+    "min": 0.0,
+    "max": 37.0
+  },
+  "causal_event_in_degree_stats": {
+    "p10": 0.0,
+    "p25": 0.0,
+    "p50": 1.0,
+    "p75": 1.0,
+    "p90": 2.0,
+    "p99": 5.0,
+    "mean": 1.079,
+    "min": 0.0,
+    "max": 18.0
+  },
+  "edges_per_edge_window_stats": {
+    "p10": 2.0,
+    "p25": 4.0,
+    "p50": 8.0,
+    "p75": 15.0,
+    "p90": 26.0,
+    "p99": 57.04,
+    "mean": 11.734,
+    "min": 1.0,
+    "max": 204.0
+  },
+  "causal_events_per_window_stats": {
+    "p10": 2.0,
+    "p25": 5.0,
+    "p50": 9.0,
+    "p75": 14.0,
+    "p90": 20.0,
+    "p99": 32.0,
+    "mean": 10.002,
+    "min": 0.0,
+    "max": 45.0
+  },
+  "other_events_per_window_stats": {
+    "p10": 2.0,
+    "p25": 5.0,
+    "p50": 9.0,
+    "p75": 14.0,
+    "p90": 22.0,
+    "p99": 36.0,
+    "mean": 10.563,
+    "min": 0.0,
+    "max": 50.0
+  },
+  "coreference_analysis": {
+    "total_causal_event_window_instances": 29886,
+    "multi_mention_causal_event_instances": 1289,
+    "multi_mention_causal_event_pct": 4.31,
+    "multi_mention_same_lexical_trigger": 1066,
+    "multi_mention_same_lexical_trigger_share_pct": 82.7,
+    "multi_mention_diff_lexical_trigger": 223,
+    "edges_with_any_multi_mention_endpoint": 4759,
+    "edges_with_any_multi_mention_endpoint_pct": 14.75
+  },
+  "quota_conflict_buckets_edge_windows": {
+    "E_lt_c_toks_lt_2E": 1094,
+    "c_toks_lt_E": 1121,
+    "c_toks_ge_2E": 336,
+    "c_toks_eq_E": 198
+  },
+  "g2_control_availability": {
+    "edge_windows_with_ge_1_g2_non_causal_pair": 2565,
+    "edge_windows_with_ge_1_g2_pct": 93.31,
+    "edge_windows_with_g2_ge_true_edges": 2349,
+    "edge_windows_with_g2_ge_true_edges_pct": 85.45,
+    "windows_without_g2_m5_m6_distinction": 423,
+    "windows_without_g2_m5_m6_distinction_pct": 14.16,
+    "total_g2_non_causal_pairs": 178580,
+    "total_g2_within_sent_pairs": 11110,
+    "g2_within_sent_base_rate_pct": 6.22,
+    "true_undirected_within_sent_pct": 38.06,
+    "theoretical_ceiling_within_sent_g2_match_pct": 22.57
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-12-18T00:50:58.137954+00:00",
+  "stage": "11",
+  "held_out_eval_accessed": false,
+  "frozen_lambda": 1.0,
+  "mlm_parity_by_seed": {
+    "seed_42": {
+      "exposure_order_identical_all": true,
+      "mlm_mask_positions_identical_all": true,
+      "mlm_input_ids_identical_all": true,
+      "mlm_labels_identical_all": true,
+      "aux_head_init_identical_m7_m8": true,
+      "all_aux_heads_discarded": true,
+      "zero_skipped_updates_all": true
+    },
+    "seed_137": {
+      "exposure_order_identical_all": true,
+      "mlm_mask_positions_identical_all": true,
+      "mlm_input_ids_identical_all": true,
+      "mlm_labels_identical_all": true,
+      "aux_head_init_identical_m7_m8": true,
+      "all_aux_heads_discarded": true,
+      "zero_skipped_updates_all": true
+    },
+    "seed_2026": {
+      "exposure_order_identical_all": true,
+      "mlm_mask_positions_identical_all": true,
+      "mlm_input_ids_identical_all": true,
+      "mlm_labels_identical_all": true,
+      "aux_head_init_identical_m7_m8": true,
+      "all_aux_heads_discarded": true,
+      "zero_skipped_updates_all": true
+    }
+  },
+  "downstream_init_pair_head_parity_all_groups_identical": true,
+  "downstream_runs_counted": 66,
+  "mlm_runs_counted": 15,
+  "all_fairness_invariants_passed": true
+}

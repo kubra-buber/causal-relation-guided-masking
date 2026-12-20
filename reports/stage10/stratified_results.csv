@@ -1,0 +1,477 @@
+mode,readout_tag,condition,stratum_group,stratum,description,num_seeds,mean_pct,std_pp,min_pct,max_pct,seed_42_pct,seed_137_pct,seed_2026_pct
+finetuned,concat_h256,M0,recall,cause_recall,CAUSE gold recall,3,62.1483,1.857,60.1972,63.894,62.3537,63.894,60.1972
+finetuned,concat_h256,M0,recall,precond_recall,PRECONDITION gold recall,3,34.4272,3.2065,32.322,38.1176,32.8421,38.1176,32.322
+finetuned,concat_h256,M0,recall,within_sent_recall,Intra-sentence gold recall,3,48.9568,5.5438,44.5043,55.1662,47.1998,55.1662,44.5043
+finetuned,concat_h256,M0,recall,cross_sent_recall,Cross-sentence gold recall,3,33.8733,1.6239,32.8354,35.7446,32.8354,35.7446,33.0398
+finetuned,concat_h256,M0,recall,forward_order_recall,Forward-order gold recall,3,41.0895,2.9929,38.9143,44.5029,39.8514,44.5029,38.9143
+finetuned,concat_h256,M0,recall,backward_order_recall,Backward-order gold recall,3,20.3938,2.5412,18.6709,23.3122,18.6709,23.3122,19.1983
+finetuned,concat_h256,M0,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,47.1431,5.3246,43.2465,53.2102,44.9727,53.2102,43.2465
+finetuned,concat_h256,M0,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,37.7301,2.9576,35.6579,41.1171,36.4153,41.1171,35.6579
+finetuned,concat_h256,M0,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.1145,0.5048,31.7632,32.6929,31.7632,32.6929,31.8872
+finetuned,concat_h256,M0,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.216,0.1776,1.0596,1.4092,1.1792,1.4092,1.0596
+finetuned,concat_h256,M0,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9653,0.1735,1.824,2.159,1.9131,2.159,1.824
+finetuned,concat_h256,M0,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.4189,0.2997,2.2126,2.7627,2.2815,2.7627,2.2126
+finetuned,concat_h256,M0,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4656,0.2262,0.2857,0.7195,0.2857,0.7195,0.3915
+finetuned,concat_h256,M0,directional,dir_rank_acc,Directional ranking accuracy,3,94.4944,0.1585,94.3181,94.6249,94.3181,94.6249,94.5403
+finetuned,concat_h256,M0,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,51.6632,0.2607,51.4081,51.9291,51.6523,51.9291,51.4081
+finetuned,concat_h256,M0,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,47.9033,1.7476,46.6359,49.8969,47.177,49.8969,46.6359
+finetuned,concat_h256,M0,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.7219,0.0451,90.6737,90.7632,90.6737,90.7632,90.7287
+finetuned,concat_h256,M1,recall,cause_recall,CAUSE gold recall,3,58.8417,4.3433,53.9125,62.1072,60.5052,62.1072,53.9125
+finetuned,concat_h256,M1,recall,precond_recall,PRECONDITION gold recall,3,33.0568,2.1783,30.7988,35.1455,33.226,35.1455,30.7988
+finetuned,concat_h256,M1,recall,within_sent_recall,Intra-sentence gold recall,3,46.6507,3.9306,42.2282,49.7454,47.9784,49.7454,42.2282
+finetuned,concat_h256,M1,recall,cross_sent_recall,Cross-sentence gold recall,3,32.4999,1.8327,30.6967,34.3607,32.4422,34.3607,30.6967
+finetuned,concat_h256,M1,recall,forward_order_recall,Forward-order gold recall,3,39.2038,2.5942,36.3543,41.4286,39.8286,41.4286,36.3543
+finetuned,concat_h256,M1,recall,backward_order_recall,Backward-order gold recall,3,20.4641,2.4671,18.9873,23.3122,18.9873,23.3122,19.0928
+finetuned,concat_h256,M1,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,44.892,3.6851,41.0963,48.4555,45.1242,48.4555,41.0963
+finetuned,concat_h256,M1,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,36.7519,1.9433,34.585,38.3402,37.3304,38.3402,34.585
+finetuned,concat_h256,M1,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.2861,1.9308,28.1686,31.9492,30.7406,31.9492,28.1686
+finetuned,concat_h256,M1,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.0543,0.1192,0.9264,1.1623,1.074,1.1623,0.9264
+finetuned,concat_h256,M1,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.781,0.201,1.585,1.9866,1.7713,1.9866,1.585
+finetuned,concat_h256,M1,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.3085,0.2845,2.0692,2.623,2.2333,2.623,2.0692
+finetuned,concat_h256,M1,directional,reverse_fpr,Reverse-direction negative FPR,3,0.3351,0.0583,0.2751,0.3915,0.2751,0.3915,0.3386
+finetuned,concat_h256,M1,directional,dir_rank_acc,Directional ranking accuracy,3,94.3251,0.0162,94.3075,94.3392,94.3392,94.3286,94.3075
+finetuned,concat_h256,M1,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,50.9022,0.515,50.5046,51.484,51.484,50.5046,50.718
+finetuned,concat_h256,M1,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,46.6652,1.6273,44.8087,47.8447,47.3422,47.8447,44.8087
+finetuned,concat_h256,M1,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.4112,0.1439,90.3071,90.5755,90.5755,90.3512,90.3071
+finetuned,concat_h256,M2,recall,cause_recall,CAUSE gold recall,3,59.9918,8.0066,51.1399,66.7283,66.7283,62.1072,51.1399
+finetuned,concat_h256,M2,recall,precond_recall,PRECONDITION gold recall,3,34.6171,4.8656,29.2384,38.7121,38.7121,35.9009,29.2384
+finetuned,concat_h256,M2,recall,within_sent_recall,Intra-sentence gold recall,3,47.6989,7.2711,39.9221,54.3276,54.3276,48.847,39.9221
+finetuned,concat_h256,M2,recall,cross_sent_recall,Cross-sentence gold recall,3,34.2245,4.4352,29.2184,37.6632,37.6632,35.7918,29.2184
+finetuned,concat_h256,M2,recall,forward_order_recall,Forward-order gold recall,3,40.9143,5.666,34.5486,45.4057,45.4057,42.7886,34.5486
+finetuned,concat_h256,M2,recall,backward_order_recall,Backward-order gold recall,3,19.9367,4.3017,17.1941,24.8945,24.8945,17.1941,17.7215
+finetuned,concat_h256,M2,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,46.4264,6.7214,39.0672,52.2411,52.2411,47.9709,39.0672
+finetuned,concat_h256,M2,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,37.951,4.7127,32.9757,42.3477,42.3477,38.5295,32.9757
+finetuned,concat_h256,M2,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.0215,4.7993,26.5262,35.3889,35.3889,34.1494,26.5262
+finetuned,concat_h256,M2,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.2033,0.3659,0.8255,1.5559,1.5559,1.2285,0.8255
+finetuned,concat_h256,M2,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9564,0.454,1.4492,2.3249,2.3249,2.0951,1.4492
+finetuned,concat_h256,M2,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.4576,0.4942,1.9088,2.8674,2.8674,2.5966,1.9088
+finetuned,concat_h256,M2,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4127,0.1115,0.3068,0.529,0.4021,0.529,0.3068
+finetuned,concat_h256,M2,directional,dir_rank_acc,Directional ranking accuracy,3,94.2017,0.056,94.1593,94.2652,94.2652,94.1805,94.1593
+finetuned,concat_h256,M2,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,51.1218,0.5026,50.5554,51.5146,51.5146,51.2953,50.5554
+finetuned,concat_h256,M2,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,47.4776,3.5586,43.5186,50.4102,50.4102,48.504,43.5186
+finetuned,concat_h256,M2,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.4216,0.1407,90.2591,90.5046,90.5046,90.501,90.2591
+finetuned,concat_h256,M3,recall,cause_recall,CAUSE gold recall,3,60.1972,6.9016,53.2348,67.0364,67.0364,60.3204,53.2348
+finetuned,concat_h256,M3,recall,precond_recall,PRECONDITION gold recall,3,35.4221,3.7903,31.678,39.257,39.257,35.3313,31.678
+finetuned,concat_h256,M3,recall,within_sent_recall,Intra-sentence gold recall,3,49.0965,6.4258,42.5876,55.4358,55.4358,49.2662,42.5876
+finetuned,concat_h256,M3,recall,cross_sent_recall,Cross-sentence gold recall,3,34.5652,3.2037,31.4515,37.8519,37.8519,34.3922,31.4515
+finetuned,concat_h256,M3,recall,forward_order_recall,Forward-order gold recall,3,41.4248,4.4348,37.0286,45.8971,45.8971,41.3486,37.0286
+finetuned,concat_h256,M3,recall,backward_order_recall,Backward-order gold recall,3,22.4332,3.1669,19.1983,25.5274,25.5274,22.5738,19.1983
+finetuned,concat_h256,M3,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,47.6681,5.8755,41.7626,53.513,53.513,47.7286,41.7626
+finetuned,concat_h256,M3,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,38.4874,3.4833,35.1846,42.1269,42.1269,38.1508,35.1846
+finetuned,concat_h256,M3,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.3417,3.5338,28.7574,35.8227,35.8227,32.445,28.7574
+finetuned,concat_h256,M3,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.2508,0.3452,0.9366,1.6204,1.6204,1.1954,0.9366
+finetuned,concat_h256,M3,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9981,0.3976,1.5968,2.392,2.392,2.0054,1.5968
+finetuned,concat_h256,M3,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.5636,0.3956,2.1428,2.9278,2.9278,2.6202,2.1428
+finetuned,concat_h256,M3,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4021,0.0741,0.3492,0.4867,0.4867,0.3703,0.3492
+finetuned,concat_h256,M3,directional,dir_rank_acc,Directional ranking accuracy,3,94.2828,0.0638,94.2228,94.3498,94.3498,94.2757,94.2228
+finetuned,concat_h256,M3,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,50.8418,0.5515,50.466,51.475,51.475,50.466,50.5844
+finetuned,concat_h256,M3,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,47.8561,2.7332,45.1928,50.6543,50.6543,47.721,45.1928
+finetuned,concat_h256,M3,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.3308,0.1138,90.2149,90.4423,90.4423,90.3353,90.2149
+finetuned,concat_h256,M4,recall,cause_recall,CAUSE gold recall,3,57.3013,8.6725,49.7843,66.7899,66.7899,55.3296,49.7843
+finetuned,concat_h256,M4,recall,precond_recall,PRECONDITION gold recall,3,32.3633,5.1551,28.9288,38.291,38.291,29.87,28.9288
+finetuned,concat_h256,M4,recall,within_sent_recall,Intra-sentence gold recall,3,44.3246,8.7176,38.1551,54.2977,54.2977,40.5211,38.1551
+finetuned,concat_h256,M4,recall,cross_sent_recall,Cross-sentence gold recall,3,32.4474,4.1381,29.4071,37.1599,37.1599,30.7753,29.4071
+finetuned,concat_h256,M4,recall,forward_order_recall,Forward-order gold recall,3,38.4838,5.8276,34.0114,45.0743,45.0743,36.3657,34.0114
+finetuned,concat_h256,M4,recall,backward_order_recall,Backward-order gold recall,3,18.5654,5.5337,13.5021,24.4726,24.4726,13.5021,17.7215
+finetuned,concat_h256,M4,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,43.085,7.92,37.341,52.1199,52.1199,39.7941,37.341
+finetuned,concat_h256,M4,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,35.7736,5.011,32.7864,41.5589,41.5589,32.9757,32.7864
+finetuned,concat_h256,M4,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.5857,4.2332,27.022,35.265,35.265,29.4701,27.022
+finetuned,concat_h256,M4,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.0602,0.4034,0.8068,1.5254,1.5254,0.8484,0.8068
+finetuned,concat_h256,M4,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.7678,0.4948,1.4191,2.334,2.334,1.5501,1.4191
+finetuned,concat_h256,M4,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.2346,0.5071,1.9144,2.8193,2.8193,1.9701,1.9144
+finetuned,concat_h256,M4,directional,reverse_fpr,Reverse-direction negative FPR,3,0.3245,0.106,0.2434,0.4444,0.4444,0.2857,0.2434
+finetuned,concat_h256,M4,directional,dir_rank_acc,Directional ranking accuracy,3,94.251,0.0912,94.1699,94.3498,94.3498,94.1699,94.2334
+finetuned,concat_h256,M4,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,50.9577,0.6925,50.1625,51.4282,51.4282,51.2823,50.1625
+finetuned,concat_h256,M4,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,45.9493,3.823,42.9978,50.2678,50.2678,44.5821,42.9978
+finetuned,concat_h256,M4,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.3935,0.1684,90.1991,90.4948,90.4865,90.4948,90.1991
+finetuned,concat_h256,M5,recall,cause_recall,CAUSE gold recall,3,60.5874,6.3473,53.7893,66.3586,66.3586,61.6143,53.7893
+finetuned,concat_h256,M5,recall,precond_recall,PRECONDITION gold recall,3,35.001,3.3597,31.418,38.0805,38.0805,35.5046,31.418
+finetuned,concat_h256,M5,recall,within_sent_recall,Intra-sentence gold recall,3,49.0466,5.4966,43.1866,54.0881,54.0881,49.8652,43.1866
+finetuned,concat_h256,M5,recall,cross_sent_recall,Cross-sentence gold recall,3,34.1563,3.0001,30.9483,36.8926,36.8926,34.6281,30.9483
+finetuned,concat_h256,M5,recall,forward_order_recall,Forward-order gold recall,3,41.139,3.9706,36.9257,44.8114,44.8114,41.68,36.9257
+finetuned,concat_h256,M5,recall,backward_order_recall,Backward-order gold recall,3,22.1519,2.8908,18.8819,24.3671,24.3671,23.2068,18.8819
+finetuned,concat_h256,M5,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,47.4763,4.9745,42.0957,51.9079,51.9079,48.4252,42.0957
+finetuned,concat_h256,M5,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,38.4243,3.1884,35.1846,41.5589,41.5589,38.5295,35.1846
+finetuned,concat_h256,M5,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,31.7426,3.4016,28.0446,34.7381,34.7381,32.445,28.0446
+finetuned,concat_h256,M5,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.2361,0.2826,0.957,1.522,1.522,1.2293,0.957
+finetuned,concat_h256,M5,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9675,0.3491,1.5931,2.2841,2.2841,2.0253,1.5931
+finetuned,concat_h256,M5,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.5309,0.3688,2.1145,2.8164,2.8164,2.6617,2.1145
+finetuned,concat_h256,M5,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4021,0.0317,0.3703,0.4338,0.4338,0.3703,0.4021
+finetuned,concat_h256,M5,directional,dir_rank_acc,Directional ranking accuracy,3,94.2052,0.034,94.1805,94.244,94.1911,94.1805,94.244
+finetuned,concat_h256,M5,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,50.7512,0.5897,50.2305,51.3915,51.3915,50.2305,50.6318
+finetuned,concat_h256,M5,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,47.7137,2.4569,45.1596,50.0603,50.0603,47.9212,45.1596
+finetuned,concat_h256,M5,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.3058,0.1268,90.2101,90.4496,90.4496,90.2576,90.2101
+finetuned,concat_h256,M6,recall,cause_recall,CAUSE gold recall,3,61.7991,4.6301,58.5336,67.098,67.098,59.7659,58.5336
+finetuned,concat_h256,M6,recall,precond_recall,PRECONDITION gold recall,3,34.5717,3.6513,31.7647,38.6997,38.6997,33.2508,31.7647
+finetuned,concat_h256,M6,recall,within_sent_recall,Intra-sentence gold recall,3,47.7189,6.2358,43.6358,54.8967,54.8967,44.6241,43.6358
+finetuned,concat_h256,M6,recall,cross_sent_recall,Cross-sentence gold recall,3,34.6176,2.5875,32.3636,37.443,37.443,34.0462,32.3636
+finetuned,concat_h256,M6,recall,forward_order_recall,Forward-order gold recall,3,41.2457,3.7836,38.1486,45.4629,45.4629,40.1257,38.1486
+finetuned,concat_h256,M6,recall,backward_order_recall,Backward-order gold recall,3,19.5851,4.9165,15.1899,24.8945,24.8945,15.1899,18.6709
+finetuned,concat_h256,M6,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,46.2952,5.4023,42.5197,52.4833,52.4833,43.8825,42.5197
+finetuned,concat_h256,M6,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,38.0246,3.6223,35.4055,42.1584,42.1584,36.5099,35.4055
+finetuned,concat_h256,M6,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.8788,2.4385,30.6477,35.4819,35.4819,32.507,30.6477
+finetuned,concat_h256,M6,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.2044,0.3042,0.9773,1.55,1.55,1.0859,0.9773
+finetuned,concat_h256,M6,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9977,0.3203,1.7198,2.348,2.348,1.9254,1.7198
+finetuned,concat_h256,M6,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.4513,0.3805,2.1192,2.8664,2.8664,2.3683,2.1192
+finetuned,concat_h256,M6,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4091,0.09,0.3068,0.4761,0.4761,0.4444,0.3068
+finetuned,concat_h256,M6,directional,dir_rank_acc,Directional ranking accuracy,3,94.2652,0.267,94.0218,94.5508,94.2228,94.0218,94.5508
+finetuned,concat_h256,M6,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,51.1956,0.0931,51.1012,51.2873,51.2873,51.1984,51.1012
+finetuned,concat_h256,M6,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,47.8275,2.2976,46.2135,50.458,50.458,46.811,46.2135
+finetuned,concat_h256,M6,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.4669,0.0395,90.4306,90.509,90.4306,90.4612,90.509
+finetuned,relational_h128,M0,recall,cause_recall,CAUSE gold recall,3,62.5796,1.3075,61.1214,63.6476,62.9698,61.1214,63.6476
+finetuned,relational_h128,M0,recall,precond_recall,PRECONDITION gold recall,3,34.8689,1.4288,33.2632,36.0,36.0,33.2632,35.3437
+finetuned,relational_h128,M0,recall,within_sent_recall,Intra-sentence gold recall,3,54.9166,1.8904,52.7703,56.3342,55.6454,52.7703,56.3342
+finetuned,relational_h128,M0,recall,cross_sent_recall,Cross-sentence gold recall,3,31.4148,1.224,30.1305,32.568,32.568,30.1305,31.5458
+finetuned,relational_h128,M0,recall,forward_order_recall,Forward-order gold recall,3,40.9943,1.4755,39.3143,42.08,42.08,39.3143,41.5886
+finetuned,relational_h128,M0,recall,backward_order_recall,Backward-order gold recall,3,25.7736,0.581,25.1055,26.1603,26.0549,25.1055,26.1603
+finetuned,relational_h128,M0,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,50.9792,2.1002,48.6372,52.6953,51.6051,48.6372,52.6953
+finetuned,relational_h128,M0,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,36.2575,1.8119,34.585,38.1824,38.1824,34.585,36.005
+finetuned,relational_h128,M0,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.9575,0.6328,30.2448,31.4534,31.4534,30.2448,31.1745
+finetuned,relational_h128,M0,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.2497,0.0879,1.1496,1.3141,1.3141,1.1496,1.2853
+finetuned,relational_h128,M0,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.8322,0.1204,1.7144,1.955,1.955,1.7144,1.8272
+finetuned,relational_h128,M0,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.2321,0.1212,2.1031,2.3437,2.3437,2.1031,2.2494
+finetuned,relational_h128,M0,directional,reverse_fpr,Reverse-direction negative FPR,3,0.5432,0.2223,0.3174,0.7618,0.5502,0.3174,0.7618
+finetuned,relational_h128,M0,directional,dir_rank_acc,Directional ranking accuracy,3,93.8208,0.0381,93.789,93.8631,93.8102,93.8631,93.789
+finetuned,relational_h128,M0,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,53.1615,0.3232,52.9605,53.5343,52.9896,52.9605,53.5343
+finetuned,relational_h128,M0,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,48.959,0.9209,47.8969,49.5335,49.5335,47.8969,49.4466
+finetuned,relational_h128,M0,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.6234,0.0296,90.5896,90.6446,90.636,90.5896,90.6446
+finetuned,relational_h128,M1,recall,cause_recall,CAUSE gold recall,3,63.6681,2.1804,61.9224,66.1121,61.9224,66.1121,62.9698
+finetuned,relational_h128,M1,recall,precond_recall,PRECONDITION gold recall,3,35.2859,1.8376,33.7585,37.3251,34.774,37.3251,33.7585
+finetuned,relational_h128,M1,recall,within_sent_recall,Intra-sentence gold recall,3,55.0963,1.9548,53.9084,57.3525,53.9084,57.3525,54.0282
+finetuned,relational_h128,M1,recall,cross_sent_recall,Cross-sentence gold recall,3,32.1277,1.8387,30.5708,34.1563,31.6559,34.1563,30.5708
+finetuned,relational_h128,M1,recall,forward_order_recall,Forward-order gold recall,3,41.4819,1.8056,40.1257,43.5314,40.7886,43.5314,40.1257
+finetuned,relational_h128,M1,recall,backward_order_recall,Backward-order gold recall,3,26.6878,2.3135,25.0,29.3249,25.7384,29.3249,25.0
+finetuned,relational_h128,M1,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,51.2417,1.9643,49.8183,53.4827,49.8183,53.4827,50.424
+finetuned,relational_h128,M1,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,36.4784,2.1283,34.1748,38.3717,36.8886,38.3717,34.1748
+finetuned,relational_h128,M1,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.0628,1.8876,30.9575,34.2423,30.9575,34.2423,30.9885
+finetuned,relational_h128,M1,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.2901,0.1348,1.2081,1.4456,1.2166,1.4456,1.2081
+finetuned,relational_h128,M1,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.8889,0.1814,1.7413,2.0913,1.8342,2.0913,1.7413
+finetuned,relational_h128,M1,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.3069,0.2267,2.122,2.5598,2.239,2.5598,2.122
+finetuned,relational_h128,M1,directional,reverse_fpr,Reverse-direction negative FPR,3,0.462,0.0647,0.3915,0.5185,0.3915,0.5185,0.4761
+finetuned,relational_h128,M1,directional,dir_rank_acc,Directional ranking accuracy,3,93.7185,0.1262,93.5774,93.8208,93.8208,93.7573,93.5774
+finetuned,relational_h128,M1,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,52.843,0.3388,52.4762,53.1441,52.9089,52.4762,53.1441
+finetuned,relational_h128,M1,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,49.1972,0.9616,48.5241,50.2984,48.7689,50.2984,48.5241
+finetuned,relational_h128,M1,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.5121,0.1152,90.3833,90.605,90.605,90.3833,90.5482
+finetuned,relational_h128,M2,recall,cause_recall,CAUSE gold recall,3,62.3537,2.8642,59.8891,65.496,65.496,59.8891,61.6759
+finetuned,relational_h128,M2,recall,precond_recall,PRECONDITION gold recall,3,36.194,2.9612,33.4861,39.356,39.356,35.7399,33.4861
+finetuned,relational_h128,M2,recall,within_sent_recall,Intra-sentence gold recall,3,57.8317,3.4393,53.9982,60.6469,60.6469,58.85,53.9982
+finetuned,relational_h128,M2,recall,cross_sent_recall,Cross-sentence gold recall,3,31.5091,2.8926,29.7688,34.8482,34.8482,29.7688,29.9104
+finetuned,relational_h128,M2,recall,forward_order_recall,Forward-order gold recall,3,41.939,2.9088,39.6114,45.2,45.2,41.0057,39.6114
+finetuned,relational_h128,M2,recall,backward_order_recall,Backward-order gold recall,3,27.9536,2.5206,25.211,30.1688,30.1688,28.481,25.211
+finetuned,relational_h128,M2,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,53.9067,3.4004,50.212,56.9049,56.9049,54.6033,50.212
+finetuned,relational_h128,M2,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,36.8465,3.312,34.5535,40.6437,40.6437,35.3424,34.5535
+finetuned,relational_h128,M2,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.5857,2.3496,28.9743,33.2817,33.2817,28.9743,29.5011
+finetuned,relational_h128,M2,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.4049,0.2087,1.1937,1.6111,1.6111,1.41,1.1937
+finetuned,relational_h128,M2,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9224,0.2796,1.716,2.2406,2.2406,1.8105,1.716
+finetuned,relational_h128,M2,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.3771,0.3158,2.1258,2.7315,2.7315,2.2739,2.1258
+finetuned,relational_h128,M2,directional,reverse_fpr,Reverse-direction negative FPR,3,0.7301,0.1144,0.6349,0.8571,0.6983,0.8571,0.6349
+finetuned,relational_h128,M2,directional,dir_rank_acc,Directional ranking accuracy,3,93.4928,0.0741,93.4081,93.5457,93.5245,93.4081,93.5457
+finetuned,relational_h128,M2,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,53.1924,0.4558,52.8264,53.703,52.8264,53.703,53.0479
+finetuned,relational_h128,M2,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,49.4374,1.5537,48.0888,51.1364,51.1364,49.0871,48.0888
+finetuned,relational_h128,M2,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.4788,0.0579,90.4342,90.5442,90.4342,90.5442,90.4581
+finetuned,relational_h128,M3,recall,cause_recall,CAUSE gold recall,3,61.2651,3.455,57.9174,64.8182,64.8182,61.0598,57.9174
+finetuned,relational_h128,M3,recall,precond_recall,PRECONDITION gold recall,3,33.6017,3.7314,29.5604,36.9164,36.9164,34.3282,29.5604
+finetuned,relational_h128,M3,recall,within_sent_recall,Intra-sentence gold recall,3,53.3793,4.3161,48.7871,57.3525,57.3525,53.9982,48.7871
+finetuned,relational_h128,M3,recall,cross_sent_recall,Cross-sentence gold recall,3,30.2773,3.336,26.7023,33.3071,33.3071,30.8225,26.7023
+finetuned,relational_h128,M3,recall,forward_order_recall,Forward-order gold recall,3,39.6038,3.7454,35.6114,43.04,43.04,40.16,35.6114
+finetuned,relational_h128,M3,recall,backward_order_recall,Backward-order gold recall,3,25.5626,3.0157,22.2574,28.1646,28.1646,26.2658,22.2574
+finetuned,relational_h128,M3,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,49.5659,3.9097,45.4573,53.2405,53.2405,50.0,45.4573
+finetuned,relational_h128,M3,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,34.5956,3.6814,30.609,37.8668,37.8668,35.3108,30.609
+finetuned,relational_h128,M3,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.2035,3.4287,26.5262,33.3127,33.3127,30.7716,26.5262
+finetuned,relational_h128,M3,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.1942,0.2507,0.923,1.4176,1.4176,1.242,0.923
+finetuned,relational_h128,M3,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.7287,0.3354,1.3713,2.0366,2.0366,1.7783,1.3713
+finetuned,relational_h128,M3,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.1418,0.3693,1.7304,2.4447,2.4447,2.2503,1.7304
+finetuned,relational_h128,M3,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4197,0.0323,0.3915,0.455,0.455,0.3915,0.4127
+finetuned,relational_h128,M3,directional,dir_rank_acc,Directional ranking accuracy,3,93.722,0.0602,93.6726,93.789,93.6726,93.789,93.7044
+finetuned,relational_h128,M3,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,52.7308,0.3176,52.5174,53.0957,52.5792,52.5174,53.0957
+finetuned,relational_h128,M3,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,47.9873,2.3305,45.5379,50.1773,50.1773,48.2467,45.5379
+finetuned,relational_h128,M3,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.4805,0.0226,90.4633,90.5061,90.5061,90.4633,90.4721
+finetuned,relational_h128,M4,recall,cause_recall,CAUSE gold recall,3,66.0916,3.0987,62.6001,68.5151,68.5151,67.1596,62.6001
+finetuned,relational_h128,M4,recall,precond_recall,PRECONDITION gold recall,3,38.4603,3.7414,34.1424,40.743,40.4954,40.743,34.1424
+finetuned,relational_h128,M4,recall,within_sent_recall,Intra-sentence gold recall,3,59.1894,4.0669,54.5073,61.8449,61.2159,61.8449,54.5073
+finetuned,relational_h128,M4,recall,cross_sent_recall,Cross-sentence gold recall,3,34.6281,3.3959,30.7124,36.7668,36.7668,36.4051,30.7124
+finetuned,relational_h128,M4,recall,forward_order_recall,Forward-order gold recall,3,44.5905,3.738,40.2743,46.7657,46.7314,46.7657,40.2743
+finetuned,relational_h128,M4,recall,backward_order_recall,Backward-order gold recall,3,29.1842,2.5412,26.2658,30.9072,30.9072,30.3797,26.2658
+finetuned,relational_h128,M4,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,55.5421,4.0958,50.848,58.3889,57.3895,58.3889,50.848
+finetuned,relational_h128,M4,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,39.2658,3.5618,35.153,41.338,41.338,41.3064,35.153
+finetuned,relational_h128,M4,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,34.0874,3.2632,30.3688,36.4735,36.4735,35.4199,30.3688
+finetuned,relational_h128,M4,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.5624,0.282,1.2369,1.7341,1.7341,1.7163,1.2369
+finetuned,relational_h128,M4,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,2.1883,0.3652,1.767,2.4151,2.4151,2.3829,1.767
+finetuned,relational_h128,M4,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.6576,0.4157,2.1777,2.9032,2.8919,2.9032,2.1777
+finetuned,relational_h128,M4,directional,reverse_fpr,Reverse-direction negative FPR,3,0.6313,0.0543,0.5714,0.6772,0.6454,0.6772,0.5714
+finetuned,relational_h128,M4,directional,dir_rank_acc,Directional ranking accuracy,3,93.6021,0.0441,93.5668,93.6515,93.5668,93.6515,93.588
+finetuned,relational_h128,M4,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,52.9405,0.2357,52.6713,53.1094,52.6713,53.0409,53.1094
+finetuned,relational_h128,M4,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,50.7525,1.8785,48.5836,51.8641,51.8641,51.8098,48.5836
+finetuned,relational_h128,M4,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.5038,0.0081,90.4972,90.5129,90.4972,90.5129,90.5013
+finetuned,relational_h128,M5,recall,cause_recall,CAUSE gold recall,3,63.7708,3.6571,60.7517,67.8373,60.7517,67.8373,62.7234
+finetuned,relational_h128,M5,recall,precond_recall,PRECONDITION gold recall,3,36.0743,2.803,34.1796,39.2941,34.1796,39.2941,34.7492
+finetuned,relational_h128,M5,recall,within_sent_recall,Intra-sentence gold recall,3,56.0148,3.7306,53.1297,60.2276,53.1297,60.2276,54.687
+finetuned,relational_h128,M5,recall,cross_sent_recall,Cross-sentence gold recall,3,32.6729,2.5323,31.0112,35.5874,31.0112,35.5874,31.42
+finetuned,relational_h128,M5,recall,forward_order_recall,Forward-order gold recall,3,42.1562,2.9213,40.0229,45.4857,40.0229,45.4857,40.96
+finetuned,relational_h128,M5,recall,backward_order_recall,Backward-order gold recall,3,27.3558,3.1739,25.3165,31.0127,25.7384,31.0127,25.3165
+finetuned,relational_h128,M5,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,52.2411,3.3972,49.5457,56.0569,49.5457,56.0569,51.1205
+finetuned,relational_h128,M5,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,37.5092,2.5375,35.7842,40.4228,36.3206,40.4228,35.7842
+finetuned,relational_h128,M5,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.0525,2.9653,29.718,35.3889,29.718,35.3889,31.0505
+finetuned,relational_h128,M5,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.3506,0.2383,1.1801,1.6229,1.1801,1.6229,1.2488
+finetuned,relational_h128,M5,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9585,0.2715,1.766,2.2691,1.766,2.2691,1.8406
+finetuned,relational_h128,M5,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.4525,0.3516,2.206,2.8551,2.206,2.8551,2.2966
+finetuned,relational_h128,M5,directional,reverse_fpr,Reverse-direction negative FPR,3,0.5643,0.1044,0.4444,0.6349,0.4444,0.6137,0.6349
+finetuned,relational_h128,M5,directional,dir_rank_acc,Directional ranking accuracy,3,93.5386,0.1276,93.4187,93.6726,93.5245,93.6726,93.4187
+finetuned,relational_h128,M5,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,52.6872,0.2366,52.436,52.9059,52.7195,52.436,52.9059
+finetuned,relational_h128,M5,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,49.3139,1.5036,48.2266,51.0298,48.2266,51.0298,48.6855
+finetuned,relational_h128,M5,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.438,0.0609,90.3977,90.5081,90.5081,90.3977,90.4083
+finetuned,relational_h128,M6,recall,cause_recall,CAUSE gold recall,3,63.1957,3.4024,59.4578,66.1121,66.1121,59.4578,64.0173
+finetuned,relational_h128,M6,recall,precond_recall,PRECONDITION gold recall,3,36.0784,2.2568,34.5882,38.6749,38.6749,34.9721,34.5882
+finetuned,relational_h128,M6,recall,within_sent_recall,Intra-sentence gold recall,3,57.6819,2.1515,55.2561,59.3591,59.3591,58.4307,55.2561
+finetuned,relational_h128,M6,recall,cross_sent_recall,Cross-sentence gold recall,3,31.6559,2.9776,28.9039,34.8168,34.8168,28.9039,31.2471
+finetuned,relational_h128,M6,recall,forward_order_recall,Forward-order gold recall,3,42.0114,2.391,40.2971,44.7429,44.7429,40.2971,40.9943
+finetuned,relational_h128,M6,recall,backward_order_recall,Backward-order gold recall,3,27.7426,1.8987,25.8439,29.6414,29.6414,27.7426,25.8439
+finetuned,relational_h128,M6,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,53.826,1.6852,51.9382,55.1787,55.1787,54.361,51.9382
+finetuned,relational_h128,M6,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,36.9412,3.435,34.3326,40.8331,40.8331,34.3326,35.6579
+finetuned,relational_h128,M6,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.7096,2.6981,28.0756,33.4676,33.4676,28.0756,30.5857
+finetuned,relational_h128,M6,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.3826,0.1095,1.2743,1.4931,1.4931,1.3803,1.2743
+finetuned,relational_h128,M6,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9235,0.2263,1.7686,2.1832,2.1832,1.7686,1.8186
+finetuned,relational_h128,M6,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.3598,0.2805,2.1267,2.6711,2.6711,2.1267,2.2815
+finetuned,relational_h128,M6,directional,reverse_fpr,Reverse-direction negative FPR,3,0.6807,0.0881,0.5819,0.7512,0.7089,0.7512,0.5819
+finetuned,relational_h128,M6,directional,dir_rank_acc,Directional ranking accuracy,3,93.595,0.223,93.4081,93.8419,93.5351,93.4081,93.8419
+finetuned,relational_h128,M6,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,53.1743,0.5652,52.6943,53.7972,52.6943,53.7972,53.0314
+finetuned,relational_h128,M6,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,49.55,1.1948,48.8122,50.9285,50.9285,48.9093,48.8122
+finetuned,relational_h128,M6,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,90.5426,0.0146,90.5295,90.5584,90.54,90.5584,90.5295
+frozen,concat_h256,M0,recall,cause_recall,CAUSE gold recall,3,56.5414,1.9341,55.0216,58.7184,55.0216,55.8842,58.7184
+frozen,concat_h256,M0,recall,precond_recall,PRECONDITION gold recall,3,28.6357,2.5596,27.1579,31.5913,27.1579,27.1579,31.5913
+frozen,concat_h256,M0,recall,within_sent_recall,Intra-sentence gold recall,3,33.3234,3.1561,31.2668,36.9572,31.746,31.2668,36.9572
+frozen,concat_h256,M0,recall,cross_sent_recall,Cross-sentence gold recall,3,33.2966,2.0925,31.8604,35.6974,31.8604,32.3321,35.6974
+frozen,concat_h256,M0,recall,forward_order_recall,Forward-order gold recall,3,35.3371,2.5338,33.8629,38.2629,33.8629,33.8857,38.2629
+frozen,concat_h256,M0,recall,backward_order_recall,Backward-order gold recall,3,14.557,1.762,12.9747,16.4557,12.9747,14.2405,16.4557
+frozen,concat_h256,M0,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,32.7075,2.8096,30.9509,35.9479,30.9509,31.2235,35.9479
+frozen,concat_h256,M0,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,35.111,2.7694,33.4806,38.3086,33.5437,33.4806,38.3086
+frozen,concat_h256,M0,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,32.1454,1.7656,31.0195,34.1804,31.0195,31.2364,34.1804
+frozen,concat_h256,M0,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.0721,0.1893,0.9544,1.2904,0.9714,0.9544,1.2904
+frozen,concat_h256,M0,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,2.125,0.3173,1.9174,2.4903,1.9174,1.9673,2.4903
+frozen,concat_h256,M0,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.4547,0.424,2.1909,2.9438,2.1909,2.2296,2.9438
+frozen,concat_h256,M0,directional,reverse_fpr,Reverse-direction negative FPR,3,0.5079,0.2475,0.3598,0.7936,0.3703,0.3598,0.7936
+frozen,concat_h256,M0,directional,dir_rank_acc,Directional ranking accuracy,3,91.9938,0.3098,91.6623,92.2759,92.0432,92.2759,91.6623
+frozen,concat_h256,M0,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,45.3539,0.3946,44.8992,45.6061,45.5565,45.6061,44.8992
+frozen,concat_h256,M0,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,42.2348,1.1786,41.5371,43.5956,41.5371,41.5717,43.5956
+frozen,concat_h256,M0,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.2901,0.2338,88.0345,88.4931,88.3428,88.4931,88.0345
+frozen,concat_h256,M1,recall,cause_recall,CAUSE gold recall,3,56.0895,0.7704,55.3296,56.87,56.069,56.87,55.3296
+frozen,concat_h256,M1,recall,precond_recall,PRECONDITION gold recall,3,28.0041,0.8253,27.1207,28.7554,28.7554,27.1207,28.1362
+frozen,concat_h256,M1,recall,within_sent_recall,Intra-sentence gold recall,3,33.2535,1.4377,31.6262,34.3516,34.3516,31.6262,33.7826
+frozen,concat_h256,M1,recall,cross_sent_recall,Cross-sentence gold recall,3,32.416,0.3432,32.112,32.7882,32.7882,32.3479,32.112
+frozen,concat_h256,M1,recall,forward_order_recall,Forward-order gold recall,3,34.7238,0.6918,34.0457,35.4286,35.4286,34.0457,34.6971
+frozen,concat_h256,M1,recall,backward_order_recall,Backward-order gold recall,3,14.0647,0.1218,13.9241,14.135,13.9241,14.135,14.135
+frozen,concat_h256,M1,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,32.5762,0.9583,31.5263,33.404,33.404,31.5263,32.7983
+frozen,concat_h256,M1,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,34.3326,0.7049,33.5437,34.9006,34.9006,33.5437,34.5535
+frozen,concat_h256,M1,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,31.2364,0.4811,30.7406,31.7013,31.7013,31.2674,30.7406
+frozen,concat_h256,M1,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.9496,0.0541,0.9044,1.0096,1.0096,0.9044,0.9349
+frozen,concat_h256,M1,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.8818,0.0499,1.832,1.9319,1.9319,1.832,1.8814
+frozen,concat_h256,M1,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.2204,0.0608,2.1503,2.2588,2.2588,2.1503,2.2522
+frozen,concat_h256,M1,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4056,0.1131,0.2751,0.4761,0.4656,0.2751,0.4761
+frozen,concat_h256,M1,directional,dir_rank_acc,Directional ranking accuracy,3,92.35,0.0661,92.2759,92.4029,92.4029,92.3712,92.2759
+frozen,concat_h256,M1,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.4302,0.2091,46.2198,46.638,46.638,46.4329,46.2198
+frozen,concat_h256,M1,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,42.3544,0.4735,41.9457,42.8733,42.8733,41.9457,42.2441
+frozen,concat_h256,M1,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.6551,0.1359,88.4993,88.7493,88.7493,88.7168,88.4993
+frozen,concat_h256,M2,recall,cause_recall,CAUSE gold recall,3,58.3282,2.3327,56.6852,60.9982,56.6852,57.3013,60.9982
+frozen,concat_h256,M2,recall,precond_recall,PRECONDITION gold recall,3,30.7616,2.5973,29.1641,33.7585,29.3622,29.1641,33.7585
+frozen,concat_h256,M2,recall,within_sent_recall,Intra-sentence gold recall,3,36.7875,3.0625,34.7709,40.3115,35.28,34.7709,40.3115
+frozen,concat_h256,M2,recall,cross_sent_recall,Cross-sentence gold recall,3,34.6333,2.2851,33.2285,37.27,33.2285,33.4015,37.27
+frozen,concat_h256,M2,recall,forward_order_recall,Forward-order gold recall,3,37.4552,2.6098,35.92,40.4686,35.9771,35.92,40.4686
+frozen,concat_h256,M2,recall,backward_order_recall,Backward-order gold recall,3,16.1744,1.98,14.9789,18.4599,15.0844,14.9789,18.4599
+frozen,concat_h256,M2,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,35.8974,2.7478,34.1914,39.0672,34.4337,34.1914,39.0672
+frozen,concat_h256,M2,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,37.0253,2.8366,35.2477,40.2966,35.5317,35.2477,40.2966
+frozen,concat_h256,M2,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,33.2197,2.0735,31.8562,35.6058,31.8562,32.1971,35.6058
+frozen,concat_h256,M2,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.1269,0.1997,1.0045,1.3574,1.0189,1.0045,1.3574
+frozen,concat_h256,M2,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,2.162,0.3123,1.9566,2.5214,1.9566,2.0081,2.5214
+frozen,concat_h256,M2,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.5557,0.4293,2.2815,3.0504,2.2815,2.3352,3.0504
+frozen,concat_h256,M2,directional,reverse_fpr,Reverse-direction negative FPR,3,0.6066,0.2646,0.4232,0.91,0.4867,0.4232,0.91
+frozen,concat_h256,M2,directional,dir_rank_acc,Directional ranking accuracy,3,92.4452,0.186,92.2336,92.5828,92.5193,92.5828,92.2336
+frozen,concat_h256,M2,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.6361,0.2914,46.3084,46.8661,46.8661,46.7339,46.3084
+frozen,concat_h256,M2,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,43.9755,1.1673,43.1924,45.3171,43.4169,43.1924,45.3171
+frozen,concat_h256,M2,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.7456,0.1744,88.546,88.8683,88.8226,88.8683,88.546
+frozen,concat_h256,M3,recall,cause_recall,CAUSE gold recall,3,57.0138,0.498,56.5619,57.5478,56.9316,57.5478,56.5619
+frozen,concat_h256,M3,recall,precond_recall,PRECONDITION gold recall,3,29.226,0.2233,29.0402,29.4737,29.4737,29.0402,29.1641
+frozen,concat_h256,M3,recall,within_sent_recall,Intra-sentence gold recall,3,35.1103,0.9026,34.2618,36.0587,36.0587,35.0105,34.2618
+frozen,concat_h256,M3,recall,cross_sent_recall,Cross-sentence gold recall,3,33.2285,0.2317,33.0241,33.4801,33.0241,33.1813,33.4801
+frozen,concat_h256,M3,recall,forward_order_recall,Forward-order gold recall,3,35.9048,0.1927,35.7714,36.1257,36.1257,35.8171,35.7714
+frozen,concat_h256,M3,recall,backward_order_recall,Backward-order gold recall,3,15.1547,0.1218,15.0844,15.2954,15.0844,15.2954,15.0844
+frozen,concat_h256,M3,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,34.4034,0.848,33.5554,35.2514,35.2514,34.4034,33.5554
+frozen,concat_h256,M3,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,35.4791,0.2326,35.2162,35.6579,35.6579,35.2162,35.5633
+frozen,concat_h256,M3,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,31.7632,0.4371,31.2984,32.1661,31.2984,31.8252,32.1661
+frozen,concat_h256,M3,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.0229,0.0158,1.0053,1.0359,1.0359,1.0053,1.0274
+frozen,concat_h256,M3,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9678,0.029,1.9356,1.992,1.9356,1.992,1.9759
+frozen,concat_h256,M3,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.34,0.0401,2.2947,2.3711,2.2947,2.3541,2.3711
+frozen,concat_h256,M3,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4761,0.0589,0.4127,0.529,0.4867,0.4127,0.529
+frozen,concat_h256,M3,directional,dir_rank_acc,Directional ranking accuracy,3,92.6569,0.112,92.5722,92.7838,92.6145,92.7838,92.5722
+frozen,concat_h256,M3,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.7086,0.3656,46.296,46.9923,46.9923,46.8375,46.296
+frozen,concat_h256,M3,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,43.182,0.2904,42.9612,43.5109,43.5109,43.0739,42.9612
+frozen,concat_h256,M3,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.8036,0.1554,88.6242,88.8984,88.8882,88.8984,88.6242
+frozen,concat_h256,M4,recall,cause_recall,CAUSE gold recall,3,55.3707,2.4901,52.4954,56.8084,56.8084,56.8084,52.4954
+frozen,concat_h256,M4,recall,precond_recall,PRECONDITION gold recall,3,27.2652,2.044,25.2508,29.3375,29.3375,27.2074,25.2508
+frozen,concat_h256,M4,recall,within_sent_recall,Intra-sentence gold recall,3,32.5147,2.8539,30.1887,35.6993,35.6993,31.6562,30.1887
+frozen,concat_h256,M4,recall,cross_sent_recall,Cross-sentence gold recall,3,31.6821,1.8166,29.6116,33.0083,33.0083,32.4265,29.6116
+frozen,concat_h256,M4,recall,forward_order_recall,Forward-order gold recall,3,33.9695,2.1614,31.7143,36.0229,36.0229,34.1714,31.7143
+frozen,concat_h256,M4,recall,backward_order_recall,Backward-order gold recall,3,13.5021,1.2165,12.2363,14.6624,14.6624,13.6076,12.2363
+frozen,concat_h256,M4,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,32.0311,2.6857,29.5578,34.8879,34.8879,31.6475,29.5578
+frozen,concat_h256,M4,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,33.407,1.9291,31.5557,35.4055,35.4055,33.2597,31.5557
+frozen,concat_h256,M4,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.4927,1.8523,28.3545,31.6083,31.5153,31.6083,28.3545
+frozen,concat_h256,M4,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.8843,0.1443,0.7423,1.0308,1.0308,0.8798,0.7423
+frozen,concat_h256,M4,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.7892,0.2149,1.548,1.9603,1.9603,1.8594,1.548
+frozen,concat_h256,M4,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.1195,0.2057,1.888,2.2815,2.2815,2.189,1.888
+frozen,concat_h256,M4,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4021,0.094,0.328,0.5079,0.5079,0.328,0.3703
+frozen,concat_h256,M4,directional,dir_rank_acc,Directional ranking accuracy,3,92.5052,0.1681,92.4029,92.6992,92.6992,92.4135,92.4029
+frozen,concat_h256,M4,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.6189,0.3983,46.3588,47.0775,47.0775,46.4204,46.3588
+frozen,concat_h256,M4,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,41.8744,1.5524,40.3123,43.4169,43.4169,41.8939,40.3123
+frozen,concat_h256,M4,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.7354,0.1732,88.5677,88.9136,88.9136,88.7249,88.5677
+frozen,concat_h256,M5,recall,cause_recall,CAUSE gold recall,3,56.6441,0.2164,56.4387,56.87,56.87,56.6235,56.4387
+frozen,concat_h256,M5,recall,precond_recall,PRECONDITION gold recall,3,28.3756,1.2247,26.9969,29.3375,29.3375,26.9969,28.7926
+frozen,concat_h256,M5,recall,within_sent_recall,Intra-sentence gold recall,3,33.7227,2.1838,31.4166,35.7592,35.7592,31.4166,33.9922
+frozen,concat_h256,M5,recall,cross_sent_recall,Cross-sentence gold recall,3,32.7829,0.4763,32.2378,33.1184,32.9926,32.2378,33.1184
+frozen,concat_h256,M5,recall,forward_order_recall,Forward-order gold recall,3,35.1238,1.078,33.92,36.0,36.0,33.92,35.4514
+frozen,concat_h256,M5,recall,backward_order_recall,Backward-order gold recall,3,14.4866,0.5998,13.8186,14.9789,14.9789,13.8186,14.6624
+frozen,concat_h256,M5,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,33.0305,1.7569,31.2538,34.7668,34.7668,31.2538,33.0709
+frozen,concat_h256,M5,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,34.7428,1.1547,33.4175,35.5317,35.5317,33.4175,35.2793
+frozen,concat_h256,M5,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,31.5773,0.3574,31.2364,31.9492,31.5463,31.2364,31.9492
+frozen,concat_h256,M5,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.9708,0.0982,0.8577,1.0342,1.0342,0.8577,1.0206
+frozen,concat_h256,M5,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9079,0.0747,1.8218,1.956,1.9458,1.8218,1.956
+frozen,concat_h256,M5,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.2667,0.1117,2.1428,2.3598,2.2975,2.1428,2.3598
+frozen,concat_h256,M5,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4232,0.1144,0.2963,0.5185,0.455,0.2963,0.5185
+frozen,concat_h256,M5,directional,dir_rank_acc,Directional ranking accuracy,3,92.5017,0.0881,92.4029,92.5722,92.5299,92.5722,92.4029
+frozen,concat_h256,M5,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.6109,0.3607,46.2777,46.994,46.994,46.5611,46.2777
+frozen,concat_h256,M5,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,42.6207,0.7807,41.819,43.3786,43.3786,41.819,42.6644
+frozen,concat_h256,M5,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.7602,0.1332,88.6232,88.8893,88.8893,88.7679,88.6232
+frozen,concat_h256,M6,recall,cause_recall,CAUSE gold recall,3,56.7057,0.3162,56.4387,57.0548,57.0548,56.6235,56.4387
+frozen,concat_h256,M6,recall,precond_recall,PRECONDITION gold recall,3,28.355,1.2688,26.9102,29.2879,29.2879,26.9102,28.8669
+frozen,concat_h256,M6,recall,within_sent_recall,Intra-sentence gold recall,3,33.4731,2.1581,31.177,35.4597,35.4597,31.177,33.7826
+frozen,concat_h256,M6,recall,cross_sent_recall,Cross-sentence gold recall,3,32.9035,0.5708,32.2535,33.3228,33.1341,32.2535,33.3228
+frozen,concat_h256,M6,recall,forward_order_recall,Forward-order gold recall,3,35.0895,1.1491,33.7829,35.9429,35.9429,33.7829,35.5429
+frozen,concat_h256,M6,recall,backward_order_recall,Backward-order gold recall,3,14.7328,0.581,14.346,15.4008,15.4008,14.346,14.4515
+frozen,concat_h256,M6,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,32.869,1.9119,30.8904,34.7062,34.7062,30.8904,33.0103
+frozen,concat_h256,M6,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,34.827,1.2223,33.4175,35.5948,35.5948,33.4175,35.4686
+frozen,concat_h256,M6,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,31.6393,0.328,31.3914,32.0112,31.5153,31.3914,32.0112
+frozen,concat_h256,M6,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.9714,0.0912,0.8662,1.0291,1.0291,0.8662,1.0189
+frozen,concat_h256,M6,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.9133,0.074,1.8288,1.9668,1.9442,1.8288,1.9668
+frozen,concat_h256,M6,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.2726,0.0843,2.1843,2.3522,2.2815,2.1843,2.3522
+frozen,concat_h256,M6,directional,reverse_fpr,Reverse-direction negative FPR,3,0.4479,0.1017,0.3386,0.5396,0.4656,0.3386,0.5396
+frozen,concat_h256,M6,directional,dir_rank_acc,Directional ranking accuracy,3,92.5017,0.062,92.4558,92.5722,92.4558,92.5722,92.477
+frozen,concat_h256,M6,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.5459,0.3214,46.333,46.9157,46.9157,46.3891,46.333
+frozen,concat_h256,M6,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,42.5955,0.9079,41.6207,43.4169,43.4169,41.6207,42.749
+frozen,concat_h256,M6,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.7524,0.0956,88.6645,88.8542,88.8542,88.7384,88.6645
+frozen,relational_h128,M0,recall,cause_recall,CAUSE gold recall,3,52.7008,2.4954,50.4621,55.3913,50.4621,52.2489,55.3913
+frozen,relational_h128,M0,recall,precond_recall,PRECONDITION gold recall,3,26.9474,2.5925,25.1517,29.9195,25.1517,25.7709,29.9195
+frozen,relational_h128,M0,recall,within_sent_recall,Intra-sentence gold recall,3,38.3149,3.2781,35.909,42.0485,35.909,36.9871,42.0485
+frozen,relational_h128,M0,recall,cross_sent_recall,Cross-sentence gold recall,3,27.5515,2.1916,25.9632,30.0519,25.9632,26.6394,30.0519
+frozen,relational_h128,M0,recall,forward_order_recall,Forward-order gold recall,3,32.8914,2.6098,31.0286,35.8743,31.0286,31.7714,35.8743
+frozen,relational_h128,M0,recall,backward_order_recall,Backward-order gold recall,3,16.1744,2.1984,14.2405,18.5654,14.2405,15.7173,18.5654
+frozen,relational_h128,M0,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,37.2199,3.3317,34.8879,41.0357,34.8879,35.7359,41.0357
+frozen,relational_h128,M0,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,27.8952,2.288,26.2859,30.5144,26.2859,26.8855,30.5144
+frozen,relational_h128,M0,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,28.4578,2.0642,26.8051,30.7716,26.8051,27.7967,30.7716
+frozen,relational_h128,M0,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.9482,0.1914,0.8297,1.1691,0.8297,0.8458,1.1691
+frozen,relational_h128,M0,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.6412,0.298,1.4578,1.985,1.4578,1.4809,1.985
+frozen,relational_h128,M0,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.0097,0.3846,1.7559,2.4522,1.7559,1.821,2.4522
+frozen,relational_h128,M0,directional,reverse_fpr,Reverse-direction negative FPR,3,0.8747,0.334,0.656,1.2591,0.656,0.7089,1.2591
+frozen,relational_h128,M0,directional,dir_rank_acc,Directional ranking accuracy,3,91.3625,0.2381,91.1226,91.5988,91.5988,91.366,91.1226
+frozen,relational_h128,M0,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,46.5762,0.5077,45.9965,46.9422,46.9422,46.7898,45.9965
+frozen,relational_h128,M0,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,41.445,1.5161,40.2486,43.15,40.2486,40.9364,43.15
+frozen,relational_h128,M0,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.7283,0.1454,88.5663,88.8476,88.8476,88.7709,88.5663
+frozen,relational_h128,M1,recall,cause_recall,CAUSE gold recall,3,54.3643,3.5913,51.8176,58.472,52.8035,58.472,51.8176
+frozen,relational_h128,M1,recall,precond_recall,PRECONDITION gold recall,3,27.1579,2.5747,25.6099,30.13,25.6099,30.13,25.7337
+frozen,relational_h128,M1,recall,within_sent_recall,Intra-sentence gold recall,3,39.2233,3.7699,36.9871,43.5759,36.9871,43.5759,37.1069
+frozen,relational_h128,M1,recall,cross_sent_recall,Cross-sentence gold recall,3,27.7664,2.1986,26.4192,30.3035,26.5765,30.3035,26.4192
+frozen,relational_h128,M1,recall,forward_order_recall,Forward-order gold recall,3,33.3257,2.7416,31.7371,36.4914,31.7371,36.4914,31.7486
+frozen,relational_h128,M1,recall,backward_order_recall,Backward-order gold recall,3,16.8073,2.7352,14.8734,19.9367,15.6118,19.9367,14.8734
+frozen,relational_h128,M1,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,37.7953,3.752,35.5239,42.126,35.5239,42.126,35.7359
+frozen,relational_h128,M1,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,28.3791,2.8488,26.4437,31.6504,27.0432,31.6504,26.4437
+frozen,relational_h128,M1,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,28.7574,1.6129,27.7347,30.6167,27.7347,30.6167,27.9207
+frozen,relational_h128,M1,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.9109,0.1516,0.8204,1.0859,0.8204,1.0859,0.8263
+frozen,relational_h128,M1,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.6013,0.2391,1.4363,1.8755,1.4363,1.8755,1.4921
+frozen,relational_h128,M1,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,1.9864,0.2798,1.7767,2.3041,1.7767,2.3041,1.8786
+frozen,relational_h128,M1,directional,reverse_fpr,Reverse-direction negative FPR,3,0.9029,0.223,0.656,1.0898,0.656,1.0898,0.9629
+frozen,relational_h128,M1,directional,dir_rank_acc,Directional ranking accuracy,3,91.3907,0.4287,90.911,91.7363,91.7363,91.5247,90.911
+frozen,relational_h128,M1,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,47.2789,0.8185,46.3412,47.8503,47.8503,47.6453,46.3412
+frozen,relational_h128,M1,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,41.9867,1.9962,40.6518,44.2815,41.0267,44.2815,40.6518
+frozen,relational_h128,M1,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.8909,0.2567,88.606,89.1043,89.1043,88.9624,88.606
+frozen,relational_h128,M2,recall,cause_recall,CAUSE gold recall,3,52.8445,0.3765,52.4338,53.1731,52.9267,53.1731,52.4338
+frozen,relational_h128,M2,recall,precond_recall,PRECONDITION gold recall,3,26.1053,0.4143,25.7957,26.5759,25.9443,25.7957,26.5759
+frozen,relational_h128,M2,recall,within_sent_recall,Intra-sentence gold recall,3,38.1651,0.4343,37.7358,38.6044,37.7358,38.1551,38.6044
+frozen,relational_h128,M2,recall,cross_sent_recall,Cross-sentence gold recall,3,26.5975,0.2854,26.2934,26.8596,26.6394,26.2934,26.8596
+frozen,relational_h128,M2,recall,forward_order_recall,Forward-order gold recall,3,32.1676,0.3233,31.8743,32.5143,32.1143,31.8743,32.5143
+frozen,relational_h128,M2,recall,backward_order_recall,Backward-order gold recall,3,15.9283,0.6917,15.1899,16.5612,15.1899,16.5612,16.0338
+frozen,relational_h128,M2,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,36.7555,0.4556,36.281,37.1896,36.281,36.7959,37.1896
+frozen,relational_h128,M2,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,27.1695,0.4733,26.6961,27.6428,27.1695,26.6961,27.6428
+frozen,relational_h128,M2,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,27.6108,0.164,27.4249,27.7347,27.7347,27.4249,27.6728
+frozen,relational_h128,M2,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.8467,0.0574,0.7915,0.9061,0.8424,0.7915,0.9061
+frozen,relational_h128,M2,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.4775,0.0567,1.4213,1.5345,1.4766,1.4213,1.5345
+frozen,relational_h128,M2,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,1.8496,0.107,1.7814,1.9729,1.7946,1.7814,1.9729
+frozen,relational_h128,M2,directional,reverse_fpr,Reverse-direction negative FPR,3,0.8147,0.1424,0.6983,0.9734,0.6983,0.7724,0.9734
+frozen,relational_h128,M2,directional,dir_rank_acc,Directional ranking accuracy,3,91.6869,0.3687,91.2919,92.022,92.022,91.7469,91.2919
+frozen,relational_h128,M2,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,47.6557,0.6014,46.9891,48.1577,48.1577,47.8201,46.9891
+frozen,relational_h128,M2,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,41.2559,0.0348,41.227,41.2945,41.2945,41.2461,41.227
+frozen,relational_h128,M2,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,89.0165,0.1977,88.8137,89.2086,89.2086,89.0272,88.8137
+frozen,relational_h128,M3,recall,cause_recall,CAUSE gold recall,3,55.9663,3.1474,52.4338,58.472,52.4338,58.472,56.9932
+frozen,relational_h128,M3,recall,precond_recall,PRECONDITION gold recall,3,28.8008,2.4269,26.0062,30.3777,26.0062,30.0186,30.3777
+frozen,relational_h128,M3,recall,within_sent_recall,Intra-sentence gold recall,3,41.4196,2.9281,38.1252,43.7257,38.1252,43.7257,42.4079
+frozen,relational_h128,M3,recall,cross_sent_recall,Cross-sentence gold recall,3,29.1084,2.3874,26.3878,30.8539,26.3878,30.0833,30.8539
+frozen,relational_h128,M3,recall,forward_order_recall,Forward-order gold recall,3,35.0133,2.541,32.08,36.5371,32.08,36.4229,36.5371
+frozen,relational_h128,M3,recall,backward_order_recall,Backward-order gold recall,3,17.9677,2.42,15.1899,19.6203,15.1899,19.6203,19.0928
+frozen,relational_h128,M3,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,40.0464,3.0097,36.5839,42.0351,36.5839,42.0351,41.5203
+frozen,relational_h128,M3,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,29.8307,2.3322,27.1379,31.2086,27.1379,31.1455,31.2086
+frozen,relational_h128,M3,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,29.9453,2.2578,27.3629,31.5463,27.3629,30.9266,31.5463
+frozen,relational_h128,M3,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.02,0.1638,0.839,1.158,0.839,1.063,1.158
+frozen,relational_h128,M3,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.7651,0.2681,1.4599,1.963,1.4599,1.8723,1.963
+frozen,relational_h128,M3,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.1814,0.3554,1.7823,2.4636,1.7823,2.2984,2.4636
+frozen,relational_h128,M3,directional,reverse_fpr,Reverse-direction negative FPR,3,0.9593,0.3141,0.6137,1.2274,0.6137,1.0369,1.2274
+frozen,relational_h128,M3,directional,dir_rank_acc,Directional ranking accuracy,3,91.694,0.4188,91.2602,92.0961,92.0961,91.7257,91.2602
+frozen,relational_h128,M3,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,47.5524,0.7738,46.6787,48.1513,48.1513,47.8271,46.6787
+frozen,relational_h128,M3,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,43.0874,1.5654,41.2987,44.2071,41.2987,44.2071,43.7565
+frozen,relational_h128,M3,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,89.0283,0.2232,88.7957,89.2407,89.2407,89.0484,88.7957
+frozen,relational_h128,M4,recall,cause_recall,CAUSE gold recall,3,55.001,3.7853,51.8792,59.2113,59.2113,53.9125,51.8792
+frozen,relational_h128,M4,recall,precond_recall,PRECONDITION gold recall,3,27.8885,2.6794,25.9567,30.9474,30.9474,25.9567,26.7616
+frozen,relational_h128,M4,recall,within_sent_recall,Intra-sentence gold recall,3,39.992,3.4974,37.7957,44.0252,44.0252,38.1551,37.7957
+frozen,relational_h128,M4,recall,cross_sent_recall,Cross-sentence gold recall,3,28.4531,2.4847,26.6866,31.2942,31.2942,26.6866,27.3785
+frozen,relational_h128,M4,recall,forward_order_recall,Forward-order gold recall,3,34.099,2.8813,32.2286,37.4171,37.4171,32.2286,32.6514
+frozen,relational_h128,M4,recall,backward_order_recall,Backward-order gold recall,3,16.9831,2.299,15.4008,19.6203,19.6203,15.9283,15.4008
+frozen,relational_h128,M4,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,38.5625,3.5331,36.4325,42.6408,42.6408,36.6142,36.4325
+frozen,relational_h128,M4,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,29.3468,2.538,27.5481,32.2499,32.2499,27.5481,28.2423
+frozen,relational_h128,M4,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,29.1705,2.3924,27.5488,31.9182,31.9182,27.5488,28.0446
+frozen,relational_h128,M4,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,0.9722,0.1858,0.8246,1.1809,1.1809,0.8246,0.9112
+frozen,relational_h128,M4,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.6618,0.2683,1.4647,1.9673,1.9673,1.4647,1.5533
+frozen,relational_h128,M4,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.0572,0.2529,1.8389,2.3343,2.3343,1.8389,1.9984
+frozen,relational_h128,M4,directional,reverse_fpr,Reverse-direction negative FPR,3,0.9523,0.122,0.8253,1.0687,0.9629,0.8253,1.0687
+frozen,relational_h128,M4,directional,dir_rank_acc,Directional ranking accuracy,3,91.5423,0.4762,91.0062,91.9162,91.9162,91.7046,91.0062
+frozen,relational_h128,M4,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,47.5783,0.8677,46.6516,48.3716,48.3716,47.7117,46.6516
+frozen,relational_h128,M4,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,42.514,2.1356,41.216,44.9789,44.9789,41.3472,41.216
+frozen,relational_h128,M4,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,88.9946,0.2779,88.712,89.2675,89.2675,89.0043,88.712
+frozen,relational_h128,M5,recall,cause_recall,CAUSE gold recall,3,56.1101,3.3068,52.4338,58.8417,52.4338,58.8417,57.0548
+frozen,relational_h128,M5,recall,precond_recall,PRECONDITION gold recall,3,28.7761,2.5116,25.8824,30.3901,25.8824,30.0557,30.3901
+frozen,relational_h128,M5,recall,within_sent_recall,Intra-sentence gold recall,3,41.2698,3.3074,37.4963,43.6658,37.4963,43.6658,42.6475
+frozen,relational_h128,M5,recall,cross_sent_recall,Cross-sentence gold recall,3,29.1922,2.2927,26.5608,30.7596,26.5608,30.2563,30.7596
+frozen,relational_h128,M5,recall,forward_order_recall,Forward-order gold recall,3,35.0019,2.6096,31.9886,36.5143,31.9886,36.5029,36.5143
+frozen,relational_h128,M5,recall,backward_order_recall,Backward-order gold recall,3,18.1083,2.7148,14.9789,19.8312,14.9789,19.8312,19.5148
+frozen,relational_h128,M5,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,39.8042,3.2307,36.0993,42.0351,36.0993,42.0351,41.278
+frozen,relational_h128,M5,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,30.041,2.5173,27.1379,31.6188,27.1379,31.3664,31.6188
+frozen,relational_h128,M5,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,29.9969,2.1328,27.5488,31.4534,27.5488,30.9885,31.4534
+frozen,relational_h128,M5,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.0308,0.1774,0.8306,1.1682,0.8306,1.0936,1.1682
+frozen,relational_h128,M5,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.7661,0.2752,1.4567,1.9834,1.4567,1.8583,1.9834
+frozen,relational_h128,M5,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.1871,0.3524,1.7918,2.4683,1.7918,2.3013,2.4683
+frozen,relational_h128,M5,directional,reverse_fpr,Reverse-direction negative FPR,3,0.9981,0.3406,0.6243,1.2909,0.6243,1.0793,1.2909
+frozen,relational_h128,M5,directional,dir_rank_acc,Directional ranking accuracy,3,91.6411,0.3953,91.2179,92.0008,92.0008,91.7046,91.2179
+frozen,relational_h128,M5,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,47.6764,0.6754,46.9101,48.1852,48.1852,47.9339,46.9101
+frozen,relational_h128,M5,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,43.0705,1.6765,41.1588,44.2902,41.1588,44.2902,43.7625
+frozen,relational_h128,M5,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,89.0608,0.201,88.8513,89.2521,89.2521,89.079,88.8513
+frozen,relational_h128,M6,recall,cause_recall,CAUSE gold recall,3,56.3565,3.6723,52.1257,58.7184,58.2255,58.7184,52.1257
+frozen,relational_h128,M6,recall,precond_recall,PRECONDITION gold recall,3,29.3581,2.2474,26.7988,31.0093,31.0093,30.2663,26.7988
+frozen,relational_h128,M6,recall,within_sent_recall,Intra-sentence gold recall,3,41.9487,3.0537,38.4247,43.8155,43.6059,43.8155,38.4247
+frozen,relational_h128,M6,recall,cross_sent_recall,Cross-sentence gold recall,3,29.6378,2.1968,27.1584,31.3414,31.3414,30.4136,27.1584
+frozen,relational_h128,M6,recall,forward_order_recall,Forward-order gold recall,3,35.6152,2.567,32.6743,37.4057,37.4057,36.7657,32.6743
+frozen,relational_h128,M6,recall,backward_order_recall,Backward-order gold recall,3,17.827,1.6578,15.9283,18.9873,18.5654,18.9873,15.9283
+frozen,relational_h128,M6,distance_recall,dist_near_0_15_recall,Trigger distance 0-15 words recall,3,40.5007,2.8938,37.1593,42.1866,42.1866,42.1563,37.1593
+frozen,relational_h128,M6,distance_recall,dist_mid_16_60_recall,Trigger distance 16-60 words recall,3,30.4828,2.3926,27.7375,32.1237,32.1237,31.5873,27.7375
+frozen,relational_h128,M6,distance_recall,dist_far_61_plus_recall,Trigger distance 61+ words recall,3,30.4307,2.1585,28.0136,32.1661,32.1661,31.1125,28.0136
+frozen,relational_h128,M6,negative_fpr,group0_fpr,Group 0 (neither causal) negative FPR,3,1.0576,0.1465,0.8984,1.1869,1.1869,1.0876,0.8984
+frozen,relational_h128,M6,negative_fpr,group1_fpr,Group 1 (one causal) negative FPR,3,1.7912,0.2233,1.5383,1.9614,1.9614,1.8739,1.5383
+frozen,relational_h128,M6,negative_fpr,group2_fpr,Group 2 (both causal) negative FPR,3,2.2233,0.2181,1.972,2.3626,2.3626,2.3352,1.972
+frozen,relational_h128,M6,directional,reverse_fpr,Reverse-direction negative FPR,3,1.0546,0.0372,1.0158,1.0898,1.0898,1.0581,1.0158
+frozen,relational_h128,M6,directional,dir_rank_acc,Directional ranking accuracy,3,91.7116,0.3592,91.3237,92.0326,92.0326,91.7786,91.3237
+frozen,relational_h128,M6,edge_discrim,participant_matched_ap,Participant-matched edge AP,3,47.6052,0.6568,46.8959,48.1923,48.1923,47.7272,46.8959
+frozen,relational_h128,M6,edge_discrim,participant_matched_f1,Participant-matched edge F1,3,43.497,1.8537,41.3717,44.7806,44.7806,44.3386,41.3717
+frozen,relational_h128,M6,edge_discrim,participant_matched_auroc,Participant-matched edge AUROC,3,89.0259,0.2087,88.8167,89.234,89.234,89.0268,88.8167

@@ -1,0 +1,191 @@
+{
+  "generated_utc": "2026-12-06T12:25:27.403792+00:00",
+  "base_checkpoint": "distilroberta-base",
+  "seed": 42,
+  "starting_full_state_sha256": "13df275227f515d2cd855f509bdaa6694d428bda05699167035648f286e935f1",
+  "starting_encoder_state_sha256": "970806834fc91ce3747e0369a8f176a8540254dd57f41018dc254806182960e1",
+  "dataset_hashes": {
+    "train_windows_sha256": "218bc7af65c836ee12240daa41dcff0af0c5807f63fb6a15f2347c5a39b5e551",
+    "train_parsed_sha256": "933055a52792be09251547ab16bc4fd564965a41cc662b3bffc2960f4024a67a",
+    "internal_dev_parsed_sha256": "a54e4fbd39ff1339f894b08fffc86153a64541338b843eca11d9bc771e2c44d4",
+    "internal_dev_fixed_mlm_masks_sha256": "1d17054c9d5d5603c14c35e8d02b72401b16b9295cf1b1042c0ef7c3931d0253"
+  },
+  "checkpoints": {
+    "M1": {
+      "path": "checkpoints/stage5/M1/seed42",
+      "successful_updates": 500,
+      "transfer_verification": {
+        "checkpoint_dir": "checkpoints/stage5/M1/seed42",
+        "full_state_sha256_match": true,
+        "encoder_state_sha256_match": true,
+        "encoder_updated_from_m0": true,
+        "downstream_has_lm_head": false,
+        "downstream_pair_head_params": 393729,
+        "encoder_transfer_max_abs_hidden_diff": 0.0,
+        "reloaded_encoder_state_sha256": "72bc33da94c70792f4cefdbd8c0cf1203606997f60a8ea2b3aa89c3b3d1f4a95"
+      },
+      "final_validation": {
+        "method": "M1",
+        "update": 500,
+        "num_windows": 322,
+        "num_targets": 13830,
+        "mean_ce": 1.5228398486487003,
+        "accuracy": 0.6731019522776572,
+        "masked_token_perplexity": 4.585228077053712,
+        "eval_seconds": 2.132,
+        "stratified": {
+          "true_causal_trigger": {
+            "num_targets": 565,
+            "mean_ce": 1.907859466745595,
+            "accuracy": 0.5681415929203539,
+            "masked_token_perplexity": 6.7386490472853815
+          },
+          "other_event_trigger": {
+            "num_targets": 634,
+            "mean_ce": 2.09207570102606,
+            "accuracy": 0.5646687697160884,
+            "masked_token_perplexity": 8.101714460133316
+          },
+          "non_event": {
+            "num_targets": 12631,
+            "mean_ce": 1.4770452625048631,
+            "accuracy": 0.6832396484838889,
+            "masked_token_perplexity": 4.379984836976553
+          }
+        }
+      }
+    },
+    "M2": {
+      "path": "checkpoints/stage5/M2/seed42",
+      "successful_updates": 500,
+      "transfer_verification": {
+        "checkpoint_dir": "checkpoints/stage5/M2/seed42",
+        "full_state_sha256_match": true,
+        "encoder_state_sha256_match": true,
+        "encoder_updated_from_m0": true,
+        "downstream_has_lm_head": false,
+        "downstream_pair_head_params": 393729,
+        "encoder_transfer_max_abs_hidden_diff": 0.0,
+        "reloaded_encoder_state_sha256": "d951b4e78f1ced65e5206ffbde365d1963a3f459ebfb345d72df986b32ac66d1"
+      },
+      "final_validation": {
+        "method": "M2",
+        "update": 500,
+        "num_windows": 322,
+        "num_targets": 13830,
+        "mean_ce": 1.546583329846871,
+        "accuracy": 0.6688358640636298,
+        "masked_token_perplexity": 4.695400111739254,
+        "eval_seconds": 2.139,
+        "stratified": {
+          "true_causal_trigger": {
+            "num_targets": 565,
+            "mean_ce": 1.77481344249357,
+            "accuracy": 0.5964601769911504,
+            "masked_token_perplexity": 5.899180497252421
+          },
+          "other_event_trigger": {
+            "num_targets": 634,
+            "mean_ce": 1.9419913832031281,
+            "accuracy": 0.5930599369085173,
+            "masked_token_perplexity": 6.972622317434434
+          },
+          "non_event": {
+            "num_targets": 12631,
+            "mean_ce": 1.5165272123766453,
+            "accuracy": 0.6758768110205051,
+            "masked_token_perplexity": 4.556374367283098
+          }
+        }
+      }
+    },
+    "M3": {
+      "path": "checkpoints/stage5/M3/seed42",
+      "successful_updates": 500,
+      "transfer_verification": {
+        "checkpoint_dir": "checkpoints/stage5/M3/seed42",
+        "full_state_sha256_match": true,
+        "encoder_state_sha256_match": true,
+        "encoder_updated_from_m0": true,
+        "downstream_has_lm_head": false,
+        "downstream_pair_head_params": 393729,
+        "encoder_transfer_max_abs_hidden_diff": 0.0,
+        "reloaded_encoder_state_sha256": "40f1dd47f66b8398001165eca5d5dd2388a28dc33c7c9abfa8e33ee9d959eba3"
+      },
+      "final_validation": {
+        "method": "M3",
+        "update": 500,
+        "num_windows": 322,
+        "num_targets": 13830,
+        "mean_ce": 1.5495343377257462,
+        "accuracy": 0.6692697035430224,
+        "masked_token_perplexity": 4.709276739411942,
+        "eval_seconds": 2.144,
+        "stratified": {
+          "true_causal_trigger": {
+            "num_targets": 565,
+            "mean_ce": 1.7763448322504043,
+            "accuracy": 0.6,
+            "masked_token_perplexity": 5.908221362617084
+          },
+          "other_event_trigger": {
+            "num_targets": 634,
+            "mean_ce": 2.0154074668832043,
+            "accuracy": 0.5788643533123028,
+            "masked_token_perplexity": 7.503784301965438
+          },
+          "non_event": {
+            "num_targets": 12631,
+            "mean_ce": 1.5160048146815595,
+            "accuracy": 0.6769060248594727,
+            "masked_token_perplexity": 4.553994749423239
+          }
+        }
+      }
+    },
+    "M4": {
+      "path": "checkpoints/stage5/M4/seed42",
+      "successful_updates": 500,
+      "transfer_verification": {
+        "checkpoint_dir": "checkpoints/stage5/M4/seed42",
+        "full_state_sha256_match": true,
+        "encoder_state_sha256_match": true,
+        "encoder_updated_from_m0": true,
+        "downstream_has_lm_head": false,
+        "downstream_pair_head_params": 393729,
+        "encoder_transfer_max_abs_hidden_diff": 0.0,
+        "reloaded_encoder_state_sha256": "f111dde99f6ea36c110471e06fc97309720cb4a6a01917a1f1f1c7224926909a"
+      },
+      "final_validation": {
+        "method": "M4",
+        "update": 500,
+        "num_windows": 322,
+        "num_targets": 13830,
+        "mean_ce": 1.5484924305373142,
+        "accuracy": 0.6668112798264642,
+        "masked_token_perplexity": 4.704372665363478,
+        "eval_seconds": 2.142,
+        "stratified": {
+          "true_causal_trigger": {
+            "num_targets": 565,
+            "mean_ce": 1.7828627180161414,
+            "accuracy": 0.5964601769911504,
+            "masked_token_perplexity": 5.946856246641111
+          },
+          "other_event_trigger": {
+            "num_targets": 634,
+            "mean_ce": 1.967347395995686,
+            "accuracy": 0.5772870662460567,
+            "masked_token_perplexity": 7.151680728432725
+          },
+          "non_event": {
+            "num_targets": 12631,
+            "mean_ce": 1.5169847883025829,
+            "accuracy": 0.6744517457050114,
+            "masked_token_perplexity": 4.558459731572988
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "frozen",
+  "readout_tag": "concat_h256",
+  "pair_representation": "concat",
+  "mlp_hidden_size": 256,
+  "condition": "M1",
+  "seed": 137,
+  "best_epoch": 7,
+  "epochs_run": 8,
+  "optimizer_steps_total": 1496,
+  "train_seconds": 281.789,
+  "checkpoint_dir": "checkpoints/stage9b/downstream/concat_h256/M1/frozen_seed137",
+  "checkpoint_sha256": "d148f9782ea4885a78af591e2dcbe2de2b4979a1f549159801cb1975f4a70bd9",
+  "predictions_path": "reports/stage9b/predictions/frozen_concat_h256_M1_s137.jsonl",
+  "nonfinite_skips": 0,
+  "reused_from": "trained_stage9b"
+}

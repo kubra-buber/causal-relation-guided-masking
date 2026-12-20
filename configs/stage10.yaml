@@ -1,0 +1,99 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: "10"
+  description: "Locked held-out evaluation (held_out_eval, 710 docs) and final scientific assessment across M0-M6 x 3 seeds x 2 readouts x 2 modes (84 locked checkpoints)"
+
+inputs:
+  split_manifest_json: "data/splits/split_manifest.json"
+  downstream_manifest_json: "data/processed/downstream/manifest.json"
+  downstream_dir: "data/processed/downstream"
+  held_out_parsed_jsonl: "data/processed/held_out_eval_parsed.jsonl"
+  held_out_windows_jsonl: "data/processed/downstream/held_out_eval_windows.jsonl"
+  held_out_labels_jsonl: "data/processed/downstream/held_out_eval_labels.jsonl"
+  held_out_gold_event_pairs_jsonl: "data/processed/downstream/held_out_eval_gold_event_pairs.jsonl"
+  stage9b_protocol_md: "reports/stage9b/final_evaluation_protocol.md"
+  stage9b_manifest_json: "reports/stage9b/checkpoint_manifest.json"
+  stage9b_downstream_csv: "reports/stage9b/downstream_results.csv"
+  stage9b_aggregate_csv: "reports/stage9b/aggregate_results.csv"
+  stage9b_paired_diffs_csv: "reports/stage9b/paired_seed_differences.csv"
+  stage9b_bootstrap_csv: "reports/stage9b/bootstrap_results.csv"
+  stage9b_mlm_csv: "reports/stage9b/mlm_results.csv"
+  stage9b_summary_json: "reports/stage9b/summary.json"
+
+locked_protocol:
+  base_checkpoint: "distilroberta-base"
+  mlm_updates: 500
+  conditions: ["M0", "M1", "M2", "M3", "M4", "M5", "M6"]
+  seeds: [42, 137, 2026]
+  modes: ["frozen", "finetuned"]
+  readouts:
+    - tag: "relational_h128"
+      pair_representation: "relational"
+      mlp_hidden_size: 128
+      is_primary: true
+    - tag: "concat_h256"
+      pair_representation: "concat"
+      mlp_hidden_size: 256
+      is_primary: false
+  primary_setting:
+    mode: "finetuned"
+    readout_tag: "relational_h128"
+    metric: "e2e_f1"
+  expected_checkpoints: 84
+  expected_mlm_checkpoints: 18
+  aggregation: "mean_logit"
+  default_threshold: 0.50
+  threshold_source: "exact_float_from_stage9b_downstream_results_and_model_config"
+  # Remote staging prefix from neonmind workstation remapped in-memory to repo root without modifying checkpoints
+  remote_staging_prefixes:
+    - "/dev/shm/cmpe586_kubra/"
+  no_retraining: true
+  no_threshold_recalibration: true
+  no_checkpoint_reselection: true
+
+inference:
+  batch_size: 8
+  fp16: true
+  deterministic_repeat_check_key:
+    mode: "finetuned"
+    readout_tag: "relational_h128"
+    condition: "M5"
+    seed: 42
+  save_event_predictions: true
+
+evaluation:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 42
+  confidence_level: 0.95
+  multiplicity_method: "holm_bonferroni"
+  primary_comparisons:
+    - ["M3", "M2"]
+    - ["M3", "M4"]
+    - ["M5", "M2"]
+    - ["M5", "M6"]
+  secondary_comparisons:
+    - ["M5", "M3"]
+    - ["M1", "M0"]
+    - ["M2", "M1"]
+    - ["M2", "M0"]
+  distance_bins_words:
+    - ["near_0_15", 0, 15]
+    - ["mid_16_60", 16, 60]
+    - ["far_61_plus", 61, 1000000]
+  num_bootstrap_workers: 4
+
+outputs:
+  reports_dir: "reports/stage10"
+  predictions_dir: "reports/stage10/predictions"
+  figures_dir: "reports/stage10/figures"
+  checkpoint_verification_json: "reports/stage10/checkpoint_verification.json"
+  held_out_access_log_json: "reports/stage10/held_out_access_log.json"
+  execution_log_json: "reports/stage10/execution_log.json"
+  downstream_results_csv: "reports/stage10/downstream_results.csv"
+  aggregate_results_csv: "reports/stage10/aggregate_results.csv"
+  paired_seed_differences_csv: "reports/stage10/paired_seed_differences.csv"
+  bootstrap_results_csv: "reports/stage10/bootstrap_results.csv"
+  stratified_results_csv: "reports/stage10/stratified_results.csv"
+  dev_vs_heldout_csv: "reports/stage10/dev_vs_heldout.csv"
+  error_examples_json: "reports/stage10/error_examples.json"
+  summary_json: "reports/stage10/summary.json"

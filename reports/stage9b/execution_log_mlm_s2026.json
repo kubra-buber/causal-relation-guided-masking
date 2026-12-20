@@ -1,0 +1,14 @@
+{
+  "phase_timings_seconds": {
+    "train_mlm": 358.15
+  },
+  "held_out_eval_accessed": false,
+  "unresolved_errors": [],
+  "python_version": "3.10.20",
+  "torch_version": "2.5.1+cu121",
+  "cuda_device": "NVIDIA GeForce RTX 4090",
+  "last_command": "scripts/run_stage9b.py --config configs/stage9b.yaml --phase train_mlm",
+  "total_recorded_seconds": 358.15,
+  "total_recorded_minutes": 5.97,
+  "generated_utc": "2026-12-17T13:48:49.319798+00:00"
+}

@@ -1,0 +1,1362 @@
+{
+  "generated_utc": "2026-12-06T10:58:07.305387+00:00",
+  "stage": 3,
+  "manifest_protocol": {
+    "model_name": "distilroberta-base",
+    "max_length": 512,
+    "overlap_fraction": 0.0,
+    "complete_triggers_only": true,
+    "exclude_same_event_pairs": true,
+    "causal_relation_types": [
+      "CAUSE",
+      "PRECONDITION"
+    ],
+    "held_out_eval_policy": "Mechanically preprocessed with identical frozen protocol and verified for structural integrity only; labels are stored in a separate file and NOT inspected or used for design decisions or baseline evaluation in Stage 3."
+  },
+  "split_structural_integrity": {
+    "train": {
+      "num_docs": 2622,
+      "num_windows": 2988,
+      "num_complete_mentions": 66740,
+      "num_ordered_mention_pairs": 1916910,
+      "same_event_pair_violations": 0,
+      "self_pair_violations": 0,
+      "span_bounds_violations": 0,
+      "duplicate_pair_id_violations": 0,
+      "structural_integrity_passed": true
+    },
+    "internal_dev": {
+      "num_docs": 291,
+      "num_windows": 322,
+      "num_complete_mentions": 7196,
+      "num_ordered_mention_pairs": 199734,
+      "same_event_pair_violations": 0,
+      "self_pair_violations": 0,
+      "span_bounds_violations": 0,
+      "duplicate_pair_id_violations": 0,
+      "structural_integrity_passed": true
+    },
+    "held_out_eval": {
+      "num_docs": 710,
+      "num_windows": 813,
+      "num_complete_mentions": 17779,
+      "num_ordered_mention_pairs": 492394,
+      "same_event_pair_violations": 0,
+      "self_pair_violations": 0,
+      "span_bounds_violations": 0,
+      "duplicate_pair_id_violations": 0,
+      "structural_integrity_passed": true
+    }
+  },
+  "dataset_storage_bytes": {
+    "train": {
+      "windows_file": 417772974,
+      "labels_file": 303865890,
+      "gold_event_pairs_file": 14810824
+    },
+    "internal_dev": {
+      "windows_file": 43573967,
+      "labels_file": 31715720,
+      "gold_event_pairs_file": 1582657
+    },
+    "held_out_eval": {
+      "windows_file": 107487253,
+      "labels_file": 78257700,
+      "gold_event_pairs_file": 4380799
+    }
+  },
+  "audit_splits": {
+    "train": {
+      "split": "train",
+      "num_documents": 2622,
+      "num_windows": 2988,
+      "num_eligible_mentions": 66740,
+      "num_unique_events_in_windows": 61345,
+      "mention_pair_total": 1916910,
+      "mention_pair_positives": 47129,
+      "mention_pair_negatives": 1869781,
+      "mention_pair_positive_prevalence": 0.02458592213510285,
+      "mention_pair_neg_to_pos_ratio": 39.67368287041948,
+      "recommended_bce_pos_weight": 39.67368287041948,
+      "mention_pair_cause_only_count": 12750,
+      "mention_pair_precondition_only_count": 34379,
+      "mention_pair_dual_label_count": 0,
+      "event_pair_candidates_total": 1633206,
+      "event_pair_candidates_positives": 32257,
+      "event_pair_candidates_negatives": 1600949,
+      "event_pair_positive_prevalence": 0.019750723423744464,
+      "event_pair_neg_to_pos_ratio": 49.63105682487522,
+      "total_gold_event_pairs": 32811,
+      "reachable_gold_event_pairs": 32257,
+      "unreachable_gold_event_pairs": 554,
+      "unreachable_reasons": {
+        "reachable": 32257,
+        "cross_window_split": 553,
+        "endpoint_partial_only": 1
+      },
+      "candidate_coverage": 0.9831154186096126,
+      "end_to_end_recall_ceiling": 0.9831154186096126,
+      "gold_cause_only_count": 6197,
+      "gold_precondition_only_count": 26614,
+      "gold_dual_label_count": 0,
+      "gold_within_sentence_count": 12344,
+      "gold_cross_sentence_count": 20467,
+      "gold_within_sentence_frac": 0.3762152936515193,
+      "gold_cross_sentence_frac": 0.6237847063484807,
+      "coverage_cause": 0.9766015814103598,
+      "coverage_precondition": 0.9846321484932742,
+      "coverage_within_sentence": 0.9944912508101101,
+      "coverage_cross_sentence": 0.9762544583964431,
+      "coverage_single_mention_pairs": 0.9833285529901047,
+      "coverage_multi_mention_pairs": 0.9819068916446432,
+      "mention_pos_within_sentence_frac": 0.26467779923189544,
+      "mention_pos_cross_sentence_frac": 0.7353222007681046,
+      "pos_forward_frac": 0.8259882450295996,
+      "neg_forward_frac": 0.49178326231788644,
+      "pos_cause_forward_frac": 0.7661176470588236,
+      "pos_precond_forward_frac": 0.8481922103609761,
+      "windows_without_eligible_pairs": 53,
+      "windows_without_eligible_pairs_frac": 0.017737617135207495,
+      "windows_without_positive_pairs": 239,
+      "windows_without_positive_pairs_frac": 0.07998661311914324,
+      "coref_mention_expansion_factor": 1.4610472145580804,
+      "reachable_event_pairs_with_multiple_mention_pairs": 4759,
+      "reachable_event_pairs_with_multiple_mention_pairs_frac": 0.14753386861766438,
+      "max_mention_pairs_for_single_event_pair": 30,
+      "top_5pct_docs_share_of_all_pairs": 0.22643420922213353,
+      "top_10pct_docs_share_of_all_pairs": 0.37216040398349426,
+      "top_5pct_docs_share_of_pos_pairs": 0.27261346517006513,
+      "top_10pct_docs_share_of_pos_pairs": 0.4066710517940122,
+      "distributions": {
+        "mentions_per_window": {
+          "count": 2988,
+          "mean": 22.336010709504684,
+          "std": 13.18850363999905,
+          "min": 0.0,
+          "p10": 8.0,
+          "p25": 13.0,
+          "median": 20.0,
+          "p75": 30.0,
+          "p90": 41.0,
+          "p95": 48.0,
+          "max": 73.0
+        },
+        "pairs_per_window": {
+          "count": 2988,
+          "mean": 641.5361445783133,
+          "std": 741.7115687631391,
+          "min": 0.0,
+          "p10": 50.0,
+          "p25": 152.0,
+          "median": 376.0,
+          "p75": 868.5,
+          "p90": 1613.0000000000018,
+          "p95": 2240.6000000000004,
+          "max": 5180.0
+        },
+        "pos_pairs_per_window": {
+          "count": 2988,
+          "mean": 15.772757697456493,
+          "std": 22.49632353182742,
+          "min": 0.0,
+          "p10": 1.0,
+          "p25": 4.0,
+          "median": 9.0,
+          "p75": 19.0,
+          "p90": 36.0,
+          "p95": 55.0,
+          "max": 250.0
+        },
+        "pos_abs_token_distance": {
+          "count": 47129,
+          "mean": 93.9660718453606,
+          "std": 100.09876541238116,
+          "min": 0.0,
+          "p10": 6.0,
+          "p25": 16.0,
+          "median": 56.0,
+          "p75": 143.0,
+          "p90": 244.0,
+          "p95": 308.0,
+          "max": 507.0
+        },
+        "neg_abs_token_distance": {
+          "count": 1869781,
+          "mean": 129.13058748591413,
+          "std": 101.17951058063454,
+          "min": 0.0,
+          "p10": 19.0,
+          "p25": 48.0,
+          "median": 105.0,
+          "p75": 188.0,
+          "p90": 278.0,
+          "p95": 332.0,
+          "max": 507.0
+        },
+        "pos_abs_sentence_distance": {
+          "count": 47129,
+          "mean": 3.3162596278299987,
+          "std": 3.738614167005243,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 2.0,
+          "p75": 5.0,
+          "p90": 9.0,
+          "p95": 11.0,
+          "max": 23.0
+        },
+        "neg_abs_sentence_distance": {
+          "count": 1869781,
+          "mean": 4.423883866613256,
+          "std": 3.563755735458925,
+          "min": 0.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 4.0,
+          "p75": 6.0,
+          "p90": 10.0,
+          "p95": 12.0,
+          "max": 24.0
+        },
+        "mention_pairs_per_reachable_gold_event_pair": {
+          "count": 32257,
+          "mean": 1.4610472145580804,
+          "std": 1.494690003251059,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p90": 2.0,
+          "p95": 4.0,
+          "max": 30.0
+        }
+      },
+      "negative_sampling_diagnostic": {
+        "ratio_1_to_5": {
+          "positives": 47129,
+          "sampled_negatives": 235645,
+          "total_pairs": 282774,
+          "retention_frac_of_all_pairs": 0.14751553281061708,
+          "positive_prevalence": 0.16666666666666666
+        },
+        "ratio_1_to_10": {
+          "positives": 47129,
+          "sampled_negatives": 471290,
+          "total_pairs": 518419,
+          "retention_frac_of_all_pairs": 0.2704451434861313,
+          "positive_prevalence": 0.09090909090909091
+        }
+      }
+    },
+    "internal_dev": {
+      "split": "internal_dev",
+      "num_documents": 291,
+      "num_windows": 322,
+      "num_eligible_mentions": 7196,
+      "num_unique_events_in_windows": 6636,
+      "mention_pair_total": 199734,
+      "mention_pair_positives": 4745,
+      "mention_pair_negatives": 194989,
+      "mention_pair_positive_prevalence": 0.02375659627304315,
+      "mention_pair_neg_to_pos_ratio": 41.09357218124342,
+      "recommended_bce_pos_weight": 41.09357218124342,
+      "mention_pair_cause_only_count": 1027,
+      "mention_pair_precondition_only_count": 3718,
+      "mention_pair_dual_label_count": 0,
+      "event_pair_candidates_total": 171998,
+      "event_pair_candidates_positives": 3452,
+      "event_pair_candidates_negatives": 168546,
+      "event_pair_positive_prevalence": 0.020070000813962954,
+      "event_pair_neg_to_pos_ratio": 48.82560834298957,
+      "total_gold_event_pairs": 3505,
+      "reachable_gold_event_pairs": 3452,
+      "unreachable_gold_event_pairs": 53,
+      "unreachable_reasons": {
+        "reachable": 3452,
+        "cross_window_split": 53
+      },
+      "candidate_coverage": 0.9848787446504993,
+      "end_to_end_recall_ceiling": 0.9848787446504993,
+      "gold_cause_only_count": 600,
+      "gold_precondition_only_count": 2905,
+      "gold_dual_label_count": 0,
+      "gold_within_sentence_count": 1262,
+      "gold_cross_sentence_count": 2243,
+      "gold_within_sentence_frac": 0.3600570613409415,
+      "gold_cross_sentence_frac": 0.6399429386590585,
+      "coverage_cause": 0.975,
+      "coverage_precondition": 0.9869191049913941,
+      "coverage_within_sentence": 0.9968304278922345,
+      "coverage_cross_sentence": 0.9781542576905929,
+      "coverage_single_mention_pairs": 0.9826897470039947,
+      "coverage_multi_mention_pairs": 0.998003992015968,
+      "mention_pos_within_sentence_frac": 0.2695468914646997,
+      "mention_pos_cross_sentence_frac": 0.7304531085353003,
+      "pos_forward_frac": 0.8276080084299262,
+      "neg_forward_frac": 0.49202775541184374,
+      "pos_cause_forward_frac": 0.7633885102239533,
+      "pos_precond_forward_frac": 0.8453469607315761,
+      "windows_without_eligible_pairs": 3,
+      "windows_without_eligible_pairs_frac": 0.009316770186335404,
+      "windows_without_positive_pairs": 15,
+      "windows_without_positive_pairs_frac": 0.046583850931677016,
+      "coref_mention_expansion_factor": 1.3745654692931635,
+      "reachable_event_pairs_with_multiple_mention_pairs": 484,
+      "reachable_event_pairs_with_multiple_mention_pairs_frac": 0.14020857473928158,
+      "max_mention_pairs_for_single_event_pair": 28,
+      "top_5pct_docs_share_of_all_pairs": 0.22937506884155928,
+      "top_10pct_docs_share_of_all_pairs": 0.36849009182212344,
+      "top_5pct_docs_share_of_pos_pairs": 0.26153846153846155,
+      "top_10pct_docs_share_of_pos_pairs": 0.3934668071654373,
+      "distributions": {
+        "mentions_per_window": {
+          "count": 322,
+          "mean": 22.347826086956523,
+          "std": 12.299957516244977,
+          "min": 0.0,
+          "p10": 9.0,
+          "p25": 13.0,
+          "median": 20.0,
+          "p75": 30.0,
+          "p90": 40.0,
+          "p95": 45.94999999999999,
+          "max": 68.0
+        },
+        "pairs_per_window": {
+          "count": 322,
+          "mean": 620.2919254658385,
+          "std": 679.5362881799878,
+          "min": 0.0,
+          "p10": 60.60000000000001,
+          "p25": 156.0,
+          "median": 373.0,
+          "p75": 864.0,
+          "p90": 1539.8000000000002,
+          "p95": 2033.1999999999994,
+          "max": 4544.0
+        },
+        "pos_pairs_per_window": {
+          "count": 322,
+          "mean": 14.736024844720497,
+          "std": 18.13635055702588,
+          "min": 0.0,
+          "p10": 2.0,
+          "p25": 4.0,
+          "median": 9.0,
+          "p75": 17.0,
+          "p90": 32.900000000000034,
+          "p95": 55.0,
+          "max": 121.0
+        },
+        "pos_abs_token_distance": {
+          "count": 4745,
+          "mean": 89.48472075869336,
+          "std": 96.53837571516762,
+          "min": 0.0,
+          "p10": 6.0,
+          "p25": 16.0,
+          "median": 51.0,
+          "p75": 135.0,
+          "p90": 231.60000000000036,
+          "p95": 296.0,
+          "max": 495.0
+        },
+        "neg_abs_token_distance": {
+          "count": 194989,
+          "mean": 123.96237223638256,
+          "std": 98.49876669805931,
+          "min": 0.0,
+          "p10": 18.0,
+          "p25": 46.0,
+          "median": 100.0,
+          "p75": 179.0,
+          "p90": 269.0,
+          "p95": 324.0,
+          "max": 506.0
+        },
+        "pos_abs_sentence_distance": {
+          "count": 4745,
+          "mean": 3.2748155953635405,
+          "std": 3.7145128884768854,
+          "min": 0.0,
+          "p10": 0.0,
+          "p25": 0.0,
+          "median": 2.0,
+          "p75": 5.0,
+          "p90": 9.0,
+          "p95": 11.0,
+          "max": 17.0
+        },
+        "neg_abs_sentence_distance": {
+          "count": 194989,
+          "mean": 4.255711860669064,
+          "std": 3.418592832012222,
+          "min": 0.0,
+          "p10": 1.0,
+          "p25": 2.0,
+          "median": 3.0,
+          "p75": 6.0,
+          "p90": 9.0,
+          "p95": 11.0,
+          "max": 21.0
+        },
+        "mention_pairs_per_reachable_gold_event_pair": {
+          "count": 3452,
+          "mean": 1.3745654692931635,
+          "std": 1.2728430563809787,
+          "min": 1.0,
+          "p10": 1.0,
+          "p25": 1.0,
+          "median": 1.0,
+          "p75": 1.0,
+          "p90": 2.0,
+          "p95": 4.0,
+          "max": 28.0
+        }
+      },
+      "negative_sampling_diagnostic": {
+        "ratio_1_to_5": {
+          "positives": 4745,
+          "sampled_negatives": 23725,
+          "total_pairs": 28470,
+          "retention_frac_of_all_pairs": 0.1425395776382589,
+          "positive_prevalence": 0.16666666666666666
+        },
+        "ratio_1_to_10": {
+          "positives": 4745,
+          "sampled_negatives": 47450,
+          "total_pairs": 52195,
+          "retention_frac_of_all_pairs": 0.2613225590034746,
+          "positive_prevalence": 0.09090909090909091
+        }
+      }
+    }
+  },
+  "collator_benchmark_cpu": {
+    "train_jsonl_load_seconds": 6.748,
+    "by_batch_size": {
+      "batch_size_4": {
+        "batch_size": 4,
+        "num_windows": 2988,
+        "num_batches": 747,
+        "elapsed_seconds": 1.4042,
+        "windows_per_second": 2127.9,
+        "batches_per_second": 532.0,
+        "peak_traced_cpu_mb": 0.374,
+        "valid_pairs_per_batch_mean": 2566.1,
+        "valid_pairs_per_batch_p95": 5104.8,
+        "valid_pairs_per_batch_max": 9488,
+        "padded_pairs_per_batch_mean": 5796.2,
+        "padded_pairs_per_batch_p95": 12923,
+        "padded_pairs_per_batch_max": 20720,
+        "pair_head_mem_peak_fp32_unpacked": {
+          "num_pairs_in_batch": 20720,
+          "concat_dim": 1536,
+          "dtype_bytes": 4,
+          "forward_pair_tensors_mb": 182.109,
+          "train_pair_tensors_est_mb": 364.219
+        },
+        "pair_head_mem_peak_fp16_unpacked": {
+          "num_pairs_in_batch": 20720,
+          "concat_dim": 1536,
+          "dtype_bytes": 2,
+          "forward_pair_tensors_mb": 91.055,
+          "train_pair_tensors_est_mb": 182.109
+        },
+        "pair_head_mem_peak_fp16_valid_only": {
+          "num_pairs_in_batch": 9488,
+          "concat_dim": 1536,
+          "dtype_bytes": 2,
+          "forward_pair_tensors_mb": 41.695,
+          "train_pair_tensors_est_mb": 83.391
+        }
+      },
+      "batch_size_8": {
+        "batch_size": 8,
+        "num_windows": 2988,
+        "num_batches": 374,
+        "elapsed_seconds": 1.3286,
+        "windows_per_second": 2249.0,
+        "batches_per_second": 281.5,
+        "peak_traced_cpu_mb": 0.543,
+        "valid_pairs_per_batch_mean": 5125.4,
+        "valid_pairs_per_batch_p95": 8812.7,
+        "valid_pairs_per_batch_max": 13602,
+        "padded_pairs_per_batch_mean": 15497.3,
+        "padded_pairs_per_batch_p95": 30286,
+        "padded_pairs_per_batch_max": 41440,
+        "pair_head_mem_peak_fp32_unpacked": {
+          "num_pairs_in_batch": 41440,
+          "concat_dim": 1536,
+          "dtype_bytes": 4,
+          "forward_pair_tensors_mb": 364.219,
+          "train_pair_tensors_est_mb": 728.438
+        },
+        "pair_head_mem_peak_fp16_unpacked": {
+          "num_pairs_in_batch": 41440,
+          "concat_dim": 1536,
+          "dtype_bytes": 2,
+          "forward_pair_tensors_mb": 182.109,
+          "train_pair_tensors_est_mb": 364.219
+        },
+        "pair_head_mem_peak_fp16_valid_only": {
+          "num_pairs_in_batch": 13602,
+          "concat_dim": 1536,
+          "dtype_bytes": 2,
+          "forward_pair_tensors_mb": 59.774,
+          "train_pair_tensors_est_mb": 119.549
+        }
+      },
+      "batch_size_16": {
+        "batch_size": 16,
+        "num_windows": 2988,
+        "num_batches": 187,
+        "elapsed_seconds": 1.5547,
+        "windows_per_second": 1922.0,
+        "batches_per_second": 120.3,
+        "peak_traced_cpu_mb": 0.815,
+        "valid_pairs_per_batch_mean": 10250.9,
+        "valid_pairs_per_batch_p95": 15247.8,
+        "valid_pairs_per_batch_max": 19326,
+        "padded_pairs_per_batch_mean": 39161.2,
+        "padded_pairs_per_batch_p95": 66275,
+        "padded_pairs_per_batch_max": 82880,
+        "pair_head_mem_peak_fp32_unpacked": {
+          "num_pairs_in_batch": 82880,
+          "concat_dim": 1536,
+          "dtype_bytes": 4,
+          "forward_pair_tensors_mb": 728.438,
+          "train_pair_tensors_est_mb": 1456.875
+        },
+        "pair_head_mem_peak_fp16_unpacked": {
+          "num_pairs_in_batch": 82880,
+          "concat_dim": 1536,
+          "dtype_bytes": 2,
+          "forward_pair_tensors_mb": 364.219,
+          "train_pair_tensors_est_mb": 728.438
+        },
+        "pair_head_mem_peak_fp16_valid_only": {
+          "num_pairs_in_batch": 19326,
+          "concat_dim": 1536,
+          "dtype_bytes": 2,
+          "forward_pair_tensors_mb": 84.929,
+          "train_pair_tensors_est_mb": 169.857
+        }
+      }
+    }
+  },
+  "figures": {
+    "fig1_class_imbalance": {
+      "png": "/home/kubra/cmpe586/reports/stage3/figures/fig1_class_imbalance.png",
+      "pdf": "/home/kubra/cmpe586/reports/stage3/figures/fig1_class_imbalance.pdf"
+    },
+    "fig2_pair_distances": {
+      "png": "/home/kubra/cmpe586/reports/stage3/figures/fig2_pair_distances.png",
+      "pdf": "/home/kubra/cmpe586/reports/stage3/figures/fig2_pair_distances.pdf"
+    },
+    "fig3_cause_vs_precondition": {
+      "png": "/home/kubra/cmpe586/reports/stage3/figures/fig3_cause_vs_precondition.png",
+      "pdf": "/home/kubra/cmpe586/reports/stage3/figures/fig3_cause_vs_precondition.pdf"
+    },
+    "fig4_mention_vs_event_coverage": {
+      "png": "/home/kubra/cmpe586/reports/stage3/figures/fig4_mention_vs_event_coverage.png",
+      "pdf": "/home/kubra/cmpe586/reports/stage3/figures/fig4_mention_vs_event_coverage.pdf"
+    },
+    "fig5_sanity_baselines": {
+      "png": "/home/kubra/cmpe586/reports/stage3/figures/fig5_sanity_baselines.png",
+      "pdf": "/home/kubra/cmpe586/reports/stage3/figures/fig5_sanity_baselines.pdf"
+    }
+  },
+  "downstream_examples_count": 4,
+  "downstream_examples_categories": [
+    "positive_directional_and_reverse_negative",
+    "cross_sentence_causal_relation",
+    "coreferential_mentions_to_single_event_relation",
+    "unreachable_gold_causal_relation"
+  ],
+  "sanity_baselines_internal_dev": {
+    "evaluated_split": "internal_dev",
+    "trained_split_for_logreg": "train",
+    "logreg_features": [
+      "is_forward",
+      "same_sentence",
+      "log1p_abs_token_dist",
+      "log1p_abs_sent_dist",
+      "signed_sent_dist_clipped",
+      "src_rel_pos",
+      "tgt_rel_pos",
+      "src_trigger_len",
+      "tgt_trigger_len"
+    ],
+    "logreg_standardized_weights": {
+      "is_forward": 0.5785,
+      "same_sentence": 0.2693,
+      "log1p_abs_token_dist": -0.5878,
+      "log1p_abs_sent_dist": 0.2433,
+      "signed_sent_dist_clipped": -0.6528,
+      "src_rel_pos": -0.8298,
+      "tgt_rel_pos": 0.5427,
+      "src_trigger_len": -0.0104,
+      "tgt_trigger_len": -0.0571
+    },
+    "logreg_intercept": -0.5228,
+    "dev_threshold_selection": {
+      "split": "internal_dev",
+      "aggregation": "mean_logit",
+      "best_threshold": 0.75,
+      "best_end_to_end_f1": 0.16213855158556828,
+      "best_stats": {
+        "precision": 0.1168471417778897,
+        "recall": 0.2647646219686163,
+        "f1": 0.16213855158556828,
+        "tp": 928,
+        "fp": 7014,
+        "fn": 2577
+      },
+      "num_thresholds_evaluated": 49
+    },
+    "results": [
+      {
+        "baseline_id": "always_negative",
+        "display_label": "Always\nNegative",
+        "split": "internal_dev",
+        "aggregation": "mean_logit",
+        "threshold": 0.5,
+        "e2e_precision": 0.0,
+        "e2e_recall": 0.0,
+        "e2e_f1": 0.0,
+        "e2e_macro_f1": 0.49485462291212196,
+        "e2e_pr_auc_ap": 0.019766517206790332,
+        "e2e_tp": 0,
+        "e2e_fp": 0,
+        "e2e_fn": 3505,
+        "e2e_tn": 168546,
+        "unreachable_fn": 53,
+        "cand_precision": 0.0,
+        "cand_recall": 0.0,
+        "cand_f1": 0.0,
+        "cand_pr_auc_ap": 0.020070000813962954,
+        "mention_precision": 0.0,
+        "mention_recall": 0.0,
+        "mention_f1": 0.0,
+        "mention_pr_auc_ap": 0.02375659627304315,
+        "e2e_recall_cause": 0.0,
+        "e2e_recall_precondition": 0.0,
+        "e2e_recall_within_sent": 0.0,
+        "e2e_recall_cross_sent": 0.0,
+        "e2e_recall_single_mention": 0.0,
+        "e2e_recall_multi_mention": 0.0,
+        "stratified_recall": {
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 0,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 0,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 0,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 0,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sent_0_within": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 0,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sent_1_2": {
+            "total_gold": 1118,
+            "reachable_gold": 1111,
+            "tp": 0,
+            "coverage": 0.9937388193202147,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sent_3_5": {
+            "total_gold": 582,
+            "reachable_gold": 579,
+            "tp": 0,
+            "coverage": 0.9948453608247423,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sent_6_plus": {
+            "total_gold": 543,
+            "reachable_gold": 504,
+            "tp": 0,
+            "coverage": 0.9281767955801105,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 0,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sub_0_24": {
+            "total_gold": 1545,
+            "reachable_gold": 1539,
+            "tp": 0,
+            "coverage": 0.996116504854369,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sub_100_249": {
+            "total_gold": 633,
+            "reachable_gold": 630,
+            "tp": 0,
+            "coverage": 0.995260663507109,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sub_250_plus": {
+            "total_gold": 216,
+            "reachable_gold": 177,
+            "tp": 0,
+            "coverage": 0.8194444444444444,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sub_25_99": {
+            "total_gold": 1111,
+            "reachable_gold": 1106,
+            "tp": 0,
+            "coverage": 0.9954995499549955,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 0,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          }
+        }
+      },
+      {
+        "baseline_id": "always_positive_reachable",
+        "display_label": "Always\nPositive",
+        "split": "internal_dev",
+        "aggregation": "mean_logit",
+        "threshold": 0.5,
+        "e2e_precision": 0.020070000813962954,
+        "e2e_recall": 0.9848787446504993,
+        "e2e_f1": 0.039338358888452045,
+        "e2e_macro_f1": 0.019669179444226022,
+        "e2e_pr_auc_ap": 0.019766517206790332,
+        "e2e_tp": 3452,
+        "e2e_fp": 168546,
+        "e2e_fn": 53,
+        "e2e_tn": 0,
+        "unreachable_fn": 53,
+        "cand_precision": 0.020070000813962954,
+        "cand_recall": 1.0,
+        "cand_f1": 0.039350242234254776,
+        "cand_pr_auc_ap": 0.020070000813962954,
+        "mention_precision": 0.02375659627304315,
+        "mention_recall": 1.0,
+        "mention_f1": 0.04641063385482128,
+        "mention_pr_auc_ap": 0.02375659627304315,
+        "e2e_recall_cause": 0.975,
+        "e2e_recall_precondition": 0.9869191049913941,
+        "e2e_recall_within_sent": 0.9968304278922345,
+        "e2e_recall_cross_sent": 0.9781542576905929,
+        "e2e_recall_single_mention": 0.9826897470039947,
+        "e2e_recall_multi_mention": 0.998003992015968,
+        "stratified_recall": {
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 2194,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.9781542576905929,
+            "candidate_restricted_recall": 1.0
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 500,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.998003992015968,
+            "candidate_restricted_recall": 1.0
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 585,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.975,
+            "candidate_restricted_recall": 1.0
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 2867,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.9869191049913941,
+            "candidate_restricted_recall": 1.0
+          },
+          "sent_0_within": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 1258,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.9968304278922345,
+            "candidate_restricted_recall": 1.0
+          },
+          "sent_1_2": {
+            "total_gold": 1118,
+            "reachable_gold": 1111,
+            "tp": 1111,
+            "coverage": 0.9937388193202147,
+            "end_to_end_recall": 0.9937388193202147,
+            "candidate_restricted_recall": 1.0
+          },
+          "sent_3_5": {
+            "total_gold": 582,
+            "reachable_gold": 579,
+            "tp": 579,
+            "coverage": 0.9948453608247423,
+            "end_to_end_recall": 0.9948453608247423,
+            "candidate_restricted_recall": 1.0
+          },
+          "sent_6_plus": {
+            "total_gold": 543,
+            "reachable_gold": 504,
+            "tp": 504,
+            "coverage": 0.9281767955801105,
+            "end_to_end_recall": 0.9281767955801105,
+            "candidate_restricted_recall": 1.0
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 2952,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.9826897470039947,
+            "candidate_restricted_recall": 1.0
+          },
+          "sub_0_24": {
+            "total_gold": 1545,
+            "reachable_gold": 1539,
+            "tp": 1539,
+            "coverage": 0.996116504854369,
+            "end_to_end_recall": 0.996116504854369,
+            "candidate_restricted_recall": 1.0
+          },
+          "sub_100_249": {
+            "total_gold": 633,
+            "reachable_gold": 630,
+            "tp": 630,
+            "coverage": 0.995260663507109,
+            "end_to_end_recall": 0.995260663507109,
+            "candidate_restricted_recall": 1.0
+          },
+          "sub_250_plus": {
+            "total_gold": 216,
+            "reachable_gold": 177,
+            "tp": 177,
+            "coverage": 0.8194444444444444,
+            "end_to_end_recall": 0.8194444444444444,
+            "candidate_restricted_recall": 1.0
+          },
+          "sub_25_99": {
+            "total_gold": 1111,
+            "reachable_gold": 1106,
+            "tp": 1106,
+            "coverage": 0.9954995499549955,
+            "end_to_end_recall": 0.9954995499549955,
+            "candidate_restricted_recall": 1.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 1258,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.9968304278922345,
+            "candidate_restricted_recall": 1.0
+          }
+        }
+      },
+      {
+        "baseline_id": "logreg_distance_order_thr05",
+        "display_label": "LogReg Dist+Ord\n(thr=0.50)",
+        "split": "internal_dev",
+        "aggregation": "mean_logit",
+        "threshold": 0.5,
+        "e2e_precision": 0.043682795698924734,
+        "e2e_recall": 0.8530670470756063,
+        "e2e_f1": 0.08310980779119703,
+        "e2e_macro_f1": 0.4203474035924557,
+        "e2e_pr_auc_ap": 0.08074275415549818,
+        "e2e_tp": 2990,
+        "e2e_fp": 65458,
+        "e2e_fn": 515,
+        "e2e_tn": 103088,
+        "unreachable_fn": 53,
+        "cand_precision": 0.043682795698924734,
+        "cand_recall": 0.8661645422943222,
+        "cand_f1": 0.08317107093184979,
+        "cand_pr_auc_ap": 0.08198243143540569,
+        "mention_precision": 0.04714691642581007,
+        "mention_recall": 0.8147523709167545,
+        "mention_f1": 0.08913584801254266,
+        "mention_pr_auc_ap": 0.07503798729126933,
+        "e2e_recall_cause": 0.8183333333333334,
+        "e2e_recall_precondition": 0.8602409638554217,
+        "e2e_recall_within_sent": 0.9437400950871633,
+        "e2e_recall_cross_sent": 0.8020508247882301,
+        "e2e_recall_single_mention": 0.8854860186418109,
+        "e2e_recall_multi_mention": 0.6586826347305389,
+        "stratified_recall": {
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 1799,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.8020508247882301,
+            "candidate_restricted_recall": 0.8199635369188697
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 330,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.6586826347305389,
+            "candidate_restricted_recall": 0.66
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 491,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.8183333333333334,
+            "candidate_restricted_recall": 0.8393162393162393
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 2499,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.8602409638554217,
+            "candidate_restricted_recall": 0.8716428322288106
+          },
+          "sent_0_within": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 1191,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.9437400950871633,
+            "candidate_restricted_recall": 0.9467408585055644
+          },
+          "sent_1_2": {
+            "total_gold": 1118,
+            "reachable_gold": 1111,
+            "tp": 881,
+            "coverage": 0.9937388193202147,
+            "end_to_end_recall": 0.7880143112701252,
+            "candidate_restricted_recall": 0.7929792979297929
+          },
+          "sent_3_5": {
+            "total_gold": 582,
+            "reachable_gold": 579,
+            "tp": 499,
+            "coverage": 0.9948453608247423,
+            "end_to_end_recall": 0.8573883161512027,
+            "candidate_restricted_recall": 0.8618307426597582
+          },
+          "sent_6_plus": {
+            "total_gold": 543,
+            "reachable_gold": 504,
+            "tp": 419,
+            "coverage": 0.9281767955801105,
+            "end_to_end_recall": 0.7716390423572744,
+            "candidate_restricted_recall": 0.8313492063492064
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 2660,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.8854860186418109,
+            "candidate_restricted_recall": 0.9010840108401084
+          },
+          "sub_0_24": {
+            "total_gold": 1545,
+            "reachable_gold": 1539,
+            "tp": 1427,
+            "coverage": 0.996116504854369,
+            "end_to_end_recall": 0.9236245954692557,
+            "candidate_restricted_recall": 0.9272254710851202
+          },
+          "sub_100_249": {
+            "total_gold": 633,
+            "reachable_gold": 630,
+            "tp": 538,
+            "coverage": 0.995260663507109,
+            "end_to_end_recall": 0.8499210110584519,
+            "candidate_restricted_recall": 0.8539682539682539
+          },
+          "sub_250_plus": {
+            "total_gold": 216,
+            "reachable_gold": 177,
+            "tp": 145,
+            "coverage": 0.8194444444444444,
+            "end_to_end_recall": 0.6712962962962963,
+            "candidate_restricted_recall": 0.8192090395480226
+          },
+          "sub_25_99": {
+            "total_gold": 1111,
+            "reachable_gold": 1106,
+            "tp": 880,
+            "coverage": 0.9954995499549955,
+            "end_to_end_recall": 0.7920792079207921,
+            "candidate_restricted_recall": 0.7956600361663653
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 1191,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.9437400950871633,
+            "candidate_restricted_recall": 0.9467408585055644
+          }
+        }
+      },
+      {
+        "baseline_id": "logreg_distance_order_dev_thr",
+        "display_label": "LogReg Dist+Ord\n(dev thr=0.75)",
+        "split": "internal_dev",
+        "aggregation": "mean_logit",
+        "threshold": 0.75,
+        "e2e_precision": 0.1168471417778897,
+        "e2e_recall": 0.2647646219686163,
+        "e2e_f1": 0.16213855158556828,
+        "e2e_macro_f1": 0.5666534395660627,
+        "e2e_pr_auc_ap": 0.08074275415549818,
+        "e2e_tp": 928,
+        "e2e_fp": 7014,
+        "e2e_fn": 2577,
+        "e2e_tn": 161532,
+        "unreachable_fn": 53,
+        "cand_precision": 0.1168471417778897,
+        "cand_recall": 0.2688296639629201,
+        "cand_f1": 0.1628927505704757,
+        "cand_pr_auc_ap": 0.08198243143540569,
+        "mention_precision": 0.10722819593787336,
+        "mention_recall": 0.22697576396206534,
+        "mention_f1": 0.14564879302184058,
+        "mention_pr_auc_ap": 0.07503798729126933,
+        "e2e_recall_cause": 0.31333333333333335,
+        "e2e_recall_precondition": 0.2547332185886403,
+        "e2e_recall_within_sent": 0.6909667194928685,
+        "e2e_recall_cross_sent": 0.024966562639322336,
+        "e2e_recall_single_mention": 0.2989347536617843,
+        "e2e_recall_multi_mention": 0.059880239520958084,
+        "stratified_recall": {
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 56,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.024966562639322336,
+            "candidate_restricted_recall": 0.02552415679124886
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 30,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.059880239520958084,
+            "candidate_restricted_recall": 0.06
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 188,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.31333333333333335,
+            "candidate_restricted_recall": 0.3213675213675214
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 740,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.2547332185886403,
+            "candidate_restricted_recall": 0.2581095221485874
+          },
+          "sent_0_within": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 872,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.6909667194928685,
+            "candidate_restricted_recall": 0.6931637519872814
+          },
+          "sent_1_2": {
+            "total_gold": 1118,
+            "reachable_gold": 1111,
+            "tp": 24,
+            "coverage": 0.9937388193202147,
+            "end_to_end_recall": 0.02146690518783542,
+            "candidate_restricted_recall": 0.021602160216021602
+          },
+          "sent_3_5": {
+            "total_gold": 582,
+            "reachable_gold": 579,
+            "tp": 24,
+            "coverage": 0.9948453608247423,
+            "end_to_end_recall": 0.041237113402061855,
+            "candidate_restricted_recall": 0.04145077720207254
+          },
+          "sent_6_plus": {
+            "total_gold": 543,
+            "reachable_gold": 504,
+            "tp": 8,
+            "coverage": 0.9281767955801105,
+            "end_to_end_recall": 0.014732965009208104,
+            "candidate_restricted_recall": 0.015873015873015872
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 898,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.2989347536617843,
+            "candidate_restricted_recall": 0.30420054200542007
+          },
+          "sub_0_24": {
+            "total_gold": 1545,
+            "reachable_gold": 1539,
+            "tp": 854,
+            "coverage": 0.996116504854369,
+            "end_to_end_recall": 0.5527508090614887,
+            "candidate_restricted_recall": 0.5549057829759584
+          },
+          "sub_100_249": {
+            "total_gold": 633,
+            "reachable_gold": 630,
+            "tp": 24,
+            "coverage": 0.995260663507109,
+            "end_to_end_recall": 0.037914691943127965,
+            "candidate_restricted_recall": 0.0380952380952381
+          },
+          "sub_250_plus": {
+            "total_gold": 216,
+            "reachable_gold": 177,
+            "tp": 0,
+            "coverage": 0.8194444444444444,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "sub_25_99": {
+            "total_gold": 1111,
+            "reachable_gold": 1106,
+            "tp": 50,
+            "coverage": 0.9954995499549955,
+            "end_to_end_recall": 0.045004500450045004,
+            "candidate_restricted_recall": 0.045207956600361664
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 872,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.6909667194928685,
+            "candidate_restricted_recall": 0.6931637519872814
+          }
+        }
+      },
+      {
+        "baseline_id": "logreg_distance_order_max_logit_diag",
+        "display_label": "LogReg Dist+Ord\n(max_logit, 0.50)",
+        "split": "internal_dev",
+        "aggregation": "max_logit",
+        "threshold": 0.5,
+        "e2e_precision": 0.043348922157345655,
+        "e2e_recall": 0.8938659058487874,
+        "e2e_f1": 0.08268781588566754,
+        "e2e_macro_f1": 0.4118115905492447,
+        "e2e_pr_auc_ap": 0.0807220486269052,
+        "e2e_tp": 3133,
+        "e2e_fp": 69141,
+        "e2e_fn": 372,
+        "e2e_tn": 99405,
+        "unreachable_fn": 53,
+        "cand_precision": 0.043348922157345655,
+        "cand_recall": 0.9075898030127463,
+        "cand_f1": 0.08274568840292633,
+        "cand_pr_auc_ap": 0.0819614080061714,
+        "mention_precision": 0.04714691642581007,
+        "mention_recall": 0.8147523709167545,
+        "mention_f1": 0.08913584801254266,
+        "mention_pr_auc_ap": 0.07503798729126933,
+        "e2e_recall_cause": 0.925,
+        "e2e_recall_precondition": 0.887435456110155,
+        "e2e_recall_within_sent": 0.9730586370839936,
+        "e2e_recall_cross_sent": 0.8493089612126616,
+        "e2e_recall_single_mention": 0.8854860186418109,
+        "e2e_recall_multi_mention": 0.9441117764471058,
+        "stratified_recall": {
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 1905,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.8493089612126616,
+            "candidate_restricted_recall": 0.8682771194165907
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 473,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.9441117764471058,
+            "candidate_restricted_recall": 0.946
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 555,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.925,
+            "candidate_restricted_recall": 0.9487179487179487
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 2578,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.887435456110155,
+            "candidate_restricted_recall": 0.8991977677014301
+          },
+          "sent_0_within": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 1228,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.9730586370839936,
+            "candidate_restricted_recall": 0.9761526232114467
+          },
+          "sent_1_2": {
+            "total_gold": 1118,
+            "reachable_gold": 1111,
+            "tp": 975,
+            "coverage": 0.9937388193202147,
+            "end_to_end_recall": 0.872093023255814,
+            "candidate_restricted_recall": 0.8775877587758776
+          },
+          "sent_3_5": {
+            "total_gold": 582,
+            "reachable_gold": 579,
+            "tp": 509,
+            "coverage": 0.9948453608247423,
+            "end_to_end_recall": 0.8745704467353952,
+            "candidate_restricted_recall": 0.8791018998272885
+          },
+          "sent_6_plus": {
+            "total_gold": 543,
+            "reachable_gold": 504,
+            "tp": 421,
+            "coverage": 0.9281767955801105,
+            "end_to_end_recall": 0.7753222836095764,
+            "candidate_restricted_recall": 0.8353174603174603
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 2660,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.8854860186418109,
+            "candidate_restricted_recall": 0.9010840108401084
+          },
+          "sub_0_24": {
+            "total_gold": 1545,
+            "reachable_gold": 1539,
+            "tp": 1500,
+            "coverage": 0.996116504854369,
+            "end_to_end_recall": 0.970873786407767,
+            "candidate_restricted_recall": 0.9746588693957114
+          },
+          "sub_100_249": {
+            "total_gold": 633,
+            "reachable_gold": 630,
+            "tp": 546,
+            "coverage": 0.995260663507109,
+            "end_to_end_recall": 0.8625592417061612,
+            "candidate_restricted_recall": 0.8666666666666667
+          },
+          "sub_250_plus": {
+            "total_gold": 216,
+            "reachable_gold": 177,
+            "tp": 145,
+            "coverage": 0.8194444444444444,
+            "end_to_end_recall": 0.6712962962962963,
+            "candidate_restricted_recall": 0.8192090395480226
+          },
+          "sub_25_99": {
+            "total_gold": 1111,
+            "reachable_gold": 1106,
+            "tp": 942,
+            "coverage": 0.9954995499549955,
+            "end_to_end_recall": 0.8478847884788479,
+            "candidate_restricted_recall": 0.8517179023508138
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 1228,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.9730586370839936,
+            "candidate_restricted_recall": 0.9761526232114467
+          }
+        }
+      }
+    ],
+    "bootstrap_sanity_demo_lr_vs_always_pos": {
+      "num_documents": 291,
+      "num_resamples": 1000,
+      "confidence_level": 0.95,
+      "observed_f1_a": 0.03933835888845205,
+      "observed_f1_b": 0.16213855158556828,
+      "observed_diff_b_minus_a": 0.12280019269711623,
+      "bootstrap_mean_diff": 0.12247392155022709,
+      "bootstrap_std_diff": 0.006938506459057349,
+      "ci_low": 0.10913171698335257,
+      "ci_high": 0.13685767539540497,
+      "p_value_two_sided": 0.0
+    },
+    "elapsed_seconds": 36.263
+  }
+}

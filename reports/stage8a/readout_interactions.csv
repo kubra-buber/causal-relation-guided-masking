@@ -1,0 +1,27 @@
+row_type,mode,readout_tag,condition,comparison,original_f1,relational_f1,delta_f1,delta_f1_pp,original_ap,relational_ap,delta_ap,delta_ap_pp,f1_ci_low_pp,f1_ci_high_pp,f1_p_value,ap_ci_low_pp,ap_ci_high_pp,ap_p_value
+per_condition,frozen,relational_h128,M0,relational_h128 - concat_h256,0.330691,0.340479,0.009788,0.9788,0.257045,0.273177,0.016132,1.6132,0.0436,1.9796,0.041,0.7413,2.519,0.0
+per_condition,frozen,relational_h128,M1,relational_h128 - concat_h256,0.333782,0.344095,0.010313,1.0313,0.259638,0.275621,0.015983,1.5983,0.0516,2.0658,0.043,0.7774,2.429,0.0
+per_condition,frozen,relational_h128,M2,relational_h128 - concat_h256,0.334232,0.348291,0.014059,1.4059,0.262541,0.277938,0.015397,1.5397,0.4482,2.4363,0.005,0.7639,2.3359,0.0
+per_condition,frozen,relational_h128,M3,relational_h128 - concat_h256,0.337831,0.345794,0.007963,0.7963,0.262885,0.277665,0.01478,1.478,-0.2092,1.8239,0.114,0.7005,2.2828,0.0
+per_condition,frozen,relational_h128,M4,relational_h128 - concat_h256,0.33317,0.343935,0.010765,1.0765,0.26277,0.278285,0.015515,1.5515,0.2253,2.0064,0.015,0.7347,2.3629,0.0
+interaction,frozen,relational_h128,M3,interaction_M2,,,-0.006096,-0.6096,,,-0.000617,-0.0617,,,,,,
+interaction,frozen,relational_h128,M3,interaction_M4,,,-0.002802,-0.2802,,,-0.000735,-0.0735,,,,,,
+per_condition,frozen,relational_h256,M0,relational_h256 - concat_h256,0.330691,0.350571,0.01988,1.988,0.257045,0.283473,0.026428,2.6428,1.0298,2.9321,0.0,1.7145,3.5126,0.0
+per_condition,frozen,relational_h256,M1,relational_h256 - concat_h256,0.333782,0.349647,0.015865,1.5865,0.259638,0.286284,0.026646,2.6646,0.7395,2.5103,0.001,1.7519,3.569,0.0
+per_condition,frozen,relational_h256,M2,relational_h256 - concat_h256,0.334232,0.35502,0.020788,2.0788,0.262541,0.28777,0.025229,2.5229,0.9968,3.1954,0.0,1.6441,3.4288,0.0
+per_condition,frozen,relational_h256,M3,relational_h256 - concat_h256,0.337831,0.351599,0.013768,1.3768,0.262885,0.287377,0.024492,2.4492,0.3586,2.4366,0.007,1.5494,3.3647,0.0
+per_condition,frozen,relational_h256,M4,relational_h256 - concat_h256,0.33317,0.351305,0.018135,1.8135,0.26277,0.284781,0.022011,2.2011,0.7923,2.8599,0.0,1.3177,3.1459,0.0
+interaction,frozen,relational_h256,M3,interaction_M2,,,-0.00702,-0.702,,,-0.000737,-0.0737,,,,,,
+interaction,frozen,relational_h256,M3,interaction_M4,,,-0.004367,-0.4367,,,0.002481,0.2481,,,,,,
+per_condition,finetuned,relational_h128,M0,relational_h128 - concat_h256,0.361315,0.369083,0.007768,0.7768,0.28682,0.302915,0.016095,1.6095,-0.3407,1.9259,0.18,0.4772,2.9155,0.01
+per_condition,finetuned,relational_h128,M1,relational_h128 - concat_h256,0.364561,0.372902,0.008341,0.8341,0.288783,0.300858,0.012075,1.2075,-0.2227,1.9901,0.118,0.1656,2.3555,0.022
+per_condition,finetuned,relational_h128,M2,relational_h128 - concat_h256,0.363519,0.374123,0.010604,1.0604,0.286527,0.305861,0.019334,1.9334,0.1216,2.034,0.023,0.8452,3.2089,0.001
+per_condition,finetuned,relational_h128,M3,relational_h128 - concat_h256,0.364218,0.371194,0.006976,0.6976,0.287934,0.30522,0.017286,1.7286,-0.2998,1.7541,0.176,0.7842,2.8654,0.0
+per_condition,finetuned,relational_h128,M4,relational_h128 - concat_h256,0.364446,0.369838,0.005392,0.5392,0.289949,0.306947,0.016998,1.6998,-0.3752,1.5326,0.265,0.6513,2.9594,0.003
+interaction,finetuned,relational_h128,M3,interaction_M2,,,-0.003628,-0.3628,,,-0.002048,-0.2048,,,,,,
+interaction,finetuned,relational_h128,M3,interaction_M4,,,0.001584,0.1584,,,0.000288,0.0288,,,,,,
+per_condition,finetuned,relational_h256,M2,relational_h256 - concat_h256,0.363519,0.374204,0.010685,1.0685,0.286527,0.305209,0.018682,1.8682,0.0407,2.1276,0.041,0.7986,3.0883,0.001
+per_condition,finetuned,relational_h256,M3,relational_h256 - concat_h256,0.364218,0.369956,0.005738,0.5738,0.287934,0.301883,0.013949,1.3949,-0.5428,1.72,0.263,0.3823,2.4772,0.01
+per_condition,finetuned,relational_h256,M4,relational_h256 - concat_h256,0.364446,0.37049,0.006044,0.6044,0.289949,0.297596,0.007647,0.7647,-0.4248,1.6402,0.244,-0.4978,2.1527,0.211
+interaction,finetuned,relational_h256,M3,interaction_M2,,,-0.004947,-0.4947,,,-0.004733,-0.4733,,,,,,
+interaction,finetuned,relational_h256,M3,interaction_M4,,,-0.000306,-0.0306,,,0.006302,0.6302,,,,,,

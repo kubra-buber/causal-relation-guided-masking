@@ -1,0 +1,42 @@
+{
+  "stage": "10",
+  "split": "held_out_eval",
+  "events": [
+    {
+      "timestamp_utc": "2026-12-17T18:19:16.567828+00:00",
+      "action": "locked_held_out_inference_start",
+      "files_read": [
+        "data/processed/downstream/held_out_eval_windows.jsonl",
+        "data/processed/downstream/held_out_eval_labels.jsonl",
+        "data/processed/downstream/held_out_eval_gold_event_pairs.jsonl",
+        "data/processed/held_out_eval_parsed.jsonl"
+      ],
+      "device": "cuda",
+      "fp16": true,
+      "batch_size": 8
+    },
+    {
+      "timestamp_utc": "2026-12-17T18:27:54.663345+00:00",
+      "action": "locked_held_out_inference_start",
+      "files_read": [
+        "data/processed/downstream/held_out_eval_windows.jsonl",
+        "data/processed/downstream/held_out_eval_labels.jsonl",
+        "data/processed/downstream/held_out_eval_gold_event_pairs.jsonl",
+        "data/processed/held_out_eval_parsed.jsonl"
+      ],
+      "device": "cuda",
+      "fp16": true,
+      "batch_size": 8
+    },
+    {
+      "timestamp_utc": "2026-12-17T18:34:39.043245+00:00",
+      "action": "locked_held_out_inference_complete",
+      "total_checkpoints": 84,
+      "completed_new": 39,
+      "skipped_cached": 45,
+      "candidate_event_pairs": 419552,
+      "deterministic_repeat_check": null,
+      "elapsed_seconds": 401.802
+    }
+  ]
+}

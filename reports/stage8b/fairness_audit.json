@@ -1,0 +1,18 @@
+{
+  "generated_utc": "2026-12-07T07:13:49.071721+00:00",
+  "stage": "8B",
+  "seed": 42,
+  "held_out_eval_accessed": false,
+  "training_gate_passed": true,
+  "mlm_exact_stage5_parity": {
+    "starting_weights_match_stage5": true,
+    "exposure_order_sha256_match_stage5": true,
+    "event_quota_sha256_match_stage5": true,
+    "non_event_positions_sha256_match_stage5": true,
+    "m5_skipped_updates": 0,
+    "m6_skipped_updates": 0,
+    "m5_transfer_max_diff": 0.0,
+    "m6_transfer_max_diff": 0.0
+  },
+  "downstream_all_zero_nonfinite_skips": true
+}

@@ -1,0 +1,2684 @@
+{
+  "generated_utc": "2026-12-06T13:41:48.402844+00:00",
+  "split": "internal_dev",
+  "primary_mode": "finetuned",
+  "overlapping_and_waterfall_fn_analysis": {
+    "frozen": {
+      "M0": {
+        "total_gold": 3505,
+        "total_fn": 2191,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 70,
+            "fn": 270,
+            "share_of_all_fns": 0.12323140118667275,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.20588235294117646,
+            "candidate_restricted_recall": 0.20588235294117646
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 849,
+            "fn": 1394,
+            "share_of_all_fns": 0.6362391602008215,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.3785109228711547,
+            "candidate_restricted_recall": 0.3869644484958979
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1244,
+            "fn": 1921,
+            "share_of_all_fns": 0.8767685988133272,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.39304897314375986,
+            "candidate_restricted_recall": 0.39974293059125965
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 276,
+            "fn": 225,
+            "share_of_all_fns": 0.1026928343222273,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5508982035928144,
+            "candidate_restricted_recall": 0.552
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 370,
+            "fn": 230,
+            "share_of_all_fns": 0.10497489730716568,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.6166666666666667,
+            "candidate_restricted_recall": 0.6324786324786325
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 944,
+            "fn": 1961,
+            "share_of_all_fns": 0.8950251026928343,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.32495697074010327,
+            "candidate_restricted_recall": 0.329264039065225
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1038,
+            "fn": 1966,
+            "share_of_all_fns": 0.8973071656777727,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.3455392809587217,
+            "candidate_restricted_recall": 0.3516260162601626
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.024189867640346873,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 465,
+            "fn": 797,
+            "share_of_all_fns": 0.36376083979917845,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.3684627575277338,
+            "candidate_restricted_recall": 0.3696343402225755
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "long_distance_cross_sentence_fn": 578,
+          "within_sentence_fn": 541,
+          "backward_order_fn": 270,
+          "multi_mention_coref_fn": 201,
+          "short_cross_sentence_fn": 548,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M1": {
+        "total_gold": 3505,
+        "total_fn": 2140,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 71,
+            "fn": 269,
+            "share_of_all_fns": 0.12570093457943926,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.2088235294117647,
+            "candidate_restricted_recall": 0.2088235294117647
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 871,
+            "fn": 1372,
+            "share_of_all_fns": 0.6411214953271028,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.38831921533660274,
+            "candidate_restricted_recall": 0.39699179580674565
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1294,
+            "fn": 1871,
+            "share_of_all_fns": 0.8742990654205608,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.40884676145339655,
+            "candidate_restricted_recall": 0.4158097686375321
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 275,
+            "fn": 226,
+            "share_of_all_fns": 0.10560747663551402,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5489021956087824,
+            "candidate_restricted_recall": 0.55
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 390,
+            "fn": 210,
+            "share_of_all_fns": 0.09813084112149532,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.65,
+            "candidate_restricted_recall": 0.6666666666666666
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 975,
+            "fn": 1930,
+            "share_of_all_fns": 0.9018691588785047,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.33562822719449226,
+            "candidate_restricted_recall": 0.3400767352633415
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1090,
+            "fn": 1914,
+            "share_of_all_fns": 0.8943925233644859,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.362849533954727,
+            "candidate_restricted_recall": 0.3692411924119241
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.024766355140186914,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 494,
+            "fn": 768,
+            "share_of_all_fns": 0.35887850467289717,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.39144215530903326,
+            "candidate_restricted_recall": 0.39268680445151033
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "long_distance_cross_sentence_fn": 561,
+          "within_sentence_fn": 509,
+          "backward_order_fn": 269,
+          "multi_mention_coref_fn": 202,
+          "short_cross_sentence_fn": 546,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M2": {
+        "total_gold": 3505,
+        "total_fn": 2141,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 73,
+            "fn": 267,
+            "share_of_all_fns": 0.12470808033629145,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.21470588235294116,
+            "candidate_restricted_recall": 0.21470588235294116
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 865,
+            "fn": 1378,
+            "share_of_all_fns": 0.6436244745446054,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.38564422648238966,
+            "candidate_restricted_recall": 0.39425706472196903
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1291,
+            "fn": 1874,
+            "share_of_all_fns": 0.8752919196637086,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.40789889415481834,
+            "candidate_restricted_recall": 0.4148457583547558
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 273,
+            "fn": 228,
+            "share_of_all_fns": 0.10649229332087809,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5449101796407185,
+            "candidate_restricted_recall": 0.546
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 398,
+            "fn": 202,
+            "share_of_all_fns": 0.09434843531060252,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.6633333333333333,
+            "candidate_restricted_recall": 0.6803418803418804
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 966,
+            "fn": 1939,
+            "share_of_all_fns": 0.9056515646893974,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.3325301204819277,
+            "candidate_restricted_recall": 0.33693756539937214
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1091,
+            "fn": 1913,
+            "share_of_all_fns": 0.8935077066791219,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.36318242343541945,
+            "candidate_restricted_recall": 0.369579945799458
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.02475478748248482,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 499,
+            "fn": 763,
+            "share_of_all_fns": 0.3563755254553947,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.39540412044374007,
+            "candidate_restricted_recall": 0.39666136724960255
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "long_distance_cross_sentence_fn": 568,
+          "within_sentence_fn": 507,
+          "backward_order_fn": 267,
+          "multi_mention_coref_fn": 205,
+          "short_cross_sentence_fn": 541,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M3": {
+        "total_gold": 3505,
+        "total_fn": 2128,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 75,
+            "fn": 265,
+            "share_of_all_fns": 0.12453007518796992,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.22058823529411764,
+            "candidate_restricted_recall": 0.22058823529411764
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 871,
+            "fn": 1372,
+            "share_of_all_fns": 0.6447368421052632,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.38831921533660274,
+            "candidate_restricted_recall": 0.39699179580674565
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1302,
+            "fn": 1863,
+            "share_of_all_fns": 0.8754699248120301,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.41137440758293836,
+            "candidate_restricted_recall": 0.41838046272493573
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 277,
+            "fn": 224,
+            "share_of_all_fns": 0.10526315789473684,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5528942115768463,
+            "candidate_restricted_recall": 0.554
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 400,
+            "fn": 200,
+            "share_of_all_fns": 0.09398496240601503,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.6666666666666666,
+            "candidate_restricted_recall": 0.6837606837606838
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 977,
+            "fn": 1928,
+            "share_of_all_fns": 0.9060150375939849,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.3363166953528399,
+            "candidate_restricted_recall": 0.34077432856644574
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1100,
+            "fn": 1904,
+            "share_of_all_fns": 0.8947368421052632,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.36617842876165113,
+            "candidate_restricted_recall": 0.37262872628726285
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.024906015037593984,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 506,
+            "fn": 756,
+            "share_of_all_fns": 0.35526315789473684,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.4009508716323296,
+            "candidate_restricted_recall": 0.40222575516693165
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "long_distance_cross_sentence_fn": 564,
+          "within_sentence_fn": 502,
+          "backward_order_fn": 265,
+          "multi_mention_coref_fn": 201,
+          "short_cross_sentence_fn": 543,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M4": {
+        "total_gold": 3505,
+        "total_fn": 2144,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 73,
+            "fn": 267,
+            "share_of_all_fns": 0.12453358208955224,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.21470588235294116,
+            "candidate_restricted_recall": 0.21470588235294116
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 859,
+            "fn": 1384,
+            "share_of_all_fns": 0.6455223880597015,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.38296923762817653,
+            "candidate_restricted_recall": 0.39152233363719235
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1288,
+            "fn": 1877,
+            "share_of_all_fns": 0.8754664179104478,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.40695102685624013,
+            "candidate_restricted_recall": 0.4138817480719794
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 272,
+            "fn": 229,
+            "share_of_all_fns": 0.10680970149253731,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5429141716566867,
+            "candidate_restricted_recall": 0.544
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 398,
+            "fn": 202,
+            "share_of_all_fns": 0.09421641791044776,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.6633333333333333,
+            "candidate_restricted_recall": 0.6803418803418804
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 963,
+            "fn": 1942,
+            "share_of_all_fns": 0.9057835820895522,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.3314974182444062,
+            "candidate_restricted_recall": 0.33589117544471575
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1089,
+            "fn": 1915,
+            "share_of_all_fns": 0.8931902985074627,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.36251664447403464,
+            "candidate_restricted_recall": 0.36890243902439024
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.024720149253731342,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 502,
+            "fn": 760,
+            "share_of_all_fns": 0.35447761194029853,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.3977812995245642,
+            "candidate_restricted_recall": 0.3990461049284579
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "long_distance_cross_sentence_fn": 567,
+          "within_sentence_fn": 501,
+          "backward_order_fn": 267,
+          "multi_mention_coref_fn": 206,
+          "short_cross_sentence_fn": 550,
+          "unreachable_cross_window": 53
+        }
+      }
+    },
+    "finetuned": {
+      "M0": {
+        "total_gold": 3505,
+        "total_fn": 2005,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 92,
+            "fn": 248,
+            "share_of_all_fns": 0.12369077306733167,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.27058823529411763,
+            "candidate_restricted_recall": 0.27058823529411763
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 867,
+            "fn": 1376,
+            "share_of_all_fns": 0.686284289276808,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.386535889433794,
+            "candidate_restricted_recall": 0.39516864175022787
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1408,
+            "fn": 1757,
+            "share_of_all_fns": 0.8763092269326683,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.4448657187993681,
+            "candidate_restricted_recall": 0.4524421593830334
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 281,
+            "fn": 220,
+            "share_of_all_fns": 0.10972568578553615,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5608782435129741,
+            "candidate_restricted_recall": 0.562
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 400,
+            "fn": 200,
+            "share_of_all_fns": 0.09975062344139651,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.6666666666666666,
+            "candidate_restricted_recall": 0.6837606837606838
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 1100,
+            "fn": 1805,
+            "share_of_all_fns": 0.9002493765586035,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.37865748709122204,
+            "candidate_restricted_recall": 0.38367631670735963
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1219,
+            "fn": 1785,
+            "share_of_all_fns": 0.8902743142144638,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.40579227696404796,
+            "candidate_restricted_recall": 0.412940379403794
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.026433915211970076,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 633,
+            "fn": 629,
+            "share_of_all_fns": 0.31371571072319204,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.5015847860538827,
+            "candidate_restricted_recall": 0.5031796502384738
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "short_cross_sentence_fn": 576,
+          "within_sentence_fn": 392,
+          "backward_order_fn": 248,
+          "multi_mention_coref_fn": 198,
+          "long_distance_cross_sentence_fn": 538,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M1": {
+        "total_gold": 3505,
+        "total_fn": 2036,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 86,
+            "fn": 254,
+            "share_of_all_fns": 0.12475442043222004,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.2529411764705882,
+            "candidate_restricted_recall": 0.2529411764705882
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 843,
+            "fn": 1400,
+            "share_of_all_fns": 0.68762278978389,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.3758359340169416,
+            "candidate_restricted_recall": 0.3842297174111212
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1383,
+            "fn": 1782,
+            "share_of_all_fns": 0.8752455795677799,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.4369668246445498,
+            "candidate_restricted_recall": 0.4444087403598972
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 262,
+            "fn": 239,
+            "share_of_all_fns": 0.11738703339882121,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5229540918163673,
+            "candidate_restricted_recall": 0.524
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 393,
+            "fn": 207,
+            "share_of_all_fns": 0.10166994106090373,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.655,
+            "candidate_restricted_recall": 0.6717948717948717
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 1076,
+            "fn": 1829,
+            "share_of_all_fns": 0.8983300589390962,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.3703958691910499,
+            "candidate_restricted_recall": 0.3753051970701081
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1207,
+            "fn": 1797,
+            "share_of_all_fns": 0.8826129666011788,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.40179760319573904,
+            "candidate_restricted_recall": 0.40887533875338755
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.026031434184675836,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 626,
+            "fn": 636,
+            "share_of_all_fns": 0.31237721021611004,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.4960380348652932,
+            "candidate_restricted_recall": 0.49761526232114467
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "short_cross_sentence_fn": 568,
+          "within_sentence_fn": 391,
+          "backward_order_fn": 254,
+          "multi_mention_coref_fn": 217,
+          "long_distance_cross_sentence_fn": 553,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M2": {
+        "total_gold": 3505,
+        "total_fn": 1815,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 116,
+            "fn": 224,
+            "share_of_all_fns": 0.12341597796143251,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.3411764705882353,
+            "candidate_restricted_recall": 0.3411764705882353
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 969,
+            "fn": 1274,
+            "share_of_all_fns": 0.7019283746556474,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.43201069995541685,
+            "candidate_restricted_recall": 0.4416590701914312
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1574,
+            "fn": 1591,
+            "share_of_all_fns": 0.8765840220385674,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.4973143759873618,
+            "candidate_restricted_recall": 0.5057840616966581
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 303,
+            "fn": 198,
+            "share_of_all_fns": 0.10909090909090909,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.6047904191616766,
+            "candidate_restricted_recall": 0.606
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 429,
+            "fn": 171,
+            "share_of_all_fns": 0.09421487603305785,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.715,
+            "candidate_restricted_recall": 0.7333333333333333
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 1261,
+            "fn": 1644,
+            "share_of_all_fns": 0.9057851239669421,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.43407917383821,
+            "candidate_restricted_recall": 0.43983257760725497
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1387,
+            "fn": 1617,
+            "share_of_all_fns": 0.8909090909090909,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.46171770972037285,
+            "candidate_restricted_recall": 0.4698509485094851
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.029201101928374655,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 721,
+            "fn": 541,
+            "share_of_all_fns": 0.2980716253443526,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.5713153724247226,
+            "candidate_restricted_recall": 0.5731319554848967
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "within_sentence_fn": 334,
+          "backward_order_fn": 224,
+          "multi_mention_coref_fn": 178,
+          "long_distance_cross_sentence_fn": 500,
+          "short_cross_sentence_fn": 526,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M3": {
+        "total_gold": 3505,
+        "total_fn": 1797,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 119,
+            "fn": 221,
+            "share_of_all_fns": 0.1229827490261547,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.35,
+            "candidate_restricted_recall": 0.35
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 985,
+            "fn": 1258,
+            "share_of_all_fns": 0.7000556483027268,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.4391440035666518,
+            "candidate_restricted_recall": 0.44895168641750227
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1589,
+            "fn": 1576,
+            "share_of_all_fns": 0.8770172509738453,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.5020537124802528,
+            "candidate_restricted_recall": 0.5106041131105399
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 298,
+            "fn": 203,
+            "share_of_all_fns": 0.11296605453533667,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.5948103792415169,
+            "candidate_restricted_recall": 0.596
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 434,
+            "fn": 166,
+            "share_of_all_fns": 0.09237618252643294,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.7233333333333334,
+            "candidate_restricted_recall": 0.7418803418803419
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 1274,
+            "fn": 1631,
+            "share_of_all_fns": 0.907623817473567,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.43855421686746987,
+            "candidate_restricted_recall": 0.44436693407743283
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1410,
+            "fn": 1594,
+            "share_of_all_fns": 0.8870339454646633,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.46937416777629826,
+            "candidate_restricted_recall": 0.47764227642276424
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.02949360044518642,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 723,
+            "fn": 539,
+            "share_of_all_fns": 0.29994435169727324,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.5729001584786054,
+            "candidate_restricted_recall": 0.5747217806041336
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "within_sentence_fn": 331,
+          "backward_order_fn": 221,
+          "multi_mention_coref_fn": 183,
+          "long_distance_cross_sentence_fn": 491,
+          "short_cross_sentence_fn": 518,
+          "unreachable_cross_window": 53
+        }
+      },
+      "M4": {
+        "total_gold": 3505,
+        "total_fn": 1828,
+        "overlapping_fn_strata": {
+          "backward_order": {
+            "total_gold": 340,
+            "reachable_gold": 340,
+            "tp": 108,
+            "fn": 232,
+            "share_of_all_fns": 0.12691466083150985,
+            "coverage": 1.0,
+            "end_to_end_recall": 0.3176470588235294,
+            "candidate_restricted_recall": 0.3176470588235294
+          },
+          "cross_sentence": {
+            "total_gold": 2243,
+            "reachable_gold": 2194,
+            "tp": 965,
+            "fn": 1278,
+            "share_of_all_fns": 0.6991247264770241,
+            "coverage": 0.9781542576905929,
+            "end_to_end_recall": 0.43022737405260814,
+            "candidate_restricted_recall": 0.4398359161349134
+          },
+          "forward_order": {
+            "total_gold": 3165,
+            "reachable_gold": 3112,
+            "tp": 1569,
+            "fn": 1596,
+            "share_of_all_fns": 0.8730853391684902,
+            "coverage": 0.9832543443917852,
+            "end_to_end_recall": 0.4957345971563981,
+            "candidate_restricted_recall": 0.5041773778920309
+          },
+          "multi_mention_pair": {
+            "total_gold": 501,
+            "reachable_gold": 500,
+            "tp": 302,
+            "fn": 199,
+            "share_of_all_fns": 0.10886214442013128,
+            "coverage": 0.998003992015968,
+            "end_to_end_recall": 0.6027944111776448,
+            "candidate_restricted_recall": 0.604
+          },
+          "relation_CAUSE": {
+            "total_gold": 600,
+            "reachable_gold": 585,
+            "tp": 431,
+            "fn": 169,
+            "share_of_all_fns": 0.09245076586433261,
+            "coverage": 0.975,
+            "end_to_end_recall": 0.7183333333333334,
+            "candidate_restricted_recall": 0.7367521367521368
+          },
+          "relation_PRECONDITION": {
+            "total_gold": 2905,
+            "reachable_gold": 2867,
+            "tp": 1246,
+            "fn": 1659,
+            "share_of_all_fns": 0.9075492341356673,
+            "coverage": 0.9869191049913941,
+            "end_to_end_recall": 0.42891566265060244,
+            "candidate_restricted_recall": 0.4346006278339728
+          },
+          "single_mention_pair": {
+            "total_gold": 3004,
+            "reachable_gold": 2952,
+            "tp": 1375,
+            "fn": 1629,
+            "share_of_all_fns": 0.8911378555798687,
+            "coverage": 0.9826897470039947,
+            "end_to_end_recall": 0.45772303595206393,
+            "candidate_restricted_recall": 0.4657859078590786
+          },
+          "unreachable_cross_window": {
+            "total_gold": 53,
+            "reachable_gold": 0,
+            "tp": 0,
+            "fn": 53,
+            "share_of_all_fns": 0.02899343544857768,
+            "coverage": 0.0,
+            "end_to_end_recall": 0.0,
+            "candidate_restricted_recall": 0.0
+          },
+          "within_sentence": {
+            "total_gold": 1262,
+            "reachable_gold": 1258,
+            "tp": 712,
+            "fn": 550,
+            "share_of_all_fns": 0.30087527352297594,
+            "coverage": 0.9968304278922345,
+            "end_to_end_recall": 0.5641838351822503,
+            "candidate_restricted_recall": 0.5659777424483307
+          }
+        },
+        "mutually_exclusive_waterfall_fn_counts": {
+          "within_sentence_fn": 337,
+          "backward_order_fn": 232,
+          "multi_mention_coref_fn": 177,
+          "long_distance_cross_sentence_fn": 500,
+          "short_cross_sentence_fn": 529,
+          "unreachable_cross_window": 53
+        }
+      }
+    }
+  },
+  "participant_group_fpr_and_matched_edge": {
+    "frozen": {
+      "M0": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3128,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 473,
+            "fpr_dev_thr": 0.00900437845040929,
+            "fp_share_of_all_fps_dev_thr": 0.1512148337595908,
+            "fp_thr05": 1268,
+            "fpr_thr05": 0.024138587473824483,
+            "mean_prob": 0.08088868046381248,
+            "median_prob": 0.023924998807287233,
+            "p90_prob": 0.242634126717384,
+            "p95_prob": 0.3734029161375347
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1622,
+            "fpr_dev_thr": 0.021013084596450318,
+            "fp_share_of_all_fps_dev_thr": 0.518542199488491,
+            "fp_thr05": 3561,
+            "fpr_thr05": 0.04613291877186164,
+            "mean_prob": 0.1061219256198524,
+            "median_prob": 0.03258520496495047,
+            "p90_prob": 0.3273588969980325,
+            "p95_prob": 0.4831633986419049
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1033,
+            "fpr_dev_thr": 0.026605882655952196,
+            "fp_share_of_all_fps_dev_thr": 0.33024296675191817,
+            "fp_thr05": 2163,
+            "fpr_thr05": 0.05571009117601607,
+            "mean_prob": 0.12442006277763641,
+            "median_prob": 0.04656860649048142,
+            "p90_prob": 0.375338149564608,
+            "p95_prob": 0.5266703514487321
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5598636557307201,
+          "recall": 0.380648899188876,
+          "f1": 0.4531815830315572,
+          "pr_auc_ap": 0.48169457135811433,
+          "auroc": 0.893396498649022,
+          "tp": 1314,
+          "fp": 1033,
+          "fn": 2138,
+          "tn": 37793
+        }
+      },
+      "M1": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3309,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 523,
+            "fpr_dev_thr": 0.009956215495907101,
+            "fp_share_of_all_fps_dev_thr": 0.15805379268661227,
+            "fp_thr05": 1373,
+            "fpr_thr05": 0.026137445269369883,
+            "mean_prob": 0.07958259150245639,
+            "median_prob": 0.021541177997145007,
+            "p90_prob": 0.24079120913232185,
+            "p95_prob": 0.37740951403826645
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1736,
+            "fpr_dev_thr": 0.02248995983935743,
+            "fp_share_of_all_fps_dev_thr": 0.52462979752191,
+            "fp_thr05": 3612,
+            "fpr_thr05": 0.046793626117372714,
+            "mean_prob": 0.10391228179725645,
+            "median_prob": 0.02928346109170027,
+            "p90_prob": 0.32473259880270644,
+            "p95_prob": 0.4861754831504327
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1050,
+            "fpr_dev_thr": 0.027043733580590326,
+            "fp_share_of_all_fps_dev_thr": 0.3173164097914778,
+            "fp_thr05": 2196,
+            "fpr_thr05": 0.05656003708854891,
+            "mean_prob": 0.12035881404477272,
+            "median_prob": 0.041308701193425175,
+            "p90_prob": 0.36955863810560186,
+            "p95_prob": 0.5256165221330973
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5652173913043478,
+          "recall": 0.395422943221321,
+          "f1": 0.4653144707687063,
+          "pr_auc_ap": 0.4901592708393745,
+          "auroc": 0.8962929633945167,
+          "tp": 1365,
+          "fp": 1050,
+          "fn": 2087,
+          "tn": 37776
+        }
+      },
+      "M2": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3293,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 523,
+            "fpr_dev_thr": 0.009956215495907101,
+            "fp_share_of_all_fps_dev_thr": 0.158821743091406,
+            "fp_thr05": 1344,
+            "fpr_thr05": 0.025585379782981154,
+            "mean_prob": 0.07896026500885839,
+            "median_prob": 0.021166112005266448,
+            "p90_prob": 0.24030202196378683,
+            "p95_prob": 0.37601789504170713
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1729,
+            "fpr_dev_thr": 0.022399274517424538,
+            "fp_share_of_all_fps_dev_thr": 0.5250531430306711,
+            "fp_thr05": 3595,
+            "fpr_thr05": 0.04657339033553569,
+            "mean_prob": 0.10290010149880226,
+            "median_prob": 0.02843761724583009,
+            "p90_prob": 0.3229091751000211,
+            "p95_prob": 0.4827210074682702
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1041,
+            "fpr_dev_thr": 0.026811930149899552,
+            "fp_share_of_all_fps_dev_thr": 0.31612511387792286,
+            "fp_thr05": 2136,
+            "fpr_thr05": 0.05501468088394375,
+            "mean_prob": 0.11901278983934739,
+            "median_prob": 0.04002647530818501,
+            "p90_prob": 0.36666784093311533,
+            "p95_prob": 0.5212187275987021
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5671517671517672,
+          "recall": 0.3951332560834299,
+          "f1": 0.46576745774287176,
+          "pr_auc_ap": 0.49357173868501336,
+          "auroc": 0.8973337919859821,
+          "tp": 1364,
+          "fp": 1041,
+          "fn": 2088,
+          "tn": 37785
+        }
+      },
+      "M3": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3270,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 524,
+            "fpr_dev_thr": 0.009975252236817058,
+            "fp_share_of_all_fps_dev_thr": 0.1602446483180428,
+            "fp_thr05": 1360,
+            "fpr_thr05": 0.025889967637540454,
+            "mean_prob": 0.07869532197922496,
+            "median_prob": 0.0207394550807872,
+            "p90_prob": 0.24118682430574212,
+            "p95_prob": 0.37583483204749146
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1710,
+            "fpr_dev_thr": 0.022153128643606686,
+            "fp_share_of_all_fps_dev_thr": 0.5229357798165137,
+            "fp_thr05": 3588,
+            "fpr_thr05": 0.0464827050136028,
+            "mean_prob": 0.10237052071033911,
+            "median_prob": 0.02791256560755831,
+            "p90_prob": 0.3216568368199963,
+            "p95_prob": 0.48251395669695557
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1036,
+            "fpr_dev_thr": 0.026683150466182456,
+            "fp_share_of_all_fps_dev_thr": 0.3168195718654434,
+            "fp_thr05": 2138,
+            "fpr_thr05": 0.05506619275743059,
+            "mean_prob": 0.1184824682069094,
+            "median_prob": 0.03933735447383893,
+            "p90_prob": 0.3688887053004438,
+            "p95_prob": 0.5219128275243129
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5706589307915458,
+          "recall": 0.3988991888760139,
+          "f1": 0.46956521739130436,
+          "pr_auc_ap": 0.4954850673287588,
+          "auroc": 0.8982560477655337,
+          "tp": 1377,
+          "fp": 1036,
+          "fn": 2075,
+          "tn": 37790
+        }
+      },
+      "M4": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3304,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 530,
+            "fpr_dev_thr": 0.010089472682276794,
+            "fp_share_of_all_fps_dev_thr": 0.16041162227602906,
+            "fp_thr05": 1365,
+            "fpr_thr05": 0.025985151342090233,
+            "mean_prob": 0.079025828547693,
+            "median_prob": 0.021044524238394202,
+            "p90_prob": 0.24066870618737207,
+            "p95_prob": 0.3785381136553638
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1731,
+            "fpr_dev_thr": 0.022425184609405364,
+            "fp_share_of_all_fps_dev_thr": 0.523910411622276,
+            "fp_thr05": 3609,
+            "fpr_thr05": 0.046754760979401476,
+            "mean_prob": 0.10286458697865163,
+            "median_prob": 0.028298758880538382,
+            "p90_prob": 0.32282461575205484,
+            "p95_prob": 0.484061553397167
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1043,
+            "fpr_dev_thr": 0.02686344202338639,
+            "fp_share_of_all_fps_dev_thr": 0.3156779661016949,
+            "fp_thr05": 2187,
+            "fpr_thr05": 0.056328233657858134,
+            "mean_prob": 0.11906089552599308,
+            "median_prob": 0.03972893042057911,
+            "p90_prob": 0.3675634323247554,
+            "p95_prob": 0.5244901859815942
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5661397670549085,
+          "recall": 0.39426419466975665,
+          "f1": 0.46482240437158473,
+          "pr_auc_ap": 0.4931191057658041,
+          "auroc": 0.8973151502687302,
+          "tp": 1361,
+          "fp": 1043,
+          "fn": 2091,
+          "tn": 37783
+        }
+      }
+    },
+    "finetuned": {
+      "M0": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3298,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 594,
+            "fpr_dev_thr": 0.011307824100513992,
+            "fp_share_of_all_fps_dev_thr": 0.1801091570648878,
+            "fp_thr05": 2119,
+            "fpr_thr05": 0.04033885398819722,
+            "mean_prob": 0.06234512673316477,
+            "median_prob": 0.0015916259996820179,
+            "p90_prob": 0.19560945361934723,
+            "p95_prob": 0.43408042187014517
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1688,
+            "fpr_dev_thr": 0.021868117631817594,
+            "fp_share_of_all_fps_dev_thr": 0.5118253486961795,
+            "fp_thr05": 4717,
+            "fpr_thr05": 0.06110895193677938,
+            "mean_prob": 0.0817944641978617,
+            "median_prob": 0.002123966441797725,
+            "p90_prob": 0.2929997269500959,
+            "p95_prob": 0.581243668125398
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1016,
+            "fpr_dev_thr": 0.026168031731314066,
+            "fp_share_of_all_fps_dev_thr": 0.3080654942389327,
+            "fp_thr05": 2766,
+            "fpr_thr05": 0.07124092103229794,
+            "mean_prob": 0.09500088785077275,
+            "median_prob": 0.0038244836446372104,
+            "p90_prob": 0.3530935289036874,
+            "p95_prob": 0.6289773258919396
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5961844197138315,
+          "recall": 0.43453070683661643,
+          "f1": 0.5026809651474531,
+          "pr_auc_ap": 0.5302227879908904,
+          "auroc": 0.9152937081081778,
+          "tp": 1500,
+          "fp": 1016,
+          "fn": 1952,
+          "tn": 37810
+        }
+      },
+      "M1": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 3085,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 552,
+            "fpr_dev_thr": 0.010508280982295832,
+            "fp_share_of_all_fps_dev_thr": 0.17893030794165316,
+            "fp_thr05": 2058,
+            "fpr_thr05": 0.03917761279268989,
+            "mean_prob": 0.06076780134698515,
+            "median_prob": 0.0017477857726837607,
+            "p90_prob": 0.18520921262641923,
+            "p95_prob": 0.4142914959737199
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 1526,
+            "fpr_dev_thr": 0.019769400181370644,
+            "fp_share_of_all_fps_dev_thr": 0.4946515397082658,
+            "fp_thr05": 4525,
+            "fpr_thr05": 0.05862158310662003,
+            "mean_prob": 0.08057874850827806,
+            "median_prob": 0.0023504828600259954,
+            "p90_prob": 0.2835928678967227,
+            "p95_prob": 0.5648407323866822
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1007,
+            "fpr_dev_thr": 0.025936228300623292,
+            "fp_share_of_all_fps_dev_thr": 0.32641815235008104,
+            "fp_thr05": 2739,
+            "fpr_thr05": 0.07054551074022562,
+            "mean_prob": 0.09548515585864062,
+            "median_prob": 0.0041662561210387946,
+            "p90_prob": 0.35303776667210857,
+            "p95_prob": 0.633013338674562
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5932956381260097,
+          "recall": 0.42555040556199303,
+          "f1": 0.4956140350877193,
+          "pr_auc_ap": 0.5253346463509259,
+          "auroc": 0.9147276930458195,
+          "tp": 1469,
+          "fp": 1007,
+          "fn": 1983,
+          "tn": 37819
+        }
+      },
+      "M2": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 4103,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 799,
+            "fpr_dev_thr": 0.015210355987055016,
+            "fp_share_of_all_fps_dev_thr": 0.1947355593468194,
+            "fp_thr05": 2074,
+            "fpr_thr05": 0.039482200647249194,
+            "mean_prob": 0.059557636025094327,
+            "median_prob": 0.0013458604012970923,
+            "p90_prob": 0.17909941966896972,
+            "p95_prob": 0.41561022712269113
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 2080,
+            "fpr_dev_thr": 0.026946495660059595,
+            "fp_share_of_all_fps_dev_thr": 0.5069461369729467,
+            "fp_thr05": 4497,
+            "fpr_thr05": 0.058258841818888456,
+            "mean_prob": 0.07851270447670067,
+            "median_prob": 0.0017683516861090472,
+            "p90_prob": 0.27377578919143664,
+            "p95_prob": 0.5594660543786659
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1224,
+            "fpr_dev_thr": 0.0315252665739453,
+            "fp_share_of_all_fps_dev_thr": 0.298318303680234,
+            "fp_thr05": 2628,
+            "fpr_thr05": 0.06768660176170607,
+            "mean_prob": 0.09149425639666484,
+            "median_prob": 0.0032603461032026495,
+            "p90_prob": 0.3407045130269881,
+            "p95_prob": 0.6154057131636976
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.579958819492107,
+          "recall": 0.4895712630359212,
+          "f1": 0.5309456487590323,
+          "pr_auc_ap": 0.5320266851136686,
+          "auroc": 0.9156975361268049,
+          "tp": 1690,
+          "fp": 1224,
+          "fn": 1762,
+          "tn": 37602
+        }
+      },
+      "M3": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 4166,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 806,
+            "fpr_dev_thr": 0.01534361317342471,
+            "fp_share_of_all_fps_dev_thr": 0.19347095535285647,
+            "fp_thr05": 2138,
+            "fpr_thr05": 0.04070055206548639,
+            "mean_prob": 0.060862832336971845,
+            "median_prob": 0.0014493984078166476,
+            "p90_prob": 0.18592905373648508,
+            "p95_prob": 0.42462372367700796
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 2122,
+            "fpr_dev_thr": 0.02749060759165695,
+            "fp_share_of_all_fps_dev_thr": 0.5093614978396543,
+            "fp_thr05": 4633,
+            "fpr_thr05": 0.06002072807358466,
+            "mean_prob": 0.08022365802503331,
+            "median_prob": 0.0019267346633274755,
+            "p90_prob": 0.2849738130736883,
+            "p95_prob": 0.5717068231633328
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1238,
+            "fpr_dev_thr": 0.03188584968835317,
+            "fp_share_of_all_fps_dev_thr": 0.2971675468074892,
+            "fp_thr05": 2699,
+            "fpr_thr05": 0.06951527327048884,
+            "mean_prob": 0.0934360825167895,
+            "median_prob": 0.003551884549034502,
+            "p90_prob": 0.35008801681578233,
+            "p95_prob": 0.6213111627775612
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5797691785471826,
+          "recall": 0.4947856315179606,
+          "f1": 0.5339168490153172,
+          "pr_auc_ap": 0.5325155774572442,
+          "auroc": 0.915802320708388,
+          "tp": 1708,
+          "fp": 1238,
+          "fn": 1744,
+          "tn": 37588
+        }
+      },
+      "M4": {
+        "total_eligible_negatives": 168546,
+        "total_fp_dev_thr": 4021,
+        "groups": {
+          "group_0_neither_causal": {
+            "n_eligible_negatives": 52530,
+            "share_of_eligible_negatives": 0.3116656580399416,
+            "fp_dev_thr": 769,
+            "fpr_dev_thr": 0.01463925375975633,
+            "fp_share_of_all_fps_dev_thr": 0.19124595871673714,
+            "fp_thr05": 2039,
+            "fpr_thr05": 0.038815914715400725,
+            "mean_prob": 0.05886834330979849,
+            "median_prob": 0.0013723686900524027,
+            "p90_prob": 0.17553807362342935,
+            "p95_prob": 0.4083416416529294
+          },
+          "group_1_one_causal": {
+            "n_eligible_negatives": 77190,
+            "share_of_eligible_negatives": 0.45797586415577946,
+            "fp_dev_thr": 2038,
+            "fpr_dev_thr": 0.026402383728462236,
+            "fp_share_of_all_fps_dev_thr": 0.5068390947525491,
+            "fp_thr05": 4441,
+            "fpr_thr05": 0.057533359243425314,
+            "mean_prob": 0.07793465219449772,
+            "median_prob": 0.0018137470713262404,
+            "p90_prob": 0.27086578668548367,
+            "p95_prob": 0.556211261886062
+          },
+          "group_2_both_causal": {
+            "n_eligible_negatives": 38826,
+            "share_of_eligible_negatives": 0.23035847780427895,
+            "fp_dev_thr": 1214,
+            "fpr_dev_thr": 0.0312677072065111,
+            "fp_share_of_all_fps_dev_thr": 0.30191494653071377,
+            "fp_thr05": 2612,
+            "fpr_thr05": 0.06727450677381136,
+            "mean_prob": 0.0908041519700532,
+            "median_prob": 0.0033374049451905213,
+            "p90_prob": 0.3333404347308504,
+            "p95_prob": 0.610119588637996
+          }
+        },
+        "participant_matched_subset": {
+          "n_reachable_gold_positives": 3452,
+          "n_group2_negatives": 38826,
+          "positive_prevalence": 0.08165003074885283,
+          "precision": 0.5800760982359046,
+          "recall": 0.4858053302433372,
+          "f1": 0.528771874507331,
+          "pr_auc_ap": 0.5341195698409733,
+          "auroc": 0.9157605083475797,
+          "tp": 1677,
+          "fp": 1214,
+          "fn": 1775,
+          "tn": 37612
+        }
+      }
+    }
+  },
+  "directional_discrimination": {
+    "frozen": {
+      "M0": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3202,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9275782155272306,
+        "mean_fwd_prob": 0.5220880001452471,
+        "mean_rev_prob": 0.0750415290887944,
+        "mean_prob_margin": 0.44704647105645284,
+        "median_prob_margin": 0.4571289411873332,
+        "mean_logit_margin": 4.368776598551404,
+        "reverse_fp_dev_thr": 10,
+        "reverse_fpr_dev_thr": 0.0028968713789107765,
+        "both_directions_predicted_pos_dev_thr": 2,
+        "reverse_fp_thr05": 46,
+        "reverse_fpr_thr05": 0.013325608342989572
+      },
+      "M1": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3209,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9296060254924682,
+        "mean_fwd_prob": 0.5265163204267787,
+        "mean_rev_prob": 0.07329549779359085,
+        "mean_prob_margin": 0.4532208226331877,
+        "median_prob_margin": 0.46946222696498374,
+        "mean_logit_margin": 4.561489819961035,
+        "reverse_fp_dev_thr": 9,
+        "reverse_fpr_dev_thr": 0.002607184241019699,
+        "both_directions_predicted_pos_dev_thr": 2,
+        "reverse_fp_thr05": 51,
+        "reverse_fpr_thr05": 0.01477404403244496
+      },
+      "M2": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3221,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.933082271147161,
+        "mean_fwd_prob": 0.5269635709611704,
+        "mean_rev_prob": 0.07239895277807405,
+        "mean_prob_margin": 0.4545646181830964,
+        "median_prob_margin": 0.4653732178615543,
+        "mean_logit_margin": 4.588507553426595,
+        "reverse_fp_dev_thr": 8,
+        "reverse_fpr_dev_thr": 0.002317497103128621,
+        "both_directions_predicted_pos_dev_thr": 2,
+        "reverse_fp_thr05": 48,
+        "reverse_fpr_thr05": 0.013904982618771726
+      },
+      "M3": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3222,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9333719582850522,
+        "mean_fwd_prob": 0.5276704171449208,
+        "mean_rev_prob": 0.07241341301597513,
+        "mean_prob_margin": 0.4552570041289455,
+        "median_prob_margin": 0.4667056616032216,
+        "mean_logit_margin": 4.606018177972099,
+        "reverse_fp_dev_thr": 8,
+        "reverse_fpr_dev_thr": 0.002317497103128621,
+        "both_directions_predicted_pos_dev_thr": 2,
+        "reverse_fp_thr05": 50,
+        "reverse_fpr_thr05": 0.014484356894553883
+      },
+      "M4": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3222,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9333719582850522,
+        "mean_fwd_prob": 0.5278803287331362,
+        "mean_rev_prob": 0.07241281828992419,
+        "mean_prob_margin": 0.45546751044321204,
+        "median_prob_margin": 0.46729155270370826,
+        "mean_logit_margin": 4.611711001095348,
+        "reverse_fp_dev_thr": 8,
+        "reverse_fpr_dev_thr": 0.002317497103128621,
+        "both_directions_predicted_pos_dev_thr": 2,
+        "reverse_fp_thr05": 49,
+        "reverse_fpr_thr05": 0.014194669756662804
+      }
+    },
+    "finetuned": {
+      "M0": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3258,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9438006952491309,
+        "mean_fwd_prob": 0.6218864167338582,
+        "mean_rev_prob": 0.04814982970439786,
+        "mean_prob_margin": 0.5737365870294604,
+        "median_prob_margin": 0.6809016855599281,
+        "mean_logit_margin": 8.610670709522282,
+        "reverse_fp_dev_thr": 11,
+        "reverse_fpr_dev_thr": 0.003186558516801854,
+        "both_directions_predicted_pos_dev_thr": 1,
+        "reverse_fp_thr05": 73,
+        "reverse_fpr_thr05": 0.021147161066048668
+      },
+      "M1": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3267,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9464078794901506,
+        "mean_fwd_prob": 0.6183365079453809,
+        "mean_rev_prob": 0.04634655804637281,
+        "mean_prob_margin": 0.5719899498990081,
+        "median_prob_margin": 0.6771746828128364,
+        "mean_logit_margin": 8.615238680085548,
+        "reverse_fp_dev_thr": 8,
+        "reverse_fpr_dev_thr": 0.002317497103128621,
+        "both_directions_predicted_pos_dev_thr": 1,
+        "reverse_fp_thr05": 70,
+        "reverse_fpr_thr05": 0.020278099652375436
+      },
+      "M2": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3268,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9466975666280417,
+        "mean_fwd_prob": 0.6178868589951639,
+        "mean_rev_prob": 0.04387527551309824,
+        "mean_prob_margin": 0.5740115834820656,
+        "median_prob_margin": 0.684336186058182,
+        "mean_logit_margin": 8.877763350470058,
+        "reverse_fp_dev_thr": 16,
+        "reverse_fpr_dev_thr": 0.004634994206257242,
+        "both_directions_predicted_pos_dev_thr": 6,
+        "reverse_fp_thr05": 67,
+        "reverse_fpr_thr05": 0.0194090382387022
+      },
+      "M3": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3266,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9461181923522596,
+        "mean_fwd_prob": 0.6219971648837126,
+        "mean_rev_prob": 0.04551642200398411,
+        "mean_prob_margin": 0.5764807428797285,
+        "median_prob_margin": 0.6893873526091521,
+        "mean_logit_margin": 8.803281382508418,
+        "reverse_fp_dev_thr": 13,
+        "reverse_fpr_dev_thr": 0.0037659327925840093,
+        "both_directions_predicted_pos_dev_thr": 4,
+        "reverse_fp_thr05": 73,
+        "reverse_fpr_thr05": 0.021147161066048668
+      },
+      "M4": {
+        "n_total_gold": 3505,
+        "n_reachable_gold": 3452,
+        "n_bidirectional_gold": 0,
+        "n_reverse_missing_candidate": 0,
+        "n_eligible_reverse_negatives": 3452,
+        "correct_direction_count": 3261,
+        "tied_direction_count": 0,
+        "correct_direction_rank_rate": 0.9446697566628042,
+        "mean_fwd_prob": 0.6150783181429476,
+        "mean_rev_prob": 0.04391374748469884,
+        "mean_prob_margin": 0.5711645706582487,
+        "median_prob_margin": 0.6782957756266956,
+        "mean_logit_margin": 8.845714880454121,
+        "reverse_fp_dev_thr": 15,
+        "reverse_fpr_dev_thr": 0.004345307068366165,
+        "both_directions_predicted_pos_dev_thr": 4,
+        "reverse_fp_thr05": 69,
+        "reverse_fpr_thr05": 0.01998841251448436
+      }
+    }
+  },
+  "matched_operating_point_diagnostics": {
+    "M0": {
+      "matched_m0_precision": {
+        "threshold": 0.800068,
+        "overall_precision": 0.31263,
+        "overall_recall": 0.42796,
+        "overall_f1": 0.361315,
+        "cross_sentence_recall": 0.386536,
+        "backward_order_recall": 0.270588
+      },
+      "matched_m0_recall": {
+        "threshold": 0.800536,
+        "overall_precision": 0.313218,
+        "overall_recall": 0.42796,
+        "overall_f1": 0.361707
+      }
+    },
+    "M1": {
+      "matched_m0_precision": {
+        "threshold": 0.785144,
+        "overall_precision": 0.31264,
+        "overall_recall": 0.436805,
+        "overall_f1": 0.364437,
+        "cross_sentence_recall": 0.393669,
+        "backward_order_recall": 0.267647
+      },
+      "matched_m0_recall": {
+        "threshold": 0.792545,
+        "overall_precision": 0.317797,
+        "overall_recall": 0.42796,
+        "overall_f1": 0.364742
+      }
+    },
+    "M2": {
+      "matched_m0_precision": {
+        "threshold": 0.786248,
+        "overall_precision": 0.312614,
+        "overall_recall": 0.439087,
+        "overall_f1": 0.365211,
+        "cross_sentence_recall": 0.393223,
+        "backward_order_recall": 0.279412
+      },
+      "matched_m0_recall": {
+        "threshold": 0.792785,
+        "overall_precision": 0.315192,
+        "overall_recall": 0.42796,
+        "overall_f1": 0.36302
+      }
+    },
+    "M3": {
+      "matched_m0_precision": {
+        "threshold": 0.794544,
+        "overall_precision": 0.312655,
+        "overall_recall": 0.431384,
+        "overall_f1": 0.362546,
+        "cross_sentence_recall": 0.386536,
+        "backward_order_recall": 0.279412
+      },
+      "matched_m0_recall": {
+        "threshold": 0.798029,
+        "overall_precision": 0.314861,
+        "overall_recall": 0.42796,
+        "overall_f1": 0.362801
+      }
+    },
+    "M4": {
+      "matched_m0_precision": {
+        "threshold": 0.788583,
+        "overall_precision": 0.312643,
+        "overall_recall": 0.429672,
+        "overall_f1": 0.361932,
+        "cross_sentence_recall": 0.386536,
+        "backward_order_recall": 0.252941
+      },
+      "matched_m0_recall": {
+        "threshold": 0.789721,
+        "overall_precision": 0.313611,
+        "overall_recall": 0.42796,
+        "overall_f1": 0.361969
+      }
+    }
+  },
+  "qualitative_paired_examples": {
+    "thresholds_used": {
+      "M0": 0.8,
+      "M1": 0.8,
+      "M2": 0.75,
+      "M3": 0.75,
+      "M4": 0.75
+    },
+    "category_total_counts": {
+      "1_m3_tp_m2_fn": 63,
+      "2_m2_tp_m3_fn": 45,
+      "3_m3_tp_m4_fn": 77,
+      "4_m4_tp_m3_fn": 46,
+      "5_m3_causal_participant_fp": 407,
+      "6_m3_corrects_control_fp": 389,
+      "7_cross_sentence_disagreement": 98,
+      "8_directional_disagreement": 42
+    },
+    "sampled_examples": {
+      "1_m3_tp_m2_fn": [
+        {
+          "category": "1_m3_tp_m2_fn",
+          "doc_id": "1a546dd371d620c8e550dffdd4278f40",
+          "title": "British Expedition to Abyssinia",
+          "src_event_id": "EVENT_018a71fa6417f5f318ba76a0ea7dc178",
+          "src_triggers": [
+            "rescue"
+          ],
+          "tgt_event_id": "EVENT_7e67c088b4a30d88b2390440ef9f8ad3",
+          "tgt_triggers": [
+            "described"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 5,
+          "min_subword_distance": 167,
+          "scores": {
+            "M0": 0.8527,
+            "M1": 0.7465,
+            "M2": 0.5911,
+            "M3": 0.7788,
+            "M4": 0.758
+          },
+          "predictions_at_dev_thr": {
+            "M0": 1,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0,
+            "M1": 0.0,
+            "M2": 0.0,
+            "M3": 0.0,
+            "M4": 0.0
+          },
+          "context_excerpt": "[S0] The British Expedition to Abyssinia was a rescue mission and punitive expedition carried out in 1868 by the armed forces of the British Empire against the Ethiopian Empire. ... [S5] Harold G. Marcus described the action as \"one of the most expensive affairs of honour in history.\""
+        },
+        {
+          "category": "1_m3_tp_m2_fn",
+          "doc_id": "2f37cffcf1704790238a6522c9990825",
+          "title": "2009 Nevsky Express bombing",
+          "src_event_id": "EVENT_8290ac80f17713a5daf58bdd78b58402",
+          "src_triggers": [
+            "bombing"
+          ],
+          "tgt_event_id": "EVENT_515a891ad5d68b576460dc7effc17199",
+          "tgt_triggers": [
+            "stated"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 2,
+          "min_subword_distance": 74,
+          "scores": {
+            "M0": 0.6748,
+            "M1": 0.6427,
+            "M2": 0.6339,
+            "M3": 0.7741,
+            "M4": 0.7654
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0,
+            "M1": 0.0001,
+            "M2": 0.0001,
+            "M3": 0.0,
+            "M4": 0.0
+          },
+          "context_excerpt": "[S0] The 2009 Nevsky Express bombing occurred on 27 November 2009 when a bomb exploded under a high speed train travelling between the Russian cities of Moscow and Saint Petersburg causing derailment near the town of Bologoye, Tver Oblast (approximately from Moscow), on the Moscow–Saint Petersburg Railway. ... [S2] Russian officials had stated that 39 people were killed and 95 injured but later retracted that estimate."
+        }
+      ],
+      "2_m2_tp_m3_fn": [
+        {
+          "category": "2_m2_tp_m3_fn",
+          "doc_id": "cba50c32874432cebf4f76aebd46b0e9",
+          "title": "Russo-Georgian War",
+          "src_event_id": "EVENT_390998f3b1551755d4525f61ec3921bc",
+          "src_triggers": [
+            "shelling"
+          ],
+          "tgt_event_id": "EVENT_4db22f4ba45e360a28ce2ee6d6c09395",
+          "tgt_triggers": [
+            "response"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 0,
+          "min_subword_distance": 6,
+          "scores": {
+            "M0": 0.7522,
+            "M1": 0.7075,
+            "M2": 0.7827,
+            "M3": 0.6597,
+            "M4": 0.752
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 1,
+            "M3": 0,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0365,
+            "M1": 0.0983,
+            "M2": 0.0554,
+            "M3": 0.0658,
+            "M4": 0.1065
+          },
+          "context_excerpt": "By 1 August 2008, South Ossetian separatists had begun shelling Georgian villages, with a sporadic response from Georgian peacekeepers in the area."
+        },
+        {
+          "category": "2_m2_tp_m3_fn",
+          "doc_id": "163f2a403f541e6a88c6ca6afde8d9f2",
+          "title": "Battle of Mahidpur",
+          "src_event_id": "EVENT_6b0ea74d4563cbac8d604d14b333c74c",
+          "src_triggers": [
+            "war"
+          ],
+          "tgt_event_id": "EVENT_4f2d94fcf2e1a0626a04a97182cea9d0",
+          "tgt_triggers": [
+            "lost"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "CAUSE"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 0,
+          "min_subword_distance": 5,
+          "scores": {
+            "M0": 0.8195,
+            "M1": 0.6082,
+            "M2": 0.777,
+            "M3": 0.6656,
+            "M4": 0.7861
+          },
+          "predictions_at_dev_thr": {
+            "M0": 1,
+            "M1": 0,
+            "M2": 1,
+            "M3": 0,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0003,
+            "M1": 0.0006,
+            "M2": 0.0001,
+            "M3": 0.0001,
+            "M4": 0.0001
+          },
+          "context_excerpt": "At the conclusion of this Third Anglo-Maratha War, the Holkars lost much of their territory to the British and were incorporated into the British Raj as a princely state of the Central India Agency."
+        }
+      ],
+      "3_m3_tp_m4_fn": [
+        {
+          "category": "3_m3_tp_m4_fn",
+          "doc_id": "5af8b2dbd5b7909c1151cd54f4b0a7a0",
+          "title": "2015 Pan American Games",
+          "src_event_id": "EVENT_9388eb78ae5ca1d5b859d73177b6857a",
+          "src_triggers": [
+            "organized"
+          ],
+          "tgt_event_id": "EVENT_c6ba09fa627a32701b790ab7c695ff41",
+          "tgt_triggers": [
+            "Games"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "backward_order",
+          "min_sentence_distance": 4,
+          "min_subword_distance": 135,
+          "scores": {
+            "M0": 0.6292,
+            "M1": 0.7385,
+            "M2": 0.6449,
+            "M3": 0.7599,
+            "M4": 0.635
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 0
+          },
+          "reverse_scores": {
+            "M0": 0.0482,
+            "M1": 0.0288,
+            "M2": 0.0388,
+            "M3": 0.04,
+            "M4": 0.0381
+          },
+          "context_excerpt": "[S4] The Pan American Games and 2015 Parapan American Games were organized by the Toronto Organizing Committee for the 2015 Pan and Parapan American Games (TO2015). ... [S0] The 2015 Pan American Games (), officially the XVII Pan American Games and commonly known as the Toronto 2015 Pan-Am Games (), were a major international multi-sport event celebrated in the tradition of the Pan American Games, as governed by Pan American Sports Organization (PASO)."
+        },
+        {
+          "category": "3_m3_tp_m4_fn",
+          "doc_id": "21f1c3c9431336035bdc2acbc378a72f",
+          "title": "First inauguration of Barack Obama",
+          "src_event_id": "EVENT_11b8bd319cea4a0133742cd66b122523",
+          "src_triggers": [
+            "took place"
+          ],
+          "tgt_event_id": "EVENT_715abb13544a920b70f2b81950458e11",
+          "tgt_triggers": [
+            "breaking"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 10,
+          "min_subword_distance": 381,
+          "scores": {
+            "M0": 0.614,
+            "M1": 0.6034,
+            "M2": 0.7314,
+            "M3": 0.7887,
+            "M4": 0.6651
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 0
+          },
+          "reverse_scores": {
+            "M0": 0.0,
+            "M1": 0.0,
+            "M2": 0.0,
+            "M3": 0.0,
+            "M4": 0.0
+          },
+          "context_excerpt": "[S0] The first inauguration of Barack Obama as the 44th President of the United States took place on Tuesday, January 20, 2009. ... [S10] For the first time, the committee opened the entire length of the National Mall as the public viewing area for the swearing-in ceremony, breaking with the tradition of past inaugurations."
+        }
+      ],
+      "4_m4_tp_m3_fn": [
+        {
+          "category": "4_m4_tp_m3_fn",
+          "doc_id": "5a28d88bb947a319702eb4531009940c",
+          "title": "2012 Afar region tourist attack",
+          "src_event_id": "EVENT_f5b8e6d7cfffbca3ef01d135098e0a40",
+          "src_triggers": [
+            "carried out"
+          ],
+          "tgt_event_id": "EVENT_f144763a44a0556b12cb72e4a8dee431",
+          "tgt_triggers": [
+            "told"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "backward_order",
+          "min_sentence_distance": 0,
+          "min_subword_distance": 6,
+          "scores": {
+            "M0": 0.8454,
+            "M1": 0.6751,
+            "M2": 0.702,
+            "M3": 0.6747,
+            "M4": 0.8015
+          },
+          "predictions_at_dev_thr": {
+            "M0": 1,
+            "M1": 0,
+            "M2": 0,
+            "M3": 0,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0004,
+            "M1": 0.0004,
+            "M2": 0.0002,
+            "M3": 0.0002,
+            "M4": 0.0002
+          },
+          "context_excerpt": "Bereket Simon, the country's communications minister told \"Reuters\" the attack was carried out at 5 am on 17 January, by Eritrean-trained groups."
+        },
+        {
+          "category": "4_m4_tp_m3_fn",
+          "doc_id": "163f2a403f541e6a88c6ca6afde8d9f2",
+          "title": "Battle of Mahidpur",
+          "src_event_id": "EVENT_6b0ea74d4563cbac8d604d14b333c74c",
+          "src_triggers": [
+            "war"
+          ],
+          "tgt_event_id": "EVENT_4f2d94fcf2e1a0626a04a97182cea9d0",
+          "tgt_triggers": [
+            "lost"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "CAUSE"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 0,
+          "min_subword_distance": 5,
+          "scores": {
+            "M0": 0.8195,
+            "M1": 0.6082,
+            "M2": 0.777,
+            "M3": 0.6656,
+            "M4": 0.7861
+          },
+          "predictions_at_dev_thr": {
+            "M0": 1,
+            "M1": 0,
+            "M2": 1,
+            "M3": 0,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0003,
+            "M1": 0.0006,
+            "M2": 0.0001,
+            "M3": 0.0001,
+            "M4": 0.0001
+          },
+          "context_excerpt": "At the conclusion of this Third Anglo-Maratha War, the Holkars lost much of their territory to the British and were incorporated into the British Raj as a princely state of the Central India Agency."
+        }
+      ],
+      "5_m3_causal_participant_fp": [
+        {
+          "category": "5_m3_causal_participant_fp",
+          "doc_id": "4e9d65b1f050e1f9e9f692a327bbbda9",
+          "title": "1992 Los Angeles riots",
+          "src_event_id": "EVENT_e132ee266a151bad68667d74aa0805c3",
+          "src_triggers": [
+            "riots"
+          ],
+          "tgt_event_id": "EVENT_dc46b4b17b264c1f6544513369461a1a",
+          "tgt_triggers": [
+            "sent"
+          ],
+          "gold_label": 0,
+          "gold_relation_types": [],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 4,
+          "min_subword_distance": null,
+          "scores": {
+            "M0": 0.8388,
+            "M1": 0.6811,
+            "M2": 0.5863,
+            "M3": 0.7871,
+            "M4": 0.6631
+          },
+          "predictions_at_dev_thr": {
+            "M0": 1,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 0
+          },
+          "reverse_scores": {
+            "M0": 0.0005,
+            "M1": 0.0011,
+            "M2": 0.0014,
+            "M3": 0.0012,
+            "M4": 0.0009
+          },
+          "context_excerpt": "[S0] The 1992 Los Angeles riots were a series of riots and civil disturbances that occurred in Los Angeles County in April and May 1992. ... [S4] With local police overwhelmed in controlling the situation, Governor of California Pete Wilson sent in the California Army National Guard, and President George H. W. Bush deployed the 7th Infantry Division and the 1st Marine Division."
+        },
+        {
+          "category": "5_m3_causal_participant_fp",
+          "doc_id": "bec7be7814f7fc492cc93e64e44079df",
+          "title": "Air Lanka Flight 512",
+          "src_event_id": "EVENT_767788084b5c0840f041df263d37a06c",
+          "src_triggers": [
+            "delayed"
+          ],
+          "tgt_event_id": "EVENT_f8759254282b4acbd6359dca7b95bd3b",
+          "tgt_triggers": [
+            "injured"
+          ],
+          "gold_label": 0,
+          "gold_relation_types": [],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "backward_order",
+          "min_sentence_distance": 1,
+          "min_subword_distance": null,
+          "scores": {
+            "M0": 0.7785,
+            "M1": 0.8108,
+            "M2": 0.6514,
+            "M3": 0.7803,
+            "M4": 0.5828
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 1,
+            "M2": 0,
+            "M3": 1,
+            "M4": 0
+          },
+          "reverse_scores": {
+            "M0": 0.0,
+            "M1": 0.0,
+            "M2": 0.0,
+            "M3": 0.0,
+            "M4": 0.0
+          },
+          "context_excerpt": "[S3] Boarding of the flight had been delayed due to the aircraft being damaged during cargo / baggage loading. ... [S2] Flight 512 carried mainly French, West German, British and Japanese tourists; 21 people were killed on the aircraft, including 3 British, 2 West German, 3 French, 2 Japanese, 2 Maldivians and 1 Pakistani; 41 people were injured."
+        }
+      ],
+      "6_m3_corrects_control_fp": [
+        {
+          "category": "6_m3_corrects_control_fp",
+          "doc_id": "f3ad8e11664ac70f8ae60416617b8afb",
+          "title": "Blues Train",
+          "src_event_id": "EVENT_bc05bc7d992e63666878d6fc149a3beb",
+          "src_triggers": [
+            "travelling"
+          ],
+          "tgt_event_id": "EVENT_226ccbd95f7f15808b97c54276d1866b",
+          "tgt_triggers": [
+            "travels"
+          ],
+          "gold_label": 0,
+          "gold_relation_types": [],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 4,
+          "min_subword_distance": null,
+          "scores": {
+            "M0": 0.341,
+            "M1": 0.7398,
+            "M2": 0.6293,
+            "M3": 0.5299,
+            "M4": 0.7522
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 0,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0002,
+            "M1": 0.0001,
+            "M2": 0.0004,
+            "M3": 0.0004,
+            "M4": 0.0002
+          },
+          "context_excerpt": "[S2] The combination listening to music whilst travelling on a train was a success so it kept running. ... [S6] The Blues Train travels along 16 km of railway between the towns of Queenscliff and Drysdale, on the Bellarine Peninsula."
+        },
+        {
+          "category": "6_m3_corrects_control_fp",
+          "doc_id": "163f2a403f541e6a88c6ca6afde8d9f2",
+          "title": "Battle of Mahidpur",
+          "src_event_id": "EVENT_5a57107302b6ac3b5275d8b7b42e90b1",
+          "src_triggers": [
+            "signed on"
+          ],
+          "tgt_event_id": "EVENT_4f2d94fcf2e1a0626a04a97182cea9d0",
+          "tgt_triggers": [
+            "lost"
+          ],
+          "gold_label": 0,
+          "gold_relation_types": [],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 2,
+          "min_subword_distance": null,
+          "scores": {
+            "M0": 0.5881,
+            "M1": 0.7309,
+            "M2": 0.6736,
+            "M3": 0.5881,
+            "M4": 0.7756
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 0,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0221,
+            "M1": 0.0221,
+            "M2": 0.0075,
+            "M3": 0.0146,
+            "M4": 0.0056
+          },
+          "context_excerpt": "[S8] A peace treaty was signed on 6 January 1818 at Mandsaur. ... [S10] At the conclusion of this Third Anglo-Maratha War, the Holkars lost much of their territory to the British and were incorporated into the British Raj as a princely state of the Central India Agency."
+        }
+      ],
+      "7_cross_sentence_disagreement": [
+        {
+          "category": "7_cross_sentence_disagreement",
+          "doc_id": "1a546dd371d620c8e550dffdd4278f40",
+          "title": "British Expedition to Abyssinia",
+          "src_event_id": "EVENT_018a71fa6417f5f318ba76a0ea7dc178",
+          "src_triggers": [
+            "rescue"
+          ],
+          "tgt_event_id": "EVENT_7e67c088b4a30d88b2390440ef9f8ad3",
+          "tgt_triggers": [
+            "described"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 5,
+          "min_subword_distance": 167,
+          "scores": {
+            "M0": 0.8527,
+            "M1": 0.7465,
+            "M2": 0.5911,
+            "M3": 0.7788,
+            "M4": 0.758
+          },
+          "predictions_at_dev_thr": {
+            "M0": 1,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0,
+            "M1": 0.0,
+            "M2": 0.0,
+            "M3": 0.0,
+            "M4": 0.0
+          },
+          "context_excerpt": "[S0] The British Expedition to Abyssinia was a rescue mission and punitive expedition carried out in 1868 by the armed forces of the British Empire against the Ethiopian Empire. ... [S5] Harold G. Marcus described the action as \"one of the most expensive affairs of honour in history.\""
+        },
+        {
+          "category": "7_cross_sentence_disagreement",
+          "doc_id": "2f37cffcf1704790238a6522c9990825",
+          "title": "2009 Nevsky Express bombing",
+          "src_event_id": "EVENT_8290ac80f17713a5daf58bdd78b58402",
+          "src_triggers": [
+            "bombing"
+          ],
+          "tgt_event_id": "EVENT_515a891ad5d68b576460dc7effc17199",
+          "tgt_triggers": [
+            "stated"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 2,
+          "min_subword_distance": 74,
+          "scores": {
+            "M0": 0.6748,
+            "M1": 0.6427,
+            "M2": 0.6339,
+            "M3": 0.7741,
+            "M4": 0.7654
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 1,
+            "M4": 1
+          },
+          "reverse_scores": {
+            "M0": 0.0,
+            "M1": 0.0001,
+            "M2": 0.0001,
+            "M3": 0.0,
+            "M4": 0.0
+          },
+          "context_excerpt": "[S0] The 2009 Nevsky Express bombing occurred on 27 November 2009 when a bomb exploded under a high speed train travelling between the Russian cities of Moscow and Saint Petersburg causing derailment near the town of Bologoye, Tver Oblast (approximately from Moscow), on the Moscow–Saint Petersburg Railway. ... [S2] Russian officials had stated that 39 people were killed and 95 injured but later retracted that estimate."
+        }
+      ],
+      "8_directional_disagreement": [
+        {
+          "category": "8_directional_disagreement",
+          "doc_id": "4b6e48d0648433ef4fc19e1c8a42a6a2",
+          "title": "New York City draft riots",
+          "src_event_id": "EVENT_cbb333e5819e398b7b664b585d41dad5",
+          "src_triggers": [
+            "express"
+          ],
+          "tgt_event_id": "EVENT_0d90245c6d89dbcfd106cf64d70bf6b5",
+          "tgt_triggers": [
+            "turned"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 0,
+          "min_subword_distance": 7,
+          "scores": {
+            "M0": 0.6388,
+            "M1": 0.4966,
+            "M2": 0.6334,
+            "M3": 0.7192,
+            "M4": 0.5708
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 0,
+            "M4": 0
+          },
+          "reverse_scores": {
+            "M0": 0.6664,
+            "M1": 0.5804,
+            "M2": 0.6834,
+            "M3": 0.7185,
+            "M4": 0.7504
+          },
+          "context_excerpt": "Initially intended to express anger at the draft, the protests turned into a race riot, with white rioters, predominantly Irish immigrants, attacking black people throughout the city."
+        },
+        {
+          "category": "8_directional_disagreement",
+          "doc_id": "eab77e514c482932d28e6c5a909f84c0",
+          "title": "2005 South Asian Football Federation Gold Cup",
+          "src_event_id": "EVENT_75c667c54202819f06d41c08961db794",
+          "src_triggers": [
+            "defeating"
+          ],
+          "tgt_event_id": "EVENT_66999a5a814457bf5a292374e86c5fc7",
+          "tgt_triggers": [
+            "contested"
+          ],
+          "gold_label": 1,
+          "gold_relation_types": [
+            "PRECONDITION"
+          ],
+          "reverse_is_gold": false,
+          "src_is_causal_participant": true,
+          "tgt_is_causal_participant": true,
+          "text_order": "forward_order",
+          "min_sentence_distance": 1,
+          "min_subword_distance": 10,
+          "scores": {
+            "M0": 0.5099,
+            "M1": 0.5488,
+            "M2": 0.5101,
+            "M3": 0.4511,
+            "M4": 0.395
+          },
+          "predictions_at_dev_thr": {
+            "M0": 0,
+            "M1": 0,
+            "M2": 0,
+            "M3": 0,
+            "M4": 0
+          },
+          "reverse_scores": {
+            "M0": 0.3591,
+            "M1": 0.3732,
+            "M2": 0.3621,
+            "M3": 0.4244,
+            "M4": 0.4225
+          },
+          "context_excerpt": "[S4] India won their fourth title after defeating Bangladesh 2–0 in the finals. ... [S5] Both sides contested the finals in the 1999 edition with India coming out victorious with the same result and Bhaichung Bhutia scored in that finals as well."
+        }
+      ]
+    }
+  }
+}

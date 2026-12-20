@@ -1,0 +1,105 @@
+stage: "12"
+project_name: "Causal-Relation-Guided Masking for Intermediate Pre-training"
+description: "External Cross-Corpus Transfer Evaluation on EventStoryLine v0.9 (ESL)"
+
+dataset:
+  name: "EventStoryLine"
+  version: "v0.9"
+  source_url: "https://github.com/tommasoc80/EventStoryLine/archive/refs/heads/master.tar.gz"
+  archive_path: "data/raw/esl/EventStoryLine-master.tar.gz"
+  archive_sha256: "3b641362038d6378c222697f77b3376cda23a608c143479ca373b55e01998cbe"
+  annotated_dir: "data/raw/esl/EventStoryLine-master/annotated_data/v0.9"
+  eval_extended_dir: "data/raw/esl/EventStoryLine-master/evaluation_format/full_corpus/v0.9/event_mentions_extended"
+  license: "Creative Commons Attribution 3.0 Unported (CC BY 3.0)"
+  primary_convention: "undirected_binary_eci_v0.9_extended"
+  window_length: 512
+  window_overlap_tokens: 0
+  # Standard published ESL v0.9 topic split (Gao et al. NAACL 2019; Phu & Nguyen NAACL 2021; Cao et al. ACL 2021)
+  dev_topics: ["37", "41"]
+  cv_folds:
+    - fold: 0
+      test_topics: ["1", "3", "4", "5"]
+    - fold: 1
+      test_topics: ["7", "8", "12", "13"]
+    - fold: 2
+      test_topics: ["14", "16", "18", "19"]
+    - fold: 3
+      test_topics: ["20", "22", "23", "24"]
+    - fold: 4
+      test_topics: ["30", "32", "33", "35"]
+
+inputs:
+  maven_train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  stage9b_manifest_json: "reports/stage9b/checkpoint_manifest.json"
+  stage11_mlm_results_csv: "reports/stage11/mlm_results.csv"
+  stage10_aggregate_csv: "reports/stage10/aggregate_results.csv"
+  stage11_aggregate_csv: "reports/stage11/aggregate_results.csv"
+
+model:
+  base_checkpoint: "distilroberta-base"
+  readout_tag: "relational_h128"
+  pair_representation: "relational"
+  mlp_hidden_size: 128
+  mlp_dropout: 0.1
+  symmetric_scoring: "mean_logit"
+  pair_chunk_size: 2048
+
+conditions:
+  primary: ["M0", "M2-S11", "M7", "M8"]
+  secondary: ["M2-S9B", "M3", "M4", "M5", "M6"]
+  all: ["M0", "M2-S11", "M7", "M8", "M2-S9B", "M3", "M4", "M5", "M6"]
+  seeds: [42, 137, 2026]
+  modes: ["frozen", "finetuned"]
+
+downstream:
+  # Common locked settings verified strictly via dev-only M0 technical pilot (zero test-fold access)
+  pos_weight_mode: "fold_train_sqrt"
+  pos_weight_cap: 10.0
+  default_threshold: 0.50
+  threshold_grid_step: 0.02
+  frozen:
+    batch_size: 8
+    lr_head: 1.0e-3
+    weight_decay: 0.01
+    warmup_ratio: 0.10
+    scheduler: "linear"
+    max_grad_norm: 1.0
+    epochs: 15
+    early_stopping_patience: 4
+    fp16: true
+  finetuned:
+    microbatch_size: 4
+    grad_accum_steps: 2
+    eval_batch_size: 8
+    lr_encoder: 2.0e-5
+    lr_head: 5.0e-4
+    weight_decay: 0.01
+    warmup_ratio: 0.10
+    scheduler: "linear"
+    max_grad_norm: 1.0
+    epochs: 12
+    early_stopping_patience: 3
+    fp16: true
+
+evaluation:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 42
+  confidence_level: 0.95
+  primary_frozen_comparisons:
+    - ["M7", "M2-S11"]
+    - ["M7", "M8"]
+  secondary_comparisons:
+    - ["M8", "M2-S11"]
+    - ["M7", "M0"]
+    - ["M2-S11", "M0"]
+  masking_comparisons:
+    - ["M3", "M2-S9B"]
+    - ["M3", "M4"]
+    - ["M5", "M2-S9B"]
+    - ["M5", "M6"]
+    - ["M5", "M3"]
+
+outputs:
+  processed_dir: "data/processed/esl"
+  checkpoints_dir: "checkpoints/stage12"
+  reports_dir: "reports/stage12"

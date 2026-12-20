@@ -1,0 +1,17 @@
+{
+  "mode": "frozen",
+  "readout_tag": "relational_h128",
+  "pair_representation": "relational",
+  "mlp_hidden_size": 128,
+  "condition": "M0",
+  "seed": 2026,
+  "best_epoch": 8,
+  "epochs_run": 8,
+  "optimizer_steps_total": 1496,
+  "train_seconds": 57.841,
+  "checkpoint_dir": "checkpoints/stage9b/downstream/relational_h128/M0/frozen_seed2026",
+  "checkpoint_sha256": "52f40a7bed3ad19de1fb97b3fe3d492fa2461123d5c3af3c20b467be8b1afd1a",
+  "predictions_path": "reports/stage9b/predictions/frozen_relational_h128_M0_s2026.jsonl",
+  "nonfinite_skips": 0,
+  "reused_from": "trained_stage9b"
+}

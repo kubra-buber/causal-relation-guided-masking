@@ -1,0 +1,230 @@
+[
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "positive_directional_and_reverse_negative",
+    "description": "A within-sentence CAUSE positive directional pair (src -> tgt, label=1) shown side-by-side with its exact reverse-direction candidate (tgt -> src, label=0).",
+    "doc_id": "002383d0bd75b37bc168e24ec3b5dac3",
+    "title": "Death of Nelson Mandela",
+    "window_id": "002383d0bd75b37bc168e24ec3b5dac3__L512_O00_W000",
+    "sentence_text": "On 5 December 2013, Nelson Mandela, the first President of South Africa to be elected in a fully representative democratic election, as well as the country's first black head of state, died at the age of 95 after suffering from a prolonged respiratory infection.",
+    "src_mention": {
+      "mention_id": "929f6cdb117837f03c61cbd6ee9ca867",
+      "event_id": "EVENT_c2974285bccc80975d0b2218db8f5c17",
+      "trigger_word": "infection",
+      "window_subword_span": [
+        50,
+        51
+      ]
+    },
+    "tgt_mention": {
+      "mention_id": "81f8accfdc00f1e1ffed93287e8ad252",
+      "event_id": "EVENT_5ee38e29f4d874c81567bfa9452cab06",
+      "trigger_word": "died",
+      "window_subword_span": [
+        38,
+        39
+      ]
+    },
+    "forward_candidate": {
+      "pair_id": "002383d0bd75b37bc168e24ec3b5dac3__L512_O00_W000::929f6cdb117837f03c61cbd6ee9ca867::81f8accfdc00f1e1ffed93287e8ad252",
+      "direction": "infection -> died",
+      "label": 1,
+      "relation_types": [
+        "CAUSE"
+      ],
+      "token_distance": -12,
+      "sentence_distance": 0
+    },
+    "reverse_candidate": {
+      "pair_id": "002383d0bd75b37bc168e24ec3b5dac3__L512_O00_W000::81f8accfdc00f1e1ffed93287e8ad252::929f6cdb117837f03c61cbd6ee9ca867",
+      "direction": "died -> infection",
+      "label": 0,
+      "relation_types": [],
+      "token_distance": 12,
+      "sentence_distance": 0
+    }
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "cross_sentence_causal_relation",
+    "description": "A cross-sentence directional causal relation recoverable inside a single L=512 window.",
+    "doc_id": "002383d0bd75b37bc168e24ec3b5dac3",
+    "title": "Death of Nelson Mandela",
+    "window_id": "002383d0bd75b37bc168e24ec3b5dac3__L512_O00_W000",
+    "src_sentence_id": 0,
+    "src_sentence_text": "On 5 December 2013, Nelson Mandela, the first President of South Africa to be elected in a fully representative democratic election, as well as the country's first black head of state, died at the age of 95 after suffering from a prolonged respiratory infection.",
+    "tgt_sentence_id": 2,
+    "tgt_sentence_text": "His death was announced by then President Jacob Zuma.",
+    "pair_id": "002383d0bd75b37bc168e24ec3b5dac3__L512_O00_W000::81f8accfdc00f1e1ffed93287e8ad252::d87459dc80e24d11b0fc60acae146bb7",
+    "src_trigger": "died",
+    "tgt_trigger": "announced",
+    "src_span": [
+      38,
+      39
+    ],
+    "tgt_span": [
+      88,
+      89
+    ],
+    "label": 1,
+    "relation_types": [
+      "PRECONDITION"
+    ],
+    "sentence_distance": 2,
+    "abs_token_distance": 49
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "coreferential_mentions_to_single_event_relation",
+    "description": "Multiple mention-level positive candidate pairs belonging to coreferential event chains that aggregate via mean-logit into ONE unique document-level event pair at evaluation.",
+    "doc_id": "01f90dc45de4c6316da72483ec7dd744",
+    "title": "Hurricane Alex (2004)",
+    "src_event_id": "EVENT_cf010daeac848474c9e940f857408029",
+    "src_event_triggers": [
+      "storm",
+      "hurricane",
+      "hurricane"
+    ],
+    "tgt_event_id": "EVENT_5cbb0935c3b8aea8745f00b3ce5029c5",
+    "tgt_event_triggers": [
+      "flooding",
+      "flooding"
+    ],
+    "relation_types": [
+      "CAUSE"
+    ],
+    "num_mention_pairs_for_this_event_pair": 6,
+    "mention_pairs": [
+      {
+        "window_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000",
+        "pair_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000::fc1ce75370677cd90ee603b847252798::b67d10650462c093d14d7f93a3e443cd",
+        "src_trigger": "storm",
+        "tgt_trigger": "flooding",
+        "src_span": [
+          32,
+          33
+        ],
+        "tgt_span": [
+          196,
+          197
+        ],
+        "sentence_distance": 3
+      },
+      {
+        "window_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000",
+        "pair_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000::fc1ce75370677cd90ee603b847252798::adddc46e42b393a49255b3e6996005b9",
+        "src_trigger": "storm",
+        "tgt_trigger": "flooding",
+        "src_span": [
+          32,
+          33
+        ],
+        "tgt_span": [
+          214,
+          215
+        ],
+        "sentence_distance": 4
+      },
+      {
+        "window_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000",
+        "pair_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000::dff6715ec2097e7f4dd416a2dbfdf8c7::b67d10650462c093d14d7f93a3e443cd",
+        "src_trigger": "hurricane",
+        "tgt_trigger": "flooding",
+        "src_span": [
+          42,
+          43
+        ],
+        "tgt_span": [
+          196,
+          197
+        ],
+        "sentence_distance": 3
+      },
+      {
+        "window_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000",
+        "pair_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000::dff6715ec2097e7f4dd416a2dbfdf8c7::adddc46e42b393a49255b3e6996005b9",
+        "src_trigger": "hurricane",
+        "tgt_trigger": "flooding",
+        "src_span": [
+          42,
+          43
+        ],
+        "tgt_span": [
+          214,
+          215
+        ],
+        "sentence_distance": 4
+      },
+      {
+        "window_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000",
+        "pair_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000::7d0020ceeee6396e823a59457395f00b::b67d10650462c093d14d7f93a3e443cd",
+        "src_trigger": "hurricane",
+        "tgt_trigger": "flooding",
+        "src_span": [
+          185,
+          186
+        ],
+        "tgt_span": [
+          196,
+          197
+        ],
+        "sentence_distance": 0
+      },
+      {
+        "window_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000",
+        "pair_id": "01f90dc45de4c6316da72483ec7dd744__L512_O00_W000::7d0020ceeee6396e823a59457395f00b::adddc46e42b393a49255b3e6996005b9",
+        "src_trigger": "hurricane",
+        "tgt_trigger": "flooding",
+        "src_span": [
+          185,
+          186
+        ],
+        "tgt_span": [
+          214,
+          215
+        ],
+        "sentence_distance": 1
+      }
+    ]
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "unreachable_gold_causal_relation",
+    "description": "A gold document-level causal relation whose source and target mentions fall in different L=512 non-overlapping windows; counted as a mandatory false negative in end-to-end event-level evaluation.",
+    "doc_id": "012254f95989642b785705ee7210431c",
+    "title": "1928 Okeechobee hurricane",
+    "num_doc_windows": 2,
+    "window_doc_subword_spans": [
+      [
+        0,
+        510
+      ],
+      [
+        510,
+        588
+      ]
+    ],
+    "src_event_id": "EVENT_8e9f07d46a86eb94bf50f7b154fac6e2",
+    "src_mentions": [
+      {
+        "mention_id": "a2dff356d59c07f33d9417944fe538a0",
+        "sent_id": 1,
+        "trigger_word": "developed"
+      }
+    ],
+    "tgt_event_id": "EVENT_9105c2719275c0280fb2977a8848f7c8",
+    "tgt_mentions": [
+      {
+        "mention_id": "41cb9e597eb43c6f345620b8a488078a",
+        "sent_id": 19,
+        "trigger_word": "made"
+      }
+    ],
+    "relation_types": [
+      "PRECONDITION"
+    ],
+    "unreachable_reason": "cross_window_split",
+    "min_sentence_distance": 18,
+    "min_subword_distance": 464
+  }
+]

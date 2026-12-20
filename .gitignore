@@ -1,0 +1,50 @@
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and local secrets
+.env
+.env.*
+
+# Downloaded raw datasets and derived processed caches (must be obtained from official sources)
+data/raw/
+data/processed/
+
+# Model weights, Hugging Face caches, and saved checkpoints
+.cache/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Large prediction dumps, intermediate run records, and machine-specific logs under reports/
+reports/**/*.jsonl
+reports/**/predictions/
+reports/**/mention_predictions/
+reports/**/event_predictions/
+reports/**/mlm_records/
+reports/**/fold_records/
+reports/**/execution_log.json
+reports/**/train_step_history.json
+reports/**/raw_run_records.json
+reports/**/repr_probes_cache.json
+
+# Temporary report packaging bundles
+reports/cmpe586_final_report_overleaf.zip
+reports/final_report_overleaf/
+
+# OS, editor, and log artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log

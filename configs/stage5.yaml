@@ -1,0 +1,62 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 5
+
+inputs:
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  train_windows_jsonl: "data/processed/train_windows_L512_O00.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  internal_dev_fixed_mlm_masks_jsonl: "data/processed/internal_dev_fixed_mlm_masks_L512_O00.jsonl"
+  provenance_json: "data/processed/provenance.json"
+  # held_out_eval is NEVER loaded or accessed during Stage 5.
+
+model:
+  base_checkpoint: "distilroberta-base"
+  max_length: 512
+  expected_vocab_size: 50265
+  expected_hidden_size: 768
+  gradient_checkpointing: false
+
+masking:
+  methods: ["M1", "M2", "M3", "M4"]
+  mlm_rate: 0.15
+  event_budget_cap: 0.25
+  share_non_event_samples: true
+  corruption:
+    mask_prob: 0.80
+    random_prob: 0.10
+    keep_prob: 0.10
+
+profiling:
+  seed: 42
+  microbatch_sizes: [2, 4, 8, 16]
+  warmup_steps: 2
+  measure_steps: 10
+  fp16: true
+  test_long_window_stress: true
+
+training:
+  seed: 42
+  deferred_seeds: [137, 2026]
+  microbatch_size: 8          # Subject to GPU profiling verification
+  grad_accum_steps: 4         # Effective batch size ~= 32 windows
+  eval_batch_size: 16
+  use_length_grouped_batching: true
+  length_group_pool_multiplier: 32
+  lr: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.10
+  scheduler: "linear"
+  max_grad_norm: 1.0
+  fp16: true
+  amp_init_scale: 1024.0      # Avoids initial 65536 FP16 vocab-head overflow skips (ensuring 0 skips across M1-M4)
+  max_updates: 500
+  eval_interval: 100
+  save_milestones: false      # Primary checkpoint saved at exact 500 updates (+ resume state)
+  max_skipped_updates_allowed: 10
+  log_interval: 50
+
+outputs:
+  checkpoints_dir: "checkpoints/stage5"
+  report_dir: "reports/stage5"
+  figures_dir: "reports/stage5/figures"

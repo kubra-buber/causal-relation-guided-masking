@@ -1,0 +1,2277 @@
+[
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "both_endpoints_visible",
+    "description": "Single-window document (L=256, O=0%) containing both CAUSE/PRECONDITION endpoints completely inside the window alongside non-causal event triggers.",
+    "doc_id": "0287ebe282e6ade6f136815219b62296",
+    "title": "Operation Tidal Wave",
+    "split": "train",
+    "num_sentences": 6,
+    "num_words": 151,
+    "num_subwords": 166,
+    "original_text_excerpt": "Operation Tidal Wave was an air attack by bombers of the United States Army Air Forces (USAAF) based in Libya and Southern Italy on nine oil refineries around Ploiești, Romania on 1 August 1943, during World War II. It was a strategic bombing mission and part of the \"oil campaign\" to deny petroleum-based fuel to the Axis. The mission resulted in \"no curtailment of overall product output.\" This mission was one of the costliest for the USAAF in the European Theater, with 53 aircraft and 660 air crewmen lost. It was proportionally the most costly major Allied air raid of the war and its date was later referred to as \"Black Sunday\".",
+    "window_id": "0287ebe282e6ade6f136815219b62296__L256_O00_W000",
+    "window_max_length": 256,
+    "window_overlap_fraction": 0.0,
+    "doc_subword_span": [
+      0,
+      166
+    ],
+    "window_seq_len": 168,
+    "num_eligible_tokens": 166,
+    "window_decoded_text": "<s> Operation Tidal Wave was an air attack by bombers of the United States Army Air Forces ( USAAF ) based in Libya and Southern Italy on nine oil refineries around Ploiești , Romania on 1 August 1943 , during World War II . It was a strategic bombing mission and part of the `` oil campaign '' to deny petroleum-based fuel to the Axis . The mission resulted in `` no curtailment of overall product output . '' This mission was one of the costliest for the USAAF in the European Theater , with 53 aircraft and 660 air crewmen lost . It was proportionally the most costly major Allied air raid of the war and its date was later referred to as `` Black Sunday '' . five medals of honor and 56 distinguished service crosses along with numerous others awards were awarded to operation tidal wave crew members .</s>",
+    "complete_event_triggers_in_window": [
+      {
+        "mention_id": "e39bfac2c1873138bbff33997f72a97b",
+        "event_id": "EVENT_b5097f7f5315e57de0694eacccb9b6a8",
+        "event_type": "Attack",
+        "sent_id": 0,
+        "trigger_word": "attack",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          7,
+          8
+        ],
+        "window_subword_span": [
+          8,
+          9
+        ],
+        "window_subword_tokens": [
+          "Ġattack"
+        ]
+      },
+      {
+        "mention_id": "d77c7342e4c960dd541dd26cf8a29613",
+        "event_id": "EVENT_ddeef5e57cc15e8d1a961642c9f01ac2",
+        "event_type": "Attack",
+        "sent_id": 1,
+        "trigger_word": "bombing",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          55,
+          56
+        ],
+        "window_subword_span": [
+          56,
+          57
+        ],
+        "window_subword_tokens": [
+          "Ġbombing"
+        ]
+      },
+      {
+        "mention_id": "91937aba59d004d436e700300363cbec",
+        "event_id": "EVENT_7d4f948d419efd827dd4761a4c559e4c",
+        "event_type": "Military_operation",
+        "sent_id": 1,
+        "trigger_word": "mission",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          56,
+          57
+        ],
+        "window_subword_span": [
+          57,
+          58
+        ],
+        "window_subword_tokens": [
+          "Ġmission"
+        ]
+      },
+      {
+        "mention_id": "93c12abe44d46cdd081d2c16aabb4046",
+        "event_id": "EVENT_7c687dda7e368b95b613b5fcf91560e6",
+        "event_type": "Causation",
+        "sent_id": 2,
+        "trigger_word": "resulted in",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          77,
+          79
+        ],
+        "window_subword_span": [
+          78,
+          80
+        ],
+        "window_subword_tokens": [
+          "Ġresulted",
+          "Ġin"
+        ]
+      },
+      {
+        "mention_id": "8a509deb7f48286e3bbb7c342c292451",
+        "event_id": "EVENT_6a76b946606e566812566c66380984c7",
+        "event_type": "Earnings_and_losses",
+        "sent_id": 3,
+        "trigger_word": "lost",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          114,
+          115
+        ],
+        "window_subword_span": [
+          115,
+          116
+        ],
+        "window_subword_tokens": [
+          "Ġlost"
+        ]
+      },
+      {
+        "mention_id": "0aae6a77d5a02947ee958e089d5eefac",
+        "event_id": "EVENT_787dbd6ed1f921a5eadd61468a84eb69",
+        "event_type": "Attack",
+        "sent_id": 4,
+        "trigger_word": "raid",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          126,
+          127
+        ],
+        "window_subword_span": [
+          127,
+          128
+        ],
+        "window_subword_tokens": [
+          "Ġraid"
+        ]
+      },
+      {
+        "mention_id": "09f3442a6f3c1ac95484c85f8563d524",
+        "event_id": "EVENT_784d8e3b97dbfe75d9557e36c3699291",
+        "event_type": "Hostile_encounter",
+        "sent_id": 4,
+        "trigger_word": "war",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          129,
+          130
+        ],
+        "window_subword_span": [
+          130,
+          131
+        ],
+        "window_subword_tokens": [
+          "Ġwar"
+        ]
+      },
+      {
+        "mention_id": "d5831a5fa510bebec49c251691d36b81",
+        "event_id": "EVENT_34dc1982e9f6b2e4c5baf46c19f43162",
+        "event_type": "Name_conferral",
+        "sent_id": 4,
+        "trigger_word": "referred",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          135,
+          136
+        ],
+        "window_subword_span": [
+          136,
+          137
+        ],
+        "window_subword_tokens": [
+          "Ġreferred"
+        ]
+      }
+    ],
+    "partial_boundary_triggers_in_window": [],
+    "causal_event_positions": [
+      8,
+      115,
+      127,
+      136
+    ],
+    "other_event_positions": [
+      56,
+      57,
+      78,
+      79,
+      130
+    ],
+    "causal_relations_both_endpoints_visible": [
+      {
+        "relation_type": "CAUSE",
+        "source_event_id": "EVENT_787dbd6ed1f921a5eadd61468a84eb69",
+        "source_triggers": [
+          "raid"
+        ],
+        "target_event_id": "EVENT_6a76b946606e566812566c66380984c7",
+        "target_triggers": [
+          "lost"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "CAUSE",
+        "source_event_id": "EVENT_b5097f7f5315e57de0694eacccb9b6a8",
+        "source_triggers": [
+          "attack"
+        ],
+        "target_event_id": "EVENT_6a76b946606e566812566c66380984c7",
+        "target_triggers": [
+          "lost"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_787dbd6ed1f921a5eadd61468a84eb69",
+        "source_triggers": [
+          "raid"
+        ],
+        "target_event_id": "EVENT_34dc1982e9f6b2e4c5baf46c19f43162",
+        "target_triggers": [
+          "referred"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_b5097f7f5315e57de0694eacccb9b6a8",
+        "source_triggers": [
+          "attack"
+        ],
+        "target_event_id": "EVENT_34dc1982e9f6b2e4c5baf46c19f43162",
+        "target_triggers": [
+          "referred"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      }
+    ],
+    "causal_relations_only_one_endpoint_visible": []
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "only_one_endpoint_visible",
+    "description": "Multi-window document (L=256, O=0%) where this window contains a causal trigger whose partner endpoint lies outside the window boundary.",
+    "doc_id": "005361bb66c5c05f176477f07f97be2e",
+    "title": "Hurricane Bertha (2014)",
+    "split": "train",
+    "num_sentences": 20,
+    "num_words": 403,
+    "num_subwords": 453,
+    "original_text_excerpt": "Hurricane Bertha was an unusual tropical cyclone in early August 2014 that attained minimal hurricane status, despite having a disheveled appearance and a relatively high atmospheric pressure. On July 26, a tropical wave south of the Cape Verde Islands was monitored for possible tropical cyclogenesis. Over the following days, it slowly developed and acquired gale-force winds and enough convection to be designated as \"Tropical Storm Bertha\" early on August 1. A mostly disorganized cyclone, Bertha quickly moved across the Lesser Antilles, clipping the northern end of Martinique, later that day. During its trek across the eastern Caribbean Sea, its circulation became severely disrupted and it may have degenerated into a tropical wave.",
+    "window_id": "005361bb66c5c05f176477f07f97be2e__L256_O00_W001",
+    "window_max_length": 256,
+    "window_overlap_fraction": 0.0,
+    "doc_subword_span": [
+      254,
+      453
+    ],
+    "window_seq_len": 201,
+    "num_eligible_tokens": 199,
+    "window_decoded_text": "<s> well to the south of Nova Scotia . The remnant system raced eastward across the Atlantic and later struck the United Kingdom on August 10 . Once over the North Sea , the storm stalled for a few days before resuming its eastward track . It was last noted around the Baltic Sea on August 16 . As a tropical cyclone , Bertha 's impact was relatively minor . Widespread power outages occurred along its path but no major damage or loss of life took place . Enhanced swells and rip currents associated with the hurricane resulted in three fatalities and dozens of rescues along the East Coast of the United States . After becoming an extratropical system , it had significant effects in Western Europe . Particularly hard hit was the United Kingdom , where wind gusts reached . Unseasonably heavy rains triggered widespread flooding which shut down roads and prompted evacuations . One fatality took place offshore . On mainland Europe , a small tornado outbreak resulted in scattered structural damage in Belgium , France , and Germany .</s>",
+    "complete_event_triggers_in_window": [
+      {
+        "mention_id": "d174eeb4229b2ffd4bf066cffde1d433",
+        "event_id": "EVENT_8fc9c97e1f39b709045939732420dc5f",
+        "event_type": "Competition",
+        "sent_id": 9,
+        "trigger_word": "raced",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          265,
+          266
+        ],
+        "window_subword_span": [
+          12,
+          13
+        ],
+        "window_subword_tokens": [
+          "Ġraced"
+        ]
+      },
+      {
+        "mention_id": "b3fe69ba594e33da93c01477342f700a",
+        "event_id": "EVENT_f21f3058cef9ec3cdc9b3c2400d3937a",
+        "event_type": "Destroying",
+        "sent_id": 9,
+        "trigger_word": "struck",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          273,
+          274
+        ],
+        "window_subword_span": [
+          20,
+          21
+        ],
+        "window_subword_tokens": [
+          "Ġstruck"
+        ]
+      },
+      {
+        "mention_id": "2c24730e1ae82e0026dc939e2ea534b1",
+        "event_id": "EVENT_d06dd3106a7265ea372d7f76cae1c603",
+        "event_type": "Temporary_stay",
+        "sent_id": 10,
+        "trigger_word": "stalled",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          289,
+          290
+        ],
+        "window_subword_span": [
+          36,
+          37
+        ],
+        "window_subword_tokens": [
+          "Ġstalled"
+        ]
+      },
+      {
+        "mention_id": "85973f55cc9a872f9667b24a21b860e0",
+        "event_id": "EVENT_4cdf64760e028a195a73649c3efa6ddb",
+        "event_type": "Coming_to_be",
+        "sent_id": 13,
+        "trigger_word": "occurred",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          334,
+          335
+        ],
+        "window_subword_span": [
+          81,
+          82
+        ],
+        "window_subword_tokens": [
+          "Ġoccurred"
+        ]
+      },
+      {
+        "mention_id": "37ea5b6910816b7b6ee2c7e4d9dac092",
+        "event_id": "EVENT_9f934bb1ed8c89d091fd0203524d4102",
+        "event_type": "Process_start",
+        "sent_id": 13,
+        "trigger_word": "took place",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          346,
+          348
+        ],
+        "window_subword_span": [
+          93,
+          95
+        ],
+        "window_subword_tokens": [
+          "Ġtook",
+          "Ġplace"
+        ]
+      },
+      {
+        "mention_id": "a06ba0bb41e76a3daa5af17239e71d3f",
+        "event_id": "EVENT_d28279382a7d839fd457f4fbe1a1ef3a",
+        "event_type": "Causation",
+        "sent_id": 14,
+        "trigger_word": "resulted in",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          359,
+          361
+        ],
+        "window_subword_span": [
+          106,
+          108
+        ],
+        "window_subword_tokens": [
+          "Ġresulted",
+          "Ġin"
+        ]
+      },
+      {
+        "mention_id": "9974584830e248bdaa05dcb2cb8b0926",
+        "event_id": "EVENT_c8f7973c5e0857d8b567a85bcfc9414b",
+        "event_type": "Causation",
+        "sent_id": 17,
+        "trigger_word": "triggered",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          413,
+          414
+        ],
+        "window_subword_span": [
+          160,
+          161
+        ],
+        "window_subword_tokens": [
+          "Ġtriggered"
+        ]
+      },
+      {
+        "mention_id": "d29d4badb1450f0b8ef56b75894aa13e",
+        "event_id": "EVENT_a7c64514afe59ea46ffa68db6727c3c0",
+        "event_type": "Process_start",
+        "sent_id": 18,
+        "trigger_word": "took place",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          428,
+          430
+        ],
+        "window_subword_span": [
+          175,
+          177
+        ],
+        "window_subword_tokens": [
+          "Ġtook",
+          "Ġplace"
+        ]
+      },
+      {
+        "mention_id": "1857d376286abefc6c3703b6f3980eea",
+        "event_id": "EVENT_f069b092d978f36d93886b1421d37f3d",
+        "event_type": "Causation",
+        "sent_id": 19,
+        "trigger_word": "resulted in",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          440,
+          442
+        ],
+        "window_subword_span": [
+          187,
+          189
+        ],
+        "window_subword_tokens": [
+          "Ġresulted",
+          "Ġin"
+        ]
+      }
+    ],
+    "partial_boundary_triggers_in_window": [],
+    "causal_event_positions": [
+      12,
+      20,
+      36
+    ],
+    "other_event_positions": [
+      81,
+      93,
+      94,
+      106,
+      107,
+      160,
+      175,
+      176,
+      187,
+      188
+    ],
+    "causal_relations_both_endpoints_visible": [],
+    "causal_relations_only_one_endpoint_visible": [
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_eeaea73d831389b4b4895fb4b2ca1c5d",
+        "source_triggers": [
+          "developed"
+        ],
+        "target_event_id": "EVENT_8fc9c97e1f39b709045939732420dc5f",
+        "target_triggers": [
+          "raced"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_eeaea73d831389b4b4895fb4b2ca1c5d",
+        "source_triggers": [
+          "developed"
+        ],
+        "target_event_id": "EVENT_d06dd3106a7265ea372d7f76cae1c603",
+        "target_triggers": [
+          "stalled"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_eeaea73d831389b4b4895fb4b2ca1c5d",
+        "source_triggers": [
+          "developed"
+        ],
+        "target_event_id": "EVENT_f21f3058cef9ec3cdc9b3c2400d3937a",
+        "target_triggers": [
+          "struck"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      }
+    ]
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "window_boundary_partial_causal_trigger",
+    "description": "Real window-boundary split (L=256, O=0%) where a multi-subword causal trigger straddles the window boundary (tracked as partial and excluded from eligible causal targets) and is recovered intact under 25% overlap.",
+    "doc_id": "2021789281e691124d8f575106b3411a",
+    "title": "Bijeljina massacre",
+    "split": "train",
+    "num_sentences": 23,
+    "num_words": 596,
+    "num_subwords": 783,
+    "original_text_excerpt": "The Bijeljina massacre involved the killing of between 48 and 78 civilians by Serb paramilitary groups in Bijeljina on 1–2 April 1992 during the Bosnian War. The majority of those killed were Bosniaks (or Bosnian Muslims). Members of other ethnicities were also killed, such as Serbs deemed disloyal by the local authorities. The killing was committed by a local paramilitary group known as Mirko's Chetniks and by the Serb Volunteer Guard (SDG, also known as Arkan's Tigers), a Serbia-based paramilitary group led by Željko Ražnatović (aka Arkan). The SDG were under the command of the Yugoslav People's Army (JNA), which was controlled by Serbian President Slobodan Milošević.",
+    "window_id": "2021789281e691124d8f575106b3411a__L256_O00_W001",
+    "window_max_length": 256,
+    "window_overlap_fraction": 0.0,
+    "doc_subword_span": [
+      254,
+      508
+    ],
+    "window_seq_len": 256,
+    "num_eligible_tokens": 254,
+    "window_decoded_text": "<s>ak Patriotic League paramilitary group had been established in response to the Bosnian Serb proclamation . On 31 March , the Patriotic League in Bijeljina was provoked into fighting by local Serbs and the SDG . On 1–2 April , the SDG and the JNA took over Bijeljina with little resistance ; murders , rapes , house searches , and pillaging followed . These actions were described as genocidal by the historian Professor Eric D. Weitz of the City College of New York . Professor Michael Sells of the University of Chicago concluded that they were carried out to erase the cultural history of the Bosniak people of Bijeljina . Around 3 April , Serb forces removed the bodies of those massacred in anticipation of the arrival of a Bosnian government delegation tasked with investigating what had transpired . The International Criminal Tribunal for the former Yugoslavia ( ICTY ) and the Serbian War Crimes Prosecutor 's Office were able to verify between 48 and 78 deaths . Post-war investigations have documented the deaths of a little over 250 civilian of all ethnicities in the Bijeljina municipality during the course of the war . After the massacre , a campaign of mass ethnic cleansing of non-Serbs was carried</s>",
+    "complete_event_triggers_in_window": [
+      {
+        "mention_id": "f56676669170bcbece5e359934a465ac",
+        "event_id": "EVENT_ec7e1d76e8e06def6868ff2d97093b85",
+        "event_type": "Creating",
+        "sent_id": 7,
+        "trigger_word": "established",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          262,
+          263
+        ],
+        "window_subword_span": [
+          9,
+          10
+        ],
+        "window_subword_tokens": [
+          "Ġestablished"
+        ]
+      },
+      {
+        "mention_id": "6167e552e6ddf41c5f068cc0e35ad9b3",
+        "event_id": "EVENT_629a3135286eeb20a7a5956670802bde",
+        "event_type": "Response",
+        "sent_id": 7,
+        "trigger_word": "response",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          264,
+          265
+        ],
+        "window_subword_span": [
+          11,
+          12
+        ],
+        "window_subword_tokens": [
+          "Ġresponse"
+        ]
+      },
+      {
+        "mention_id": "1f7e005f37ff4a83f4e406b992aa8c0b",
+        "event_id": "EVENT_5b09a5eb21fec6e737f98bacebcf9a37",
+        "event_type": "Causation",
+        "sent_id": 8,
+        "trigger_word": "provoked",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          288,
+          289
+        ],
+        "window_subword_span": [
+          35,
+          36
+        ],
+        "window_subword_tokens": [
+          "Ġprovoked"
+        ]
+      },
+      {
+        "mention_id": "389d9d003aaa67d33e4eaf979c442e60",
+        "event_id": "EVENT_f47226433ffab53b171c93cfd73118c9",
+        "event_type": "Hostile_encounter",
+        "sent_id": 8,
+        "trigger_word": "fighting",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          290,
+          291
+        ],
+        "window_subword_span": [
+          37,
+          38
+        ],
+        "window_subword_tokens": [
+          "Ġfighting"
+        ]
+      },
+      {
+        "mention_id": "59824815c027149d5ebd23f109481d33",
+        "event_id": "EVENT_5d40e0f8259f17413476d673b7bbecad",
+        "event_type": "Conquering",
+        "sent_id": 9,
+        "trigger_word": "took over",
+        "is_causal_participant": true,
+        "causal_role": "both",
+        "doc_subword_span": [
+          313,
+          315
+        ],
+        "window_subword_span": [
+          60,
+          62
+        ],
+        "window_subword_tokens": [
+          "Ġtook",
+          "Ġover"
+        ]
+      },
+      {
+        "mention_id": "ffcc53fd188a08cc453f491741ff71cb",
+        "event_id": "EVENT_530f4b351d98fba993cfdd68a0e77c65",
+        "event_type": "Scrutiny",
+        "sent_id": 9,
+        "trigger_word": "searches",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          329,
+          330
+        ],
+        "window_subword_span": [
+          76,
+          77
+        ],
+        "window_subword_tokens": [
+          "Ġsearches"
+        ]
+      },
+      {
+        "mention_id": "5c75f37449bc3d8f240a7181b36549c7",
+        "event_id": "EVENT_c2c07071e6a5c634f0937cb2c46495c8",
+        "event_type": "Robbery",
+        "sent_id": 9,
+        "trigger_word": "pillaging",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          332,
+          334
+        ],
+        "window_subword_span": [
+          79,
+          81
+        ],
+        "window_subword_tokens": [
+          "Ġpill",
+          "aging"
+        ]
+      },
+      {
+        "mention_id": "d5e9e018380f1378e8e4d7cef79479e0",
+        "event_id": "EVENT_b9cd24b0880eb21bdfc181317e42917e",
+        "event_type": "Statement",
+        "sent_id": 10,
+        "trigger_word": "described",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          339,
+          340
+        ],
+        "window_subword_span": [
+          86,
+          87
+        ],
+        "window_subword_tokens": [
+          "Ġdescribed"
+        ]
+      },
+      {
+        "mention_id": "6c0bff8477eb1e5b05be3394d17c24e2",
+        "event_id": "EVENT_d1ae2ea3d5b1b0defc0c052d6cd0894d",
+        "event_type": "Process_end",
+        "sent_id": 11,
+        "trigger_word": "concluded",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          370,
+          371
+        ],
+        "window_subword_span": [
+          117,
+          118
+        ],
+        "window_subword_tokens": [
+          "Ġconcluded"
+        ]
+      },
+      {
+        "mention_id": "d89e0af419516372f94e2ed982c83240",
+        "event_id": "EVENT_e78714df7f6bc17c88f3ef177af5aa57",
+        "event_type": "Action",
+        "sent_id": 11,
+        "trigger_word": "carried out",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          374,
+          376
+        ],
+        "window_subword_span": [
+          121,
+          123
+        ],
+        "window_subword_tokens": [
+          "Ġcarried",
+          "Ġout"
+        ]
+      },
+      {
+        "mention_id": "6acc76bb455ff66c3c7442fa8fba3688",
+        "event_id": "EVENT_53c0add2ab1456db85531d814488f517",
+        "event_type": "Emptying",
+        "sent_id": 11,
+        "trigger_word": "erase",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          377,
+          378
+        ],
+        "window_subword_span": [
+          124,
+          125
+        ],
+        "window_subword_tokens": [
+          "Ġerase"
+        ]
+      },
+      {
+        "mention_id": "9548e1e7f1157b7b6938a750fea03745",
+        "event_id": "EVENT_36c027307781a3e1b1375819dfe0043c",
+        "event_type": "Removing",
+        "sent_id": 12,
+        "trigger_word": "removed",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          401,
+          402
+        ],
+        "window_subword_span": [
+          148,
+          149
+        ],
+        "window_subword_tokens": [
+          "Ġremoved"
+        ]
+      },
+      {
+        "mention_id": "8981dfda80e77ffda7cd0d954a35fbf1",
+        "event_id": "EVENT_9950a7a3ea34b582a1cc9d8fa6f3ceca",
+        "event_type": "Killing",
+        "sent_id": 12,
+        "trigger_word": "massacred",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          406,
+          408
+        ],
+        "window_subword_span": [
+          153,
+          155
+        ],
+        "window_subword_tokens": [
+          "Ġmassac",
+          "red"
+        ]
+      },
+      {
+        "mention_id": "a98d743c61f283b8b8ee6a9f47c24b8b",
+        "event_id": "EVENT_f7a43b1febbb43feba5dd93758facbdb",
+        "event_type": "Arriving",
+        "sent_id": 12,
+        "trigger_word": "arrival",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          412,
+          413
+        ],
+        "window_subword_span": [
+          159,
+          160
+        ],
+        "window_subword_tokens": [
+          "Ġarrival"
+        ]
+      },
+      {
+        "mention_id": "ec47be39771563b3e6794801bbb6a61b",
+        "event_id": "EVENT_bf0aea2e4accec39bb8321be3b3180de",
+        "event_type": "Motion",
+        "sent_id": 12,
+        "trigger_word": "tasked",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          419,
+          420
+        ],
+        "window_subword_span": [
+          166,
+          167
+        ],
+        "window_subword_tokens": [
+          "Ġtasked"
+        ]
+      },
+      {
+        "mention_id": "d2dc356d0ad5ba83c462b258f754493a",
+        "event_id": "EVENT_b69004f5cbb641f66177302357876297",
+        "event_type": "Research",
+        "sent_id": 12,
+        "trigger_word": "investigating",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          421,
+          422
+        ],
+        "window_subword_span": [
+          168,
+          169
+        ],
+        "window_subword_tokens": [
+          "Ġinvestigating"
+        ]
+      },
+      {
+        "mention_id": "42ab3719273a5b97b79788dd3660cd6b",
+        "event_id": "EVENT_9b2f6095641e4b8026e00b895bc80358",
+        "event_type": "Coming_to_be",
+        "sent_id": 12,
+        "trigger_word": "transpired",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          424,
+          425
+        ],
+        "window_subword_span": [
+          171,
+          172
+        ],
+        "window_subword_tokens": [
+          "Ġtranspired"
+        ]
+      },
+      {
+        "mention_id": "8006f0f3d222d2e123acfbaa1e11e9c4",
+        "event_id": "EVENT_bb1879042860f65bd5aba5c2721b7a6f",
+        "event_type": "Check",
+        "sent_id": 13,
+        "trigger_word": "verify",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          451,
+          452
+        ],
+        "window_subword_span": [
+          198,
+          199
+        ],
+        "window_subword_tokens": [
+          "Ġverify"
+        ]
+      },
+      {
+        "mention_id": "090392dab61253844fbd92180e20b91d",
+        "event_id": "EVENT_f45537323852d67b057e8985d20d79ae",
+        "event_type": "Death",
+        "sent_id": 13,
+        "trigger_word": "deaths",
+        "is_causal_participant": true,
+        "causal_role": "both",
+        "doc_subword_span": [
+          456,
+          457
+        ],
+        "window_subword_span": [
+          203,
+          204
+        ],
+        "window_subword_tokens": [
+          "Ġdeaths"
+        ]
+      },
+      {
+        "mention_id": "fa0947150085b651ac61520deadcd531",
+        "event_id": "EVENT_c5ef92260b7052a0e4ef5ef74df8d882",
+        "event_type": "Scrutiny",
+        "sent_id": 14,
+        "trigger_word": "investigations",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          461,
+          462
+        ],
+        "window_subword_span": [
+          208,
+          209
+        ],
+        "window_subword_tokens": [
+          "Ġinvestigations"
+        ]
+      },
+      {
+        "mention_id": "b1dfb3825251d9cc69744a84da6460d2",
+        "event_id": "EVENT_e3eea353d10e323ae5ab8c6746d54cf4",
+        "event_type": "Recording",
+        "sent_id": 14,
+        "trigger_word": "documented",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          463,
+          464
+        ],
+        "window_subword_span": [
+          210,
+          211
+        ],
+        "window_subword_tokens": [
+          "Ġdocumented"
+        ]
+      }
+    ],
+    "partial_boundary_triggers_in_window": [
+      {
+        "mention_id": "39037be8be45dcdec58b93fe1fd60cea",
+        "event_id": "EVENT_2cffc353c28eb39445e2de21b80320de",
+        "trigger_word": "carried out",
+        "is_causal_participant": true,
+        "doc_subword_span": [
+          507,
+          509
+        ],
+        "window_subword_span_clipped": [
+          254,
+          255
+        ],
+        "window_subword_tokens_clipped": [
+          "Ġcarried"
+        ]
+      }
+    ],
+    "causal_event_positions": [
+      37,
+      60,
+      61,
+      76,
+      79,
+      80,
+      86,
+      121,
+      122,
+      124,
+      159,
+      168,
+      198,
+      203,
+      208
+    ],
+    "other_event_positions": [
+      9,
+      11,
+      35,
+      117,
+      148,
+      153,
+      154,
+      166,
+      171,
+      210
+    ],
+    "causal_relations_both_endpoints_visible": [
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_5d40e0f8259f17413476d673b7bbecad",
+        "source_triggers": [
+          "took over"
+        ],
+        "target_event_id": "EVENT_530f4b351d98fba993cfdd68a0e77c65",
+        "target_triggers": [
+          "searches"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_5d40e0f8259f17413476d673b7bbecad",
+        "source_triggers": [
+          "took over"
+        ],
+        "target_event_id": "EVENT_c2c07071e6a5c634f0937cb2c46495c8",
+        "target_triggers": [
+          "pillaging"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_e78714df7f6bc17c88f3ef177af5aa57",
+        "source_triggers": [
+          "carried out"
+        ],
+        "target_event_id": "EVENT_53c0add2ab1456db85531d814488f517",
+        "target_triggers": [
+          "erase"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_f45537323852d67b057e8985d20d79ae",
+        "source_triggers": [
+          "deaths"
+        ],
+        "target_event_id": "EVENT_bb1879042860f65bd5aba5c2721b7a6f",
+        "target_triggers": [
+          "verify"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_f47226433ffab53b171c93cfd73118c9",
+        "source_triggers": [
+          "fighting"
+        ],
+        "target_event_id": "EVENT_530f4b351d98fba993cfdd68a0e77c65",
+        "target_triggers": [
+          "searches"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_f47226433ffab53b171c93cfd73118c9",
+        "source_triggers": [
+          "fighting"
+        ],
+        "target_event_id": "EVENT_5d40e0f8259f17413476d673b7bbecad",
+        "target_triggers": [
+          "took over"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_f47226433ffab53b171c93cfd73118c9",
+        "source_triggers": [
+          "fighting"
+        ],
+        "target_event_id": "EVENT_c2c07071e6a5c634f0937cb2c46495c8",
+        "target_triggers": [
+          "pillaging"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_f7a43b1febbb43feba5dd93758facbdb",
+        "source_triggers": [
+          "arrival"
+        ],
+        "target_event_id": "EVENT_b69004f5cbb641f66177302357876297",
+        "target_triggers": [
+          "investigating"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      }
+    ],
+    "causal_relations_only_one_endpoint_visible": [
+      {
+        "relation_type": "CAUSE",
+        "source_event_id": "EVENT_577881efcbddd9bfe53de306e5fe0f56",
+        "source_triggers": [
+          "massacre"
+        ],
+        "target_event_id": "EVENT_f45537323852d67b057e8985d20d79ae",
+        "target_triggers": [
+          "deaths"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_248d2dd6c9d6b9a364428e52c532c0a5",
+        "source_triggers": [
+          "killing",
+          "killing"
+        ],
+        "target_event_id": "EVENT_b9cd24b0880eb21bdfc181317e42917e",
+        "target_triggers": [
+          "described"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_577881efcbddd9bfe53de306e5fe0f56",
+        "source_triggers": [
+          "massacre"
+        ],
+        "target_event_id": "EVENT_b9cd24b0880eb21bdfc181317e42917e",
+        "target_triggers": [
+          "described"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_577881efcbddd9bfe53de306e5fe0f56",
+        "source_triggers": [
+          "massacre"
+        ],
+        "target_event_id": "EVENT_bb1879042860f65bd5aba5c2721b7a6f",
+        "target_triggers": [
+          "verify"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_577881efcbddd9bfe53de306e5fe0f56",
+        "source_triggers": [
+          "massacre"
+        ],
+        "target_event_id": "EVENT_c5ef92260b7052a0e4ef5ef74df8d882",
+        "target_triggers": [
+          "investigations"
+        ],
+        "source_complete_in_window": false,
+        "target_complete_in_window": true
+      }
+    ],
+    "overlap_25pct_recovery_window": {
+      "window_id": "2021789281e691124d8f575106b3411a__L256_O25_W002",
+      "doc_subword_span": [
+        380,
+        634
+      ],
+      "recovered_complete_mentions": [
+        {
+          "mention_id": "39037be8be45dcdec58b93fe1fd60cea",
+          "trigger_word": "carried out",
+          "window_subword_span": [
+            128,
+            130
+          ],
+          "window_subword_tokens": [
+            "Ġcarried",
+            "Ġout"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "real_maven_ere_train_split",
+    "category": "multiword_multisubword_and_coreference_propagation",
+    "description": "Real alignment example (L=512, O=0%) featuring both a multi-word/multi-subword causal trigger and a coreferential causal event (>=3 mentions) demonstrating event-to-mention causal label propagation and exact word_ids() subword alignment.",
+    "doc_id": "a8ae62ba958ec0f2e2e99277c1c4ca63",
+    "title": "2013 Shahbag protests",
+    "split": "train",
+    "num_sentences": 14,
+    "num_words": 311,
+    "num_subwords": 366,
+    "original_text_excerpt": "On 5 February 2013, protests began in Shahbag, Bangladesh following demands for capital punishment for Abdul Quader Mollah, who had been sentenced to life imprisonment, and for others convicted of war crimes by the International Crimes Tribunal of Bangladesh. On that day, the International Crimes Tribunal had sentenced Mollah to life in prison after he was convicted on five of six counts of war crimes. Later demands included banning the Bangladesh Jamaat-e-Islami party from politics including election and a boycott of institutions supporting (or affiliated with) the party. Protesters considered Mollah's sentence too lenient, given his crimes. Bloggers and online activists called for additional protests at Shahbag.",
+    "window_id": "a8ae62ba958ec0f2e2e99277c1c4ca63__L512_O00_W000",
+    "window_max_length": 512,
+    "window_overlap_fraction": 0.0,
+    "doc_subword_span": [
+      0,
+      366
+    ],
+    "window_seq_len": 368,
+    "num_eligible_tokens": 366,
+    "window_decoded_text": "<s> On 5 February 2013 , protests began in Shahbag , Bangladesh following demands for capital punishment for Abdul Quader Mollah , who had been sentenced to life imprisonment , and for others convicted of war crimes by the International Crimes Tribunal of Bangladesh . On that day , the International Crimes Tribunal had sentenced Mollah to life in prison after he was convicted on five of six counts of war crimes . Later demands included banning the Bangladesh Jamaat-e-Islami party from politics including election and a boycott of institutions supporting ( or affiliated with ) the party . Protesters considered Mollah 's sentence too lenient , given his crimes . Bloggers and online activists called for additional protests at Shahbag . Tens of thousands of people joined the demonstration , which gave rise to protests across the country . A counter-protest , questioning the validity of the tribunal and the protest movement and demanding release of those accused and convicted , was launched by Jamaat-e-Islami as its leaders were the majority of those first identified for trial . the bangladesh nationalist party ( bnp ) initially expressed its support for jamaat-e-islami , a political ally . But , the BNP cautiously welcomed the Shahbag protest , while warning the government not to make political mileage from a movement demanding capital punishment for war criminals . During the protests , Ahmed Rajib Haider was killed outside his house . On 1 March , five students of North South University were arrested who 'confessed ' involvement in Rajib 's killing . On 27 February 2013 , the tribunal convicted Delwar Hossain Sayeedi of war crimes and sentenced him to death . Jamaat followers protested and there were violent clashes with police . About 60 people were killed in the confrontations ; most were Jamaat-Shibir activists , and others were police and civilians .</s>",
+    "complete_event_triggers_in_window": [
+      {
+        "mention_id": "e53c367e4930b8d9718110816c8c29f9",
+        "event_id": "EVENT_d3a9b09f71096b82b9b4b14514bd64fc",
+        "event_type": "Judgment_communication",
+        "sent_id": 0,
+        "trigger_word": "protests",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          5,
+          6
+        ],
+        "window_subword_span": [
+          6,
+          7
+        ],
+        "window_subword_tokens": [
+          "Ġprotests"
+        ]
+      },
+      {
+        "mention_id": "c3c35a2219deedfa2243cbb88f1e5530",
+        "event_id": "EVENT_93d104124b004945486f71b4b3c3e190",
+        "event_type": "Process_start",
+        "sent_id": 0,
+        "trigger_word": "began",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          6,
+          7
+        ],
+        "window_subword_span": [
+          7,
+          8
+        ],
+        "window_subword_tokens": [
+          "Ġbegan"
+        ]
+      },
+      {
+        "mention_id": "7b7fde25976d717253c3a3862f4b722d",
+        "event_id": "EVENT_520c28b1566c5e93304ecc869b3d0558",
+        "event_type": "Rewards_and_punishments",
+        "sent_id": 0,
+        "trigger_word": "punishment",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          16,
+          17
+        ],
+        "window_subword_span": [
+          17,
+          18
+        ],
+        "window_subword_tokens": [
+          "Ġpunishment"
+        ]
+      },
+      {
+        "mention_id": "f2e75069c84fac7b0e2d25e7d540507c",
+        "event_id": "EVENT_db1b0bea054aa052c4e3ff3f78de2f95",
+        "event_type": "Legality",
+        "sent_id": 0,
+        "trigger_word": "sentenced",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          27,
+          28
+        ],
+        "window_subword_span": [
+          28,
+          29
+        ],
+        "window_subword_tokens": [
+          "Ġsentenced"
+        ]
+      },
+      {
+        "mention_id": "978002bb3d7aa163006e2bbe4269dc71",
+        "event_id": "EVENT_2b561d24b6d2c8214f99e0d9e382ba0f",
+        "event_type": "Legality",
+        "sent_id": 0,
+        "trigger_word": "convicted",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          35,
+          36
+        ],
+        "window_subword_span": [
+          36,
+          37
+        ],
+        "window_subword_tokens": [
+          "Ġconvicted"
+        ]
+      },
+      {
+        "mention_id": "3cf61f56de13ad768e2ab15971db3070",
+        "event_id": "EVENT_db1b0bea054aa052c4e3ff3f78de2f95",
+        "event_type": "Legality",
+        "sent_id": 1,
+        "trigger_word": "sentenced",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          56,
+          57
+        ],
+        "window_subword_span": [
+          57,
+          58
+        ],
+        "window_subword_tokens": [
+          "Ġsentenced"
+        ]
+      },
+      {
+        "mention_id": "b6f9e62df457f6809bf58509a6027819",
+        "event_id": "EVENT_075e52c1fd01799224093ab2079beef7",
+        "event_type": "Legality",
+        "sent_id": 1,
+        "trigger_word": "convicted",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          66,
+          67
+        ],
+        "window_subword_span": [
+          67,
+          68
+        ],
+        "window_subword_tokens": [
+          "Ġconvicted"
+        ]
+      },
+      {
+        "mention_id": "ff495db6f025b48e377f3a2ea405c173",
+        "event_id": "EVENT_e603aafc1d9aeedbed7b2826688f65e5",
+        "event_type": "Preventing_or_letting",
+        "sent_id": 2,
+        "trigger_word": "banning",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          79,
+          80
+        ],
+        "window_subword_span": [
+          80,
+          81
+        ],
+        "window_subword_tokens": [
+          "Ġbanning"
+        ]
+      },
+      {
+        "mention_id": "6d2ae8963d706102ef137277b08b01c6",
+        "event_id": "EVENT_fe1ab3949464f189780d8ce70b3396af",
+        "event_type": "Change_of_leadership",
+        "sent_id": 2,
+        "trigger_word": "election",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          93,
+          94
+        ],
+        "window_subword_span": [
+          94,
+          95
+        ],
+        "window_subword_tokens": [
+          "Ġelection"
+        ]
+      },
+      {
+        "mention_id": "50ff5ba706e791673d35d28ec7e758c8",
+        "event_id": "EVENT_dd393cb68dd2a739851dd705201f1880",
+        "event_type": "Agree_or_refuse_to_act",
+        "sent_id": 2,
+        "trigger_word": "boycott",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          96,
+          97
+        ],
+        "window_subword_span": [
+          97,
+          98
+        ],
+        "window_subword_tokens": [
+          "Ġboycott"
+        ]
+      },
+      {
+        "mention_id": "5b37312c91bd114aff2cbeba55da6c71",
+        "event_id": "EVENT_db1b0bea054aa052c4e3ff3f78de2f95",
+        "event_type": "Legality",
+        "sent_id": 3,
+        "trigger_word": "sentence",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          114,
+          115
+        ],
+        "window_subword_span": [
+          115,
+          116
+        ],
+        "window_subword_tokens": [
+          "Ġsentence"
+        ]
+      },
+      {
+        "mention_id": "f4ea6fdf6d9077092c522f000275a280",
+        "event_id": "EVENT_16f01743da4192fa06cf5c79e29017b4",
+        "event_type": "Committing_crime",
+        "sent_id": 3,
+        "trigger_word": "crimes",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          121,
+          122
+        ],
+        "window_subword_span": [
+          122,
+          123
+        ],
+        "window_subword_tokens": [
+          "Ġcrimes"
+        ]
+      },
+      {
+        "mention_id": "6898816f252a525d90ea3bb7068d3983",
+        "event_id": "EVENT_9b5e04b2546f2f9cf2525ca2aa804c1f",
+        "event_type": "Request",
+        "sent_id": 4,
+        "trigger_word": "called",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          128,
+          129
+        ],
+        "window_subword_span": [
+          129,
+          130
+        ],
+        "window_subword_tokens": [
+          "Ġcalled"
+        ]
+      },
+      {
+        "mention_id": "a2b223debaeb9af4112c775fbdd7b704",
+        "event_id": "EVENT_788d91f9b08361e8ef6ec40dd84dc982",
+        "event_type": "Judgment_communication",
+        "sent_id": 4,
+        "trigger_word": "protests",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          131,
+          132
+        ],
+        "window_subword_span": [
+          132,
+          133
+        ],
+        "window_subword_tokens": [
+          "Ġprotests"
+        ]
+      },
+      {
+        "mention_id": "dc1df3d99ac89ee11a5ecf6e0b603e52",
+        "event_id": "EVENT_bf2ec9d1e86541dc5721c99a313f9941",
+        "event_type": "Participation",
+        "sent_id": 5,
+        "trigger_word": "joined",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          141,
+          142
+        ],
+        "window_subword_span": [
+          142,
+          143
+        ],
+        "window_subword_tokens": [
+          "Ġjoined"
+        ]
+      },
+      {
+        "mention_id": "3eb81713d220481d4ba104eee4370bd4",
+        "event_id": "EVENT_3dc47db515de99378df36eecb9c75ed6",
+        "event_type": "Social_event",
+        "sent_id": 5,
+        "trigger_word": "demonstration",
+        "is_causal_participant": true,
+        "causal_role": "both",
+        "doc_subword_span": [
+          143,
+          144
+        ],
+        "window_subword_span": [
+          144,
+          145
+        ],
+        "window_subword_tokens": [
+          "Ġdemonstration"
+        ]
+      },
+      {
+        "mention_id": "7c4bf3e90df1b55f0620967a5658a9fb",
+        "event_id": "EVENT_b6d58bb72570e78c5dd5db8a294bca87",
+        "event_type": "Cause_to_make_progress",
+        "sent_id": 5,
+        "trigger_word": "gave rise to",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          146,
+          149
+        ],
+        "window_subword_span": [
+          147,
+          150
+        ],
+        "window_subword_tokens": [
+          "Ġgave",
+          "Ġrise",
+          "Ġto"
+        ]
+      },
+      {
+        "mention_id": "ec4d840b2aa524799a8c97d79059a0d6",
+        "event_id": "EVENT_d22f8b8eb827401e3e6ea348d4f8fed9",
+        "event_type": "Judgment_communication",
+        "sent_id": 5,
+        "trigger_word": "protests",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          149,
+          150
+        ],
+        "window_subword_span": [
+          150,
+          151
+        ],
+        "window_subword_tokens": [
+          "Ġprotests"
+        ]
+      },
+      {
+        "mention_id": "87d06d39ced5a7b9d06cae1330279bf4",
+        "event_id": "EVENT_f1632fec6e68adebccfe73594a86f423",
+        "event_type": "Judgment_communication",
+        "sent_id": 6,
+        "trigger_word": "counter-protest",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          155,
+          159
+        ],
+        "window_subword_span": [
+          156,
+          160
+        ],
+        "window_subword_tokens": [
+          "Ġcounter",
+          "-",
+          "pro",
+          "test"
+        ]
+      },
+      {
+        "mention_id": "00c2234ac54d82bec26871c33684dfb4",
+        "event_id": "EVENT_b54fa81fa84709709ae355daf9a3b866",
+        "event_type": "Social_event",
+        "sent_id": 6,
+        "trigger_word": "movement",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          169,
+          170
+        ],
+        "window_subword_span": [
+          170,
+          171
+        ],
+        "window_subword_tokens": [
+          "Ġmovement"
+        ]
+      },
+      {
+        "mention_id": "e2609b451c4f20a1fefb546ad5b0b404",
+        "event_id": "EVENT_12ffd8526ee3d9af04fae1df1c28e085",
+        "event_type": "Request",
+        "sent_id": 6,
+        "trigger_word": "demanding",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          171,
+          172
+        ],
+        "window_subword_span": [
+          172,
+          173
+        ],
+        "window_subword_tokens": [
+          "Ġdemanding"
+        ]
+      },
+      {
+        "mention_id": "1f185d0ca735c7cf7af2c53e16bbfe06",
+        "event_id": "EVENT_942c73d2aeb2e2d088faf35a1e59c0ae",
+        "event_type": "Releasing",
+        "sent_id": 6,
+        "trigger_word": "release",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          172,
+          173
+        ],
+        "window_subword_span": [
+          173,
+          174
+        ],
+        "window_subword_tokens": [
+          "Ġrelease"
+        ]
+      },
+      {
+        "mention_id": "a0c43a31bb09bdf7920ec22cec2e2d23",
+        "event_id": "EVENT_15631670aa839fe954f44376f502e51d",
+        "event_type": "Process_start",
+        "sent_id": 6,
+        "trigger_word": "launched",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          180,
+          181
+        ],
+        "window_subword_span": [
+          181,
+          182
+        ],
+        "window_subword_tokens": [
+          "Ġlaunched"
+        ]
+      },
+      {
+        "mention_id": "620d28d85494ed2bfd8c32d227930073",
+        "event_id": "EVENT_c7612eccee6a8f7589c1bbfc2bef6aa7",
+        "event_type": "Legal_rulings",
+        "sent_id": 6,
+        "trigger_word": "trial",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          200,
+          201
+        ],
+        "window_subword_span": [
+          201,
+          202
+        ],
+        "window_subword_tokens": [
+          "Ġtrial"
+        ]
+      },
+      {
+        "mention_id": "0cea08c69a6dd7a9fac062aa9d4d1287",
+        "event_id": "EVENT_2b8147334cf49b6889ed00035698d64a",
+        "event_type": "Expressing_publicly",
+        "sent_id": 7,
+        "trigger_word": "expressed",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          213,
+          214
+        ],
+        "window_subword_span": [
+          214,
+          215
+        ],
+        "window_subword_tokens": [
+          "Ġexpressed"
+        ]
+      },
+      {
+        "mention_id": "82c9c10da905f6ae153c629648238aa7",
+        "event_id": "EVENT_97e699576e9c4c06101c7dd402f6fca1",
+        "event_type": "Supporting",
+        "sent_id": 7,
+        "trigger_word": "support",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          215,
+          216
+        ],
+        "window_subword_span": [
+          216,
+          217
+        ],
+        "window_subword_tokens": [
+          "Ġsupport"
+        ]
+      },
+      {
+        "mention_id": "1cde59f29ac75d189095d3ee1341041b",
+        "event_id": "EVENT_d3a9b09f71096b82b9b4b14514bd64fc",
+        "event_type": "Judgment_communication",
+        "sent_id": 8,
+        "trigger_word": "protest",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          241,
+          242
+        ],
+        "window_subword_span": [
+          242,
+          243
+        ],
+        "window_subword_tokens": [
+          "Ġprotest"
+        ]
+      },
+      {
+        "mention_id": "81e87f394c98cbd8260a60b4b170577e",
+        "event_id": "EVENT_33b5aa7ae27ecd9d955856dbd212eab4",
+        "event_type": "Warning",
+        "sent_id": 8,
+        "trigger_word": "warning",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          244,
+          245
+        ],
+        "window_subword_span": [
+          245,
+          246
+        ],
+        "window_subword_tokens": [
+          "Ġwarning"
+        ]
+      },
+      {
+        "mention_id": "d2c07c96d8c471bd9bf412fc5715a4ff",
+        "event_id": "EVENT_b54fa81fa84709709ae355daf9a3b866",
+        "event_type": "Social_event",
+        "sent_id": 8,
+        "trigger_word": "movement",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          254,
+          255
+        ],
+        "window_subword_span": [
+          255,
+          256
+        ],
+        "window_subword_tokens": [
+          "Ġmovement"
+        ]
+      },
+      {
+        "mention_id": "41ed1485716d06cf1fced68f709bcced",
+        "event_id": "EVENT_27e36aaa034c111411bfa76dd79b8dec",
+        "event_type": "Request",
+        "sent_id": 8,
+        "trigger_word": "demanding",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          255,
+          256
+        ],
+        "window_subword_span": [
+          256,
+          257
+        ],
+        "window_subword_tokens": [
+          "Ġdemanding"
+        ]
+      },
+      {
+        "mention_id": "1bac09dedb97c4d352692bdce9fd3844",
+        "event_id": "EVENT_520c28b1566c5e93304ecc869b3d0558",
+        "event_type": "Rewards_and_punishments",
+        "sent_id": 8,
+        "trigger_word": "punishment",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          257,
+          258
+        ],
+        "window_subword_span": [
+          258,
+          259
+        ],
+        "window_subword_tokens": [
+          "Ġpunishment"
+        ]
+      },
+      {
+        "mention_id": "4cd2ca6f923793d4a918dd82f06c12a9",
+        "event_id": "EVENT_d3a9b09f71096b82b9b4b14514bd64fc",
+        "event_type": "Judgment_communication",
+        "sent_id": 9,
+        "trigger_word": "protests",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          264,
+          265
+        ],
+        "window_subword_span": [
+          265,
+          266
+        ],
+        "window_subword_tokens": [
+          "Ġprotests"
+        ]
+      },
+      {
+        "mention_id": "58a625ab60753db74f3ffe7ba5a42a64",
+        "event_id": "EVENT_8c8f476f059d538ba70552653541a876",
+        "event_type": "Killing",
+        "sent_id": 9,
+        "trigger_word": "killed",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          272,
+          273
+        ],
+        "window_subword_span": [
+          273,
+          274
+        ],
+        "window_subword_tokens": [
+          "Ġkilled"
+        ]
+      },
+      {
+        "mention_id": "3dc55ecbd2f524133df65bc35acef8e6",
+        "event_id": "EVENT_8cfbfbc40648f47a6348840f562702b2",
+        "event_type": "Arrest",
+        "sent_id": 10,
+        "trigger_word": "arrested",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          288,
+          289
+        ],
+        "window_subword_span": [
+          289,
+          290
+        ],
+        "window_subword_tokens": [
+          "Ġarrested"
+        ]
+      },
+      {
+        "mention_id": "127313a64dc13f12242a9f2017097fcc",
+        "event_id": "EVENT_60bd8b599a319793ab8c6ff3e8fda58e",
+        "event_type": "Participation",
+        "sent_id": 10,
+        "trigger_word": "involvement",
+        "is_causal_participant": false,
+        "causal_role": "neither",
+        "doc_subword_span": [
+          294,
+          295
+        ],
+        "window_subword_span": [
+          295,
+          296
+        ],
+        "window_subword_tokens": [
+          "Ġinvolvement"
+        ]
+      },
+      {
+        "mention_id": "392ddcf1442abbd06e3b2899b3e05ca9",
+        "event_id": "EVENT_8c8f476f059d538ba70552653541a876",
+        "event_type": "Killing",
+        "sent_id": 10,
+        "trigger_word": "killing",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          300,
+          301
+        ],
+        "window_subword_span": [
+          301,
+          302
+        ],
+        "window_subword_tokens": [
+          "Ġkilling"
+        ]
+      },
+      {
+        "mention_id": "cbc55ee9b5e2f16461723f6be24066fc",
+        "event_id": "EVENT_b4a2e277e192e3d57b17d2ccebdcfad9",
+        "event_type": "Legality",
+        "sent_id": 11,
+        "trigger_word": "convicted",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          309,
+          310
+        ],
+        "window_subword_span": [
+          310,
+          311
+        ],
+        "window_subword_tokens": [
+          "Ġconvicted"
+        ]
+      },
+      {
+        "mention_id": "f009c8ce1c0f97f9ff13ca1a736b7493",
+        "event_id": "EVENT_23c58c54f8f43ef79941eef95f1cc8d1",
+        "event_type": "Legality",
+        "sent_id": 11,
+        "trigger_word": "sentenced",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          322,
+          323
+        ],
+        "window_subword_span": [
+          323,
+          324
+        ],
+        "window_subword_tokens": [
+          "Ġsentenced"
+        ]
+      },
+      {
+        "mention_id": "979f6c6f7bb38e48b9cd9a488e9ba67f",
+        "event_id": "EVENT_c7d72a6a1be327780cde0af8deb25376",
+        "event_type": "Judgment_communication",
+        "sent_id": 12,
+        "trigger_word": "protested",
+        "is_causal_participant": true,
+        "causal_role": "both",
+        "doc_subword_span": [
+          330,
+          331
+        ],
+        "window_subword_span": [
+          331,
+          332
+        ],
+        "window_subword_tokens": [
+          "Ġprotested"
+        ]
+      },
+      {
+        "mention_id": "7fc64b53044ea8e01da8ba2a07a2199a",
+        "event_id": "EVENT_b0854c321d16ab38ea7eb6feef66a400",
+        "event_type": "Violence",
+        "sent_id": 12,
+        "trigger_word": "clashes",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          335,
+          336
+        ],
+        "window_subword_span": [
+          336,
+          337
+        ],
+        "window_subword_tokens": [
+          "Ġclashes"
+        ]
+      },
+      {
+        "mention_id": "4869021802d8c92d3df12c2c0f8e1d09",
+        "event_id": "EVENT_ec20f03be4dbf8be118a0f3a1405ead8",
+        "event_type": "Killing",
+        "sent_id": 13,
+        "trigger_word": "killed",
+        "is_causal_participant": true,
+        "causal_role": "target",
+        "doc_subword_span": [
+          343,
+          344
+        ],
+        "window_subword_span": [
+          344,
+          345
+        ],
+        "window_subword_tokens": [
+          "Ġkilled"
+        ]
+      },
+      {
+        "mention_id": "161fffa2095d74901e449eabc298ccb7",
+        "event_id": "EVENT_b0854c321d16ab38ea7eb6feef66a400",
+        "event_type": "Violence",
+        "sent_id": 13,
+        "trigger_word": "confrontations",
+        "is_causal_participant": true,
+        "causal_role": "source",
+        "doc_subword_span": [
+          346,
+          348
+        ],
+        "window_subword_span": [
+          347,
+          349
+        ],
+        "window_subword_tokens": [
+          "Ġconfront",
+          "ations"
+        ]
+      }
+    ],
+    "partial_boundary_triggers_in_window": [],
+    "causal_event_positions": [
+      6,
+      28,
+      57,
+      115,
+      122,
+      129,
+      144,
+      147,
+      148,
+      149,
+      150,
+      156,
+      157,
+      158,
+      159,
+      172,
+      214,
+      216,
+      242,
+      265,
+      273,
+      301,
+      310,
+      323,
+      331,
+      336,
+      344,
+      347,
+      348
+    ],
+    "other_event_positions": [
+      7,
+      17,
+      36,
+      67,
+      80,
+      94,
+      97,
+      132,
+      142,
+      170,
+      173,
+      181,
+      201,
+      245,
+      255,
+      256,
+      258,
+      289,
+      295
+    ],
+    "causal_relations_both_endpoints_visible": [
+      {
+        "relation_type": "CAUSE",
+        "source_event_id": "EVENT_b0854c321d16ab38ea7eb6feef66a400",
+        "source_triggers": [
+          "clashes",
+          "confrontations"
+        ],
+        "target_event_id": "EVENT_ec20f03be4dbf8be118a0f3a1405ead8",
+        "target_triggers": [
+          "killed"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "CAUSE",
+        "source_event_id": "EVENT_d3a9b09f71096b82b9b4b14514bd64fc",
+        "source_triggers": [
+          "protests",
+          "protest",
+          "protests"
+        ],
+        "target_event_id": "EVENT_8c8f476f059d538ba70552653541a876",
+        "target_triggers": [
+          "killed",
+          "killing"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_16f01743da4192fa06cf5c79e29017b4",
+        "source_triggers": [
+          "crimes"
+        ],
+        "target_event_id": "EVENT_db1b0bea054aa052c4e3ff3f78de2f95",
+        "target_triggers": [
+          "sentenced",
+          "sentenced",
+          "sentence"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_23c58c54f8f43ef79941eef95f1cc8d1",
+        "source_triggers": [
+          "sentenced"
+        ],
+        "target_event_id": "EVENT_c7d72a6a1be327780cde0af8deb25376",
+        "target_triggers": [
+          "protested"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_23c58c54f8f43ef79941eef95f1cc8d1",
+        "source_triggers": [
+          "sentenced"
+        ],
+        "target_event_id": "EVENT_ec20f03be4dbf8be118a0f3a1405ead8",
+        "target_triggers": [
+          "killed"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_3dc47db515de99378df36eecb9c75ed6",
+        "source_triggers": [
+          "demonstration"
+        ],
+        "target_event_id": "EVENT_b6d58bb72570e78c5dd5db8a294bca87",
+        "target_triggers": [
+          "gave rise to"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_3dc47db515de99378df36eecb9c75ed6",
+        "source_triggers": [
+          "demonstration"
+        ],
+        "target_event_id": "EVENT_d22f8b8eb827401e3e6ea348d4f8fed9",
+        "target_triggers": [
+          "protests"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_9b5e04b2546f2f9cf2525ca2aa804c1f",
+        "source_triggers": [
+          "called"
+        ],
+        "target_event_id": "EVENT_3dc47db515de99378df36eecb9c75ed6",
+        "target_triggers": [
+          "demonstration"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_9b5e04b2546f2f9cf2525ca2aa804c1f",
+        "source_triggers": [
+          "called"
+        ],
+        "target_event_id": "EVENT_b6d58bb72570e78c5dd5db8a294bca87",
+        "target_triggers": [
+          "gave rise to"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      },
+      {
+        "relation_type": "PRECONDITION",
+        "source_event_id": "EVENT_9b5e04b2546f2f9cf2525ca2aa804c1f",
+        "source_triggers": [
+          "called"
+        ],
+        "target_event_id": "EVENT_d22f8b8eb827401e3e6ea348d4f8fed9",
+        "target_triggers": [
+          "protests"
+        ],
+        "source_complete_in_window": true,
+        "target_complete_in_window": true
+      }
+    ],
+    "causal_relations_only_one_endpoint_visible": []
+  }
+]

@@ -1,0 +1,51 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 6
+
+inputs:
+  stage4_config: "configs/stage4.yaml"
+  stage4_summary_json: "reports/stage4/summary.json"
+  stage4_m0_frozen_ckpt: "checkpoints/stage4/M0/frozen_seed42"
+  stage4_m0_finetuned_ckpt: "checkpoints/stage4/M0/finetuned_seed42"
+  stage4_m0_frozen_preds: "reports/stage4/predictions_m0_frozen_seed42_dev.jsonl"
+  stage4_m0_finetuned_preds: "reports/stage4/predictions_m0_finetuned_seed42_dev.jsonl"
+  stage5_checkpoint_manifest: "reports/stage5/checkpoint_manifest.json"
+  downstream_dir: "data/processed/downstream"
+  downstream_manifest: "data/processed/downstream/manifest.json"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  # held_out_eval is NEVER loaded or accessed during Stage 6.
+
+conditions:
+  order: ["M0", "M1", "M2", "M3", "M4"]
+  encoders:
+    M0: "distilroberta-base"
+    M1: "checkpoints/stage5/M1/seed42"
+    M2: "checkpoints/stage5/M2/seed42"
+    M3: "checkpoints/stage5/M3/seed42"
+    M4: "checkpoints/stage5/M4/seed42"
+
+experiment:
+  seed: 42
+  reuse_verified_stage4_m0: true
+  pos_weight: 10.0
+  aggregation: "mean_logit"
+  default_threshold: 0.50
+
+comparisons:
+  # Each pair is [model_b, model_a] representing (model_b - model_a)
+  pairs:
+    - ["M3", "M2"]  # Primary comparison: causal-guided vs generic event MLM
+    - ["M3", "M4"]  # Primary control: true causal vs shuffled causal MLM
+    - ["M2", "M1"]  # Secondary: generic event vs random MLM
+    - ["M1", "M0"]  # Secondary: random domain-adaptive MLM vs original pretrained
+    - ["M4", "M2"]  # Diagnostic: shuffled causal vs generic event MLM
+
+bootstrap:
+  num_resamples: 2000
+  confidence_level: 0.95
+  seed: 42
+
+outputs:
+  checkpoints_dir: "checkpoints/stage6"
+  report_dir: "reports/stage6"
+  figures_dir: "reports/stage6/figures"

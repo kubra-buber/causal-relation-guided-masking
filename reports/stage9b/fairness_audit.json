@@ -1,0 +1,63 @@
+{
+  "generated_utc": "2026-12-17T17:49:58.246026+00:00",
+  "stage": "9B",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "held_out_eval_accessed": false,
+  "dataset_hashes": {
+    "train_windows_sha256": "218bc7af65c836ee12240daa41dcff0af0c5807f63fb6a15f2347c5a39b5e551",
+    "train_parsed_sha256": "933055a52792be09251547ab16bc4fd564965a41cc662b3bffc2960f4024a67a",
+    "internal_dev_parsed_sha256": "a54e4fbd39ff1339f894b08fffc86153a64541338b843eca11d9bc771e2c44d4",
+    "internal_dev_fixed_mlm_masks_sha256": "1d17054c9d5d5603c14c35e8d02b72401b16b9295cf1b1042c0ef7c3931d0253"
+  },
+  "masking_parity_by_seed": {
+    "42": {
+      "exposure_order_match_m1_m6": true,
+      "event_quota_match_m2_m6": true,
+      "non_event_match_m2_m6": true,
+      "all_zero_violations": true,
+      "m5_vs_m6_event_jaccard_edge_wins": 0.3933,
+      "m5_vs_m6_identical_corrupted_edge_pct": 6.29
+    },
+    "137": {
+      "exposure_order_match_m1_m6": true,
+      "event_quota_match_m2_m6": true,
+      "non_event_match_m2_m6": true,
+      "all_zero_violations": true,
+      "m5_vs_m6_event_jaccard_edge_wins": 0.3943,
+      "m5_vs_m6_identical_corrupted_edge_pct": 6.26
+    },
+    "2026": {
+      "exposure_order_match_m1_m6": true,
+      "event_quota_match_m2_m6": true,
+      "non_event_match_m2_m6": true,
+      "all_zero_violations": true,
+      "m5_vs_m6_event_jaccard_edge_wins": 0.3919,
+      "m5_vs_m6_identical_corrupted_edge_pct": 6.4
+    }
+  },
+  "all_mlm_skipped_updates_zero": true,
+  "all_downstream_nonfinite_skips_zero": true,
+  "downstream_total_runs": 84,
+  "downstream_init_head_audit": {
+    "concat_h256_s137": {
+      "shared_init_pair_head_sha256": "6a59708758a47380c10fcb68c46ffcfa6b4a0858b077d9b5d65264639c6ec234",
+      "all_match": true
+    },
+    "concat_h256_s2026": {
+      "shared_init_pair_head_sha256": "0ce25036c83d5fb32c05e96bd6476ed4b33f43b8fd19cd6aab6d12f4a0f25bba",
+      "all_match": true
+    },
+    "relational_h128_s137": {
+      "shared_init_pair_head_sha256": "07e7f004b09e96aefa6ea0ef9d92b225636cca64eb12d0770194baeef9e51680",
+      "all_match": true
+    },
+    "relational_h128_s2026": {
+      "shared_init_pair_head_sha256": "0a38398c178f86f419dbc88d99f7f0c15cf63d2e2fef27b82c14f32405d28300",
+      "all_match": true
+    }
+  }
+}

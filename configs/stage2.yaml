@@ -1,0 +1,43 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 2
+
+inputs:
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  splits_dir: "data/splits"
+  # held_out_eval is NEVER loaded or accessed in Stage 2.
+
+tokenizer:
+  model_name: "distilroberta-base"
+  use_fast: true
+  add_prefix_space: true
+
+windowing:
+  max_length: 512
+  overlap_fraction: 0.0
+
+masking:
+  methods: ["M1", "M2", "M3", "M4"]
+  mlm_rate: 0.15
+  event_budget_cap: 0.25
+  rounding: "round_half_up"
+  share_non_event_samples: true
+  corruption:
+    mask_prob: 0.80
+    random_prob: 0.10
+    keep_prob: 0.10
+
+audit:
+  seeds: [42, 137, 2026]
+  realizations_per_seed: 5
+  sensitivity_event_caps: [0.15, 0.25, 0.35, 0.50]
+  sensitivity_realizations_per_seed: 2
+  include_uncapped_diagnostic: true
+  internal_dev_fixed_eval_seed: 999
+  collator_benchmark_batch_size: 16
+
+outputs:
+  report_dir: "reports/stage2"
+  figures_dir: "reports/stage2/figures"
+  internal_dev_fixed_masks: "data/processed/internal_dev_fixed_mlm_masks_L512_O00.jsonl"

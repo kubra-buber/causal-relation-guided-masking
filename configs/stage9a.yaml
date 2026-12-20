@@ -1,0 +1,97 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: "9A"
+  description: "Longer matched-budget intermediate MLM training (500 / 1,500 / 3,000 updates) across M1–M6"
+
+inputs:
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  train_windows_jsonl: "data/processed/train_windows_L512_O00.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  internal_dev_fixed_mlm_masks_jsonl: "data/processed/internal_dev_fixed_mlm_masks_L512_O00.jsonl"
+  downstream_dir: "data/processed/downstream"
+  downstream_manifest_json: "data/processed/downstream/manifest.json"
+  stage4_config_yaml: "configs/stage4.yaml"
+  stage5_manifest_json: "reports/stage5/checkpoint_manifest.json"
+  stage5_summary_json: "reports/stage5/summary.json"
+  stage8a_fairness_json: "reports/stage8a/fairness_audit.json"
+  stage8b_summary_json: "reports/stage8b/summary.json"
+  stage8b_downstream_csv: "reports/stage8b/downstream_results.csv"
+  stage7_probes_csv: "reports/stage7/diagnostic_probe_results.csv"
+  # held_out_eval is STRICTLY NEVER accessed in Stage 9A.
+
+model:
+  base_checkpoint: "distilroberta-base"
+  max_length: 512
+  expected_vocab_size: 50265
+  expected_hidden_size: 768
+  gradient_checkpointing: false
+
+conditions:
+  # M1 included (pre-registered before any Stage 9A runs) to separate pure domain adaptation
+  # from event-aware (M2), participant-guided (M3/M4), and edge-guided (M5/M6) scaling.
+  mlm_methods: ["M1", "M2", "M3", "M4", "M5", "M6"]
+  reference_no_mlm: "M0"
+
+masking:
+  mlm_rate: 0.15
+  event_budget_cap: 0.25
+  share_non_event_samples: true
+  corruption:
+    mask_prob: 0.80
+    random_prob: 0.10
+    keep_prob: 0.10
+
+mlm_training:
+  seed: 42
+  max_updates: 3000
+  milestones: [500, 1500, 3000]
+  resume_checkpoint_interval: 500
+  eval_interval: 250
+  log_interval: 100
+  microbatch_size: 8
+  grad_accum_steps: 4
+  eval_batch_size: 16
+  use_length_grouped_batching: true
+  length_group_pool_multiplier: 32
+  lr: 5.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.10        # 300 warmup updates -> linear decay to 0.0 at 3,000 updates
+  scheduler: "linear"
+  max_grad_norm: 1.0
+  fp16: true
+  amp_init_scale: 1024.0
+  max_skipped_updates_allowed: 25
+  catastrophic_dev_ce_threshold: 2.05  # Worse than unadapted M0 (2.0466) for 2 consecutive evals
+
+downstream:
+  seed: 42
+  pos_weight: 10.0
+  readouts:
+    - tag: "relational_h128"
+      pair_representation: "relational"
+      mlp_hidden_size: 128
+      is_primary: true
+    - tag: "concat_h256"
+      pair_representation: "concat"
+      mlp_hidden_size: 256
+      is_primary: false
+  modes: ["frozen", "finetuned"]
+  save_finetuned_checkpoints_at_milestones: [3000]
+  evaluation:
+    bootstrap_resamples: 2000
+    bootstrap_seed: 42
+    confidence_level: 0.95
+
+diagnostics:
+  partner_mlm_diag_seed: 999
+  partner_diag_bootstrap_resamples: 2000
+  proximity_match_max_tok_diff: 15
+  repr_batch_size: 16
+  probe_seed: 42
+  probe_c_reg: 1.0
+
+outputs:
+  checkpoints_dir: "checkpoints/stage9a"
+  report_dir: "reports/stage9a"
+  figures_dir: "reports/stage9a/figures"
+  predictions_dir: "reports/stage9a/predictions"

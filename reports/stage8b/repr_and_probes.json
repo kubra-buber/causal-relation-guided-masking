@@ -1,0 +1,1878 @@
+{
+  "representation_rows": [
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999232,
+      "rel_l2_mean": 0.038928,
+      "linear_cka": 0.999236
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.99921,
+      "rel_l2_mean": 0.039489,
+      "linear_cka": 0.999221
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999254,
+      "rel_l2_mean": 0.038391,
+      "linear_cka": 0.999248
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.999159,
+      "rel_l2_mean": 0.036812,
+      "linear_cka": 0.998289
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999216,
+      "rel_l2_mean": 0.039315,
+      "linear_cka": 0.999202
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999203,
+      "rel_l2_mean": 0.03966,
+      "linear_cka": 0.99921
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999228,
+      "rel_l2_mean": 0.038984,
+      "linear_cka": 0.999201
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.99913,
+      "rel_l2_mean": 0.036424,
+      "linear_cka": 0.998255
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.99941,
+      "rel_l2_mean": 0.034671,
+      "linear_cka": 0.999275
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.9994,
+      "rel_l2_mean": 0.034965,
+      "linear_cka": 0.999277
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.99942,
+      "rel_l2_mean": 0.034388,
+      "linear_cka": 0.999288
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.999296,
+      "rel_l2_mean": 0.033578,
+      "linear_cka": 0.998022
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999145,
+      "rel_l2_mean": 0.041108,
+      "linear_cka": 0.99915
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999112,
+      "rel_l2_mean": 0.041871,
+      "linear_cka": 0.99913
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999176,
+      "rel_l2_mean": 0.040377,
+      "linear_cka": 0.99918
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.999203,
+      "rel_l2_mean": 0.037968,
+      "linear_cka": 0.998709
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.99915,
+      "rel_l2_mean": 0.040913,
+      "linear_cka": 0.99911
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999129,
+      "rel_l2_mean": 0.041433,
+      "linear_cka": 0.999121
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999171,
+      "rel_l2_mean": 0.040415,
+      "linear_cka": 0.999121
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.999219,
+      "rel_l2_mean": 0.037292,
+      "linear_cka": 0.998656
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999323,
+      "rel_l2_mean": 0.03715,
+      "linear_cka": 0.999209
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999308,
+      "rel_l2_mean": 0.037583,
+      "linear_cka": 0.999205
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999338,
+      "rel_l2_mean": 0.036735,
+      "linear_cka": 0.999252
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.999353,
+      "rel_l2_mean": 0.034884,
+      "linear_cka": 0.998495
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999214,
+      "rel_l2_mean": 0.039382,
+      "linear_cka": 0.999217
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999187,
+      "rel_l2_mean": 0.040038,
+      "linear_cka": 0.999203
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999239,
+      "rel_l2_mean": 0.038754,
+      "linear_cka": 0.999202
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.999195,
+      "rel_l2_mean": 0.037065,
+      "linear_cka": 0.998655
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999198,
+      "rel_l2_mean": 0.039747,
+      "linear_cka": 0.999218
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999178,
+      "rel_l2_mean": 0.040255,
+      "linear_cka": 0.999213
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999217,
+      "rel_l2_mean": 0.039261,
+      "linear_cka": 0.999198
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.999184,
+      "rel_l2_mean": 0.036665,
+      "linear_cka": 0.998624
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.99936,
+      "rel_l2_mean": 0.036166,
+      "linear_cka": 0.999226
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999344,
+      "rel_l2_mean": 0.036617,
+      "linear_cka": 0.999206
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999375,
+      "rel_l2_mean": 0.035734,
+      "linear_cka": 0.999221
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.999335,
+      "rel_l2_mean": 0.033967,
+      "linear_cka": 0.998387
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999137,
+      "rel_l2_mean": 0.041281,
+      "linear_cka": 0.99919
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999112,
+      "rel_l2_mean": 0.041885,
+      "linear_cka": 0.999183
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999161,
+      "rel_l2_mean": 0.040702,
+      "linear_cka": 0.999198
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.999144,
+      "rel_l2_mean": 0.038076,
+      "linear_cka": 0.998274
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999136,
+      "rel_l2_mean": 0.041278,
+      "linear_cka": 0.999161
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999121,
+      "rel_l2_mean": 0.041645,
+      "linear_cka": 0.999195
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.99915,
+      "rel_l2_mean": 0.040927,
+      "linear_cka": 0.999163
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.999107,
+      "rel_l2_mean": 0.037603,
+      "linear_cka": 0.99818
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999308,
+      "rel_l2_mean": 0.037593,
+      "linear_cka": 0.999203
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999297,
+      "rel_l2_mean": 0.037879,
+      "linear_cka": 0.999223
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999319,
+      "rel_l2_mean": 0.037319,
+      "linear_cka": 0.999226
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.999288,
+      "rel_l2_mean": 0.034336,
+      "linear_cka": 0.998131
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999241,
+      "rel_l2_mean": 0.038707,
+      "linear_cka": 0.999288
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999222,
+      "rel_l2_mean": 0.039199,
+      "linear_cka": 0.999273
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999259,
+      "rel_l2_mean": 0.038236,
+      "linear_cka": 0.999284
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.999196,
+      "rel_l2_mean": 0.036575,
+      "linear_cka": 0.998217
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999234,
+      "rel_l2_mean": 0.038875,
+      "linear_cka": 0.999273
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.99922,
+      "rel_l2_mean": 0.039231,
+      "linear_cka": 0.999272
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999246,
+      "rel_l2_mean": 0.038534,
+      "linear_cka": 0.999262
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.999162,
+      "rel_l2_mean": 0.036056,
+      "linear_cka": 0.99807
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999392,
+      "rel_l2_mean": 0.035241,
+      "linear_cka": 0.999188
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999381,
+      "rel_l2_mean": 0.035586,
+      "linear_cka": 0.999153
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999404,
+      "rel_l2_mean": 0.034912,
+      "linear_cka": 0.999212
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.999339,
+      "rel_l2_mean": 0.032649,
+      "linear_cka": 0.997989
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.994181,
+      "rel_l2_mean": 0.106208,
+      "linear_cka": 0.994032
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.994093,
+      "rel_l2_mean": 0.106975,
+      "linear_cka": 0.994169
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.994264,
+      "rel_l2_mean": 0.105472,
+      "linear_cka": 0.994161
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.986256,
+      "rel_l2_mean": 0.135933,
+      "linear_cka": 0.950251
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.993516,
+      "rel_l2_mean": 0.112052,
+      "linear_cka": 0.993385
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.9935,
+      "rel_l2_mean": 0.11224,
+      "linear_cka": 0.993543
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.993531,
+      "rel_l2_mean": 0.111872,
+      "linear_cka": 0.993385
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.983802,
+      "rel_l2_mean": 0.144894,
+      "linear_cka": 0.939865
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.993274,
+      "rel_l2_mean": 0.12392,
+      "linear_cka": 0.992921
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.99323,
+      "rel_l2_mean": 0.124231,
+      "linear_cka": 0.992976
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.993316,
+      "rel_l2_mean": 0.123623,
+      "linear_cka": 0.993036
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M5",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.98429,
+      "rel_l2_mean": 0.158686,
+      "linear_cka": 0.93497
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.994063,
+      "rel_l2_mean": 0.107227,
+      "linear_cka": 0.994181
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.993972,
+      "rel_l2_mean": 0.108016,
+      "linear_cka": 0.994281
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.994151,
+      "rel_l2_mean": 0.106471,
+      "linear_cka": 0.994366
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.986125,
+      "rel_l2_mean": 0.136092,
+      "linear_cka": 0.949317
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.993367,
+      "rel_l2_mean": 0.113293,
+      "linear_cka": 0.99364
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.993366,
+      "rel_l2_mean": 0.113338,
+      "linear_cka": 0.993821
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.993368,
+      "rel_l2_mean": 0.113251,
+      "linear_cka": 0.993644
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.983606,
+      "rel_l2_mean": 0.145537,
+      "linear_cka": 0.938719
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.993016,
+      "rel_l2_mean": 0.126547,
+      "linear_cka": 0.99297
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.992984,
+      "rel_l2_mean": 0.126732,
+      "linear_cka": 0.993069
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.993048,
+      "rel_l2_mean": 0.12637,
+      "linear_cka": 0.99299
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M6",
+      "model_b": "M0",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.983945,
+      "rel_l2_mean": 0.161502,
+      "linear_cka": 0.932741
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999141,
+      "rel_l2_mean": 0.041194,
+      "linear_cka": 0.999182
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999117,
+      "rel_l2_mean": 0.041755,
+      "linear_cka": 0.999162
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999164,
+      "rel_l2_mean": 0.040657,
+      "linear_cka": 0.999187
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.999239,
+      "rel_l2_mean": 0.037498,
+      "linear_cka": 0.999063
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999152,
+      "rel_l2_mean": 0.040884,
+      "linear_cka": 0.999197
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.999136,
+      "rel_l2_mean": 0.041258,
+      "linear_cka": 0.999189
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999167,
+      "rel_l2_mean": 0.040526,
+      "linear_cka": 0.999194
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.999229,
+      "rel_l2_mean": 0.037108,
+      "linear_cka": 0.999062
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.999293,
+      "rel_l2_mean": 0.038056,
+      "linear_cka": 0.999173
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.99928,
+      "rel_l2_mean": 0.038411,
+      "linear_cka": 0.999119
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.999305,
+      "rel_l2_mean": 0.037717,
+      "linear_cka": 0.999197
+    },
+    {
+      "stage_family": "pre_ft",
+      "model_a": "M3",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.999385,
+      "rel_l2_mean": 0.033968,
+      "linear_cka": 0.998953
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.998049,
+      "rel_l2_mean": 0.061903,
+      "linear_cka": 0.998687
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.997962,
+      "rel_l2_mean": 0.063257,
+      "linear_cka": 0.998658
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.998131,
+      "rel_l2_mean": 0.060606,
+      "linear_cka": 0.998701
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.997318,
+      "rel_l2_mean": 0.060142,
+      "linear_cka": 0.991695
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.997013,
+      "rel_l2_mean": 0.076489,
+      "linear_cka": 0.998242
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.996886,
+      "rel_l2_mean": 0.078156,
+      "linear_cka": 0.998235
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.997134,
+      "rel_l2_mean": 0.074892,
+      "linear_cka": 0.998239
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.99652,
+      "rel_l2_mean": 0.070579,
+      "linear_cka": 0.99292
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.995796,
+      "rel_l2_mean": 0.091321,
+      "linear_cka": 0.998119
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.995659,
+      "rel_l2_mean": 0.092844,
+      "linear_cka": 0.998161
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.995927,
+      "rel_l2_mean": 0.089862,
+      "linear_cka": 0.998107
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M6",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.99529,
+      "rel_l2_mean": 0.086361,
+      "linear_cka": 0.992813
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.996729,
+      "rel_l2_mean": 0.080015,
+      "linear_cka": 0.997837
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.996585,
+      "rel_l2_mean": 0.08178,
+      "linear_cka": 0.997854
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.996867,
+      "rel_l2_mean": 0.078323,
+      "linear_cka": 0.997854
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.995488,
+      "rel_l2_mean": 0.076799,
+      "linear_cka": 0.984802
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.994664,
+      "rel_l2_mean": 0.10189,
+      "linear_cka": 0.996814
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.994339,
+      "rel_l2_mean": 0.104991,
+      "linear_cka": 0.996797
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.994975,
+      "rel_l2_mean": 0.098919,
+      "linear_cka": 0.99691
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.993922,
+      "rel_l2_mean": 0.092397,
+      "linear_cka": 0.986942
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.992662,
+      "rel_l2_mean": 0.120599,
+      "linear_cka": 0.99655
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.992407,
+      "rel_l2_mean": 0.122697,
+      "linear_cka": 0.996695
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.992906,
+      "rel_l2_mean": 0.118588,
+      "linear_cka": 0.996571
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.991701,
+      "rel_l2_mean": 0.113988,
+      "linear_cka": 0.986963
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.997295,
+      "rel_l2_mean": 0.072901,
+      "linear_cka": 0.998182
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.997186,
+      "rel_l2_mean": 0.074389,
+      "linear_cka": 0.998173
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.997399,
+      "rel_l2_mean": 0.071475,
+      "linear_cka": 0.998214
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.996232,
+      "rel_l2_mean": 0.070798,
+      "linear_cka": 0.987665
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.995663,
+      "rel_l2_mean": 0.092007,
+      "linear_cka": 0.997347
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.995431,
+      "rel_l2_mean": 0.094529,
+      "linear_cka": 0.997298
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.995884,
+      "rel_l2_mean": 0.08959,
+      "linear_cka": 0.997411
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.995047,
+      "rel_l2_mean": 0.083506,
+      "linear_cka": 0.989109
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.993997,
+      "rel_l2_mean": 0.109206,
+      "linear_cka": 0.997206
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.993837,
+      "rel_l2_mean": 0.110686,
+      "linear_cka": 0.997341
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.99415,
+      "rel_l2_mean": 0.107789,
+      "linear_cka": 0.99719
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M5",
+      "model_b": "M2",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.99306,
+      "rel_l2_mean": 0.104396,
+      "linear_cka": 0.989081
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.997424,
+      "rel_l2_mean": 0.071071,
+      "linear_cka": 0.99827
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.997304,
+      "rel_l2_mean": 0.072743,
+      "linear_cka": 0.998238
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.99754,
+      "rel_l2_mean": 0.069468,
+      "linear_cka": 0.998297
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.997217,
+      "rel_l2_mean": 0.064292,
+      "linear_cka": 0.992702
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.995753,
+      "rel_l2_mean": 0.09102,
+      "linear_cka": 0.997503
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.995509,
+      "rel_l2_mean": 0.093632,
+      "linear_cka": 0.997434
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.995986,
+      "rel_l2_mean": 0.088517,
+      "linear_cka": 0.997593
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.996007,
+      "rel_l2_mean": 0.07837,
+      "linear_cka": 0.992994
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.994196,
+      "rel_l2_mean": 0.107449,
+      "linear_cka": 0.99736
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.994026,
+      "rel_l2_mean": 0.109036,
+      "linear_cka": 0.99748
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.994358,
+      "rel_l2_mean": 0.105929,
+      "linear_cka": 0.997324
+    },
+    {
+      "stage_family": "post_ft_rel_h128",
+      "model_a": "M6",
+      "model_b": "M3",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.994358,
+      "rel_l2_mean": 0.097403,
+      "linear_cka": 0.992816
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.964601,
+      "rel_l2_mean": 0.268429,
+      "linear_cka": 0.956975
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.963075,
+      "rel_l2_mean": 0.274749,
+      "linear_cka": 0.956192
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.966064,
+      "rel_l2_mean": 0.262374,
+      "linear_cka": 0.95776
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.975441,
+      "rel_l2_mean": 0.219072,
+      "linear_cka": 0.963128
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.908913,
+      "rel_l2_mean": 0.433417,
+      "linear_cka": 0.926497
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.901986,
+      "rel_l2_mean": 0.450504,
+      "linear_cka": 0.927077
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.915549,
+      "rel_l2_mean": 0.417046,
+      "linear_cka": 0.927528
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.94838,
+      "rel_l2_mean": 0.3201,
+      "linear_cka": 0.931236
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.846556,
+      "rel_l2_mean": 0.557405,
+      "linear_cka": 0.89837
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.843382,
+      "rel_l2_mean": 0.558784,
+      "linear_cka": 0.906273
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.849597,
+      "rel_l2_mean": 0.556083,
+      "linear_cka": 0.893965
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M5",
+      "model_b": "FT_M5",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.898166,
+      "rel_l2_mean": 0.48508,
+      "linear_cka": 0.902047
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.965376,
+      "rel_l2_mean": 0.265387,
+      "linear_cka": 0.957544
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.963885,
+      "rel_l2_mean": 0.271585,
+      "linear_cka": 0.956498
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.966804,
+      "rel_l2_mean": 0.259449,
+      "linear_cka": 0.958307
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.976468,
+      "rel_l2_mean": 0.214885,
+      "linear_cka": 0.967924
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.909808,
+      "rel_l2_mean": 0.431295,
+      "linear_cka": 0.928366
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.903225,
+      "rel_l2_mean": 0.447665,
+      "linear_cka": 0.928317
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.916115,
+      "rel_l2_mean": 0.415611,
+      "linear_cka": 0.929618
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.949184,
+      "rel_l2_mean": 0.317195,
+      "linear_cka": 0.934937
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.853293,
+      "rel_l2_mean": 0.548763,
+      "linear_cka": 0.901348
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.851622,
+      "rel_l2_mean": 0.548191,
+      "linear_cka": 0.908585
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.854895,
+      "rel_l2_mean": 0.549312,
+      "linear_cka": 0.897752
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M6",
+      "model_b": "FT_M6",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.900338,
+      "rel_l2_mean": 0.481683,
+      "linear_cka": 0.908437
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 4,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.964836,
+      "rel_l2_mean": 0.267348,
+      "linear_cka": 0.957226
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 4,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.963405,
+      "rel_l2_mean": 0.273228,
+      "linear_cka": 0.956299
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 4,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.966207,
+      "rel_l2_mean": 0.261715,
+      "linear_cka": 0.958076
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 4,
+      "group": "non_event_token",
+      "cosine_mean": 0.975483,
+      "rel_l2_mean": 0.2181,
+      "linear_cka": 0.961336
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 5,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.913168,
+      "rel_l2_mean": 0.423605,
+      "linear_cka": 0.928786
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 5,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.907705,
+      "rel_l2_mean": 0.437345,
+      "linear_cka": 0.929136
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 5,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.918403,
+      "rel_l2_mean": 0.410441,
+      "linear_cka": 0.930162
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 5,
+      "group": "non_event_token",
+      "cosine_mean": 0.949076,
+      "rel_l2_mean": 0.317516,
+      "linear_cka": 0.931861
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 6,
+      "group": "all_event_trigger",
+      "cosine_mean": 0.851137,
+      "rel_l2_mean": 0.550914,
+      "linear_cka": 0.898271
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 6,
+      "group": "true_causal_trigger",
+      "cosine_mean": 0.849792,
+      "rel_l2_mean": 0.550141,
+      "linear_cka": 0.905661
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 6,
+      "group": "other_event_trigger",
+      "cosine_mean": 0.852424,
+      "rel_l2_mean": 0.551655,
+      "linear_cka": 0.894877
+    },
+    {
+      "stage_family": "pre_vs_post_ft",
+      "model_a": "M3",
+      "model_b": "FT_M3",
+      "layer": 6,
+      "group": "non_event_token",
+      "cosine_mean": 0.89913,
+      "rel_l2_mean": 0.48126,
+      "linear_cka": 0.902351
+    }
+  ],
+  "probe_rows": [
+    {
+      "probe_family": "probe_A_participation_event_mean",
+      "condition": "M5",
+      "layer": 5,
+      "f1_tuned": 0.712454,
+      "ap": 0.7339,
+      "auroc": 0.763216,
+      "dir_rank_acc": null
+    },
+    {
+      "probe_family": "probe_A_participation_event_mean",
+      "condition": "M5",
+      "layer": 6,
+      "f1_tuned": 0.709062,
+      "ap": 0.734597,
+      "auroc": 0.759316,
+      "dir_rank_acc": null
+    },
+    {
+      "probe_family": "probe_B_edge_linear_participant_matched",
+      "condition": "M5",
+      "layer": 6,
+      "f1_tuned": 0.400964,
+      "ap": 0.33571,
+      "auroc": 0.840309,
+      "dir_rank_acc": null
+    },
+    {
+      "probe_family": "probe_B_edge_linear_reverse_direction",
+      "condition": "M5",
+      "layer": 6,
+      "f1_tuned": 0.9073,
+      "ap": 0.968542,
+      "auroc": 0.967645,
+      "dir_rank_acc": 0.9073
+    },
+    {
+      "probe_family": "probe_A_participation_event_mean",
+      "condition": "M6",
+      "layer": 5,
+      "f1_tuned": 0.712325,
+      "ap": 0.733549,
+      "auroc": 0.763266,
+      "dir_rank_acc": null
+    },
+    {
+      "probe_family": "probe_A_participation_event_mean",
+      "condition": "M6",
+      "layer": 6,
+      "f1_tuned": 0.707986,
+      "ap": 0.733447,
+      "auroc": 0.758846,
+      "dir_rank_acc": null
+    },
+    {
+      "probe_family": "probe_B_edge_linear_participant_matched",
+      "condition": "M6",
+      "layer": 6,
+      "f1_tuned": 0.399822,
+      "ap": 0.334728,
+      "auroc": 0.84041,
+      "dir_rank_acc": null
+    },
+    {
+      "probe_family": "probe_B_edge_linear_reverse_direction",
+      "condition": "M6",
+      "layer": 6,
+      "f1_tuned": 0.907169,
+      "ap": 0.969267,
+      "auroc": 0.968329,
+      "dir_rank_acc": 0.90701
+    }
+  ]
+}

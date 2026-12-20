@@ -1,0 +1,87 @@
+{
+  "seed": 999,
+  "num_paired_items": 1123,
+  "mean_true_partner_tok_dist": 48.54,
+  "mean_ctrl_partner_tok_dist": 62.59,
+  "true_partner_within_sent_pct": 51.29,
+  "ctrl_partner_within_sent_pct": 16.47,
+  "results": [
+    {
+      "condition": "M0",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 2.496202,
+      "true_partner_vis_acc": 0.418435,
+      "matched_partner_vis_ce": 2.499787,
+      "matched_partner_vis_acc": 0.41624,
+      "partner_ce_benefit": 0.003584,
+      "partner_acc_benefit_pp": 0.2195
+    },
+    {
+      "condition": "M1",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 2.273467,
+      "true_partner_vis_acc": 0.446964,
+      "matched_partner_vis_ce": 2.285425,
+      "matched_partner_vis_acc": 0.446964,
+      "partner_ce_benefit": 0.011958,
+      "partner_acc_benefit_pp": 0.0
+    },
+    {
+      "condition": "M2",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 2.004342,
+      "true_partner_vis_acc": 0.507681,
+      "matched_partner_vis_ce": 2.020821,
+      "matched_partner_vis_acc": 0.499634,
+      "partner_ce_benefit": 0.016479,
+      "partner_acc_benefit_pp": 0.8047
+    },
+    {
+      "condition": "M3",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 1.975171,
+      "true_partner_vis_acc": 0.513533,
+      "matched_partner_vis_ce": 1.987911,
+      "matched_partner_vis_acc": 0.507681,
+      "partner_ce_benefit": 0.01274,
+      "partner_acc_benefit_pp": 0.5852
+    },
+    {
+      "condition": "M4",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 2.000429,
+      "true_partner_vis_acc": 0.493782,
+      "matched_partner_vis_ce": 2.014703,
+      "matched_partner_vis_acc": 0.501097,
+      "partner_ce_benefit": 0.014274,
+      "partner_acc_benefit_pp": -0.7315
+    },
+    {
+      "condition": "M5",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 1.983656,
+      "true_partner_vis_acc": 0.508413,
+      "matched_partner_vis_ce": 2.002433,
+      "matched_partner_vis_acc": 0.50695,
+      "partner_ce_benefit": 0.018777,
+      "partner_acc_benefit_pp": 0.1463
+    },
+    {
+      "condition": "M6",
+      "num_paired_items": 1123,
+      "num_scored_tokens": 1367,
+      "true_partner_vis_ce": 1.982244,
+      "true_partner_vis_acc": 0.513533,
+      "matched_partner_vis_ce": 1.998665,
+      "matched_partner_vis_acc": 0.511339,
+      "partner_ce_benefit": 0.016421,
+      "partner_acc_benefit_pp": 0.2195
+    }
+  ]
+}

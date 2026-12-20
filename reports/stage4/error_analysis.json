@@ -1,0 +1,516 @@
+{
+  "model": "m0_finetuned_seed42",
+  "split": "internal_dev",
+  "threshold": 0.8,
+  "aggregation": "mean_logit",
+  "direction_stratified_recall": {
+    "forward_order": {
+      "total_gold": 3165,
+      "reachable_gold": 3112,
+      "tp": 1408,
+      "coverage": 0.9832543443917852,
+      "end_to_end_recall": 0.4448657187993681,
+      "candidate_restricted_recall": 0.4524421593830334
+    },
+    "backward_order": {
+      "total_gold": 340,
+      "reachable_gold": 340,
+      "tp": 92,
+      "coverage": 1.0,
+      "end_to_end_recall": 0.27058823529411763,
+      "candidate_restricted_recall": 0.27058823529411763
+    }
+  },
+  "false_negative_category_counts": {
+    "short_cross_sentence_fn": 576,
+    "within_sentence_fn": 392,
+    "backward_order_fn": 248,
+    "multi_mention_coref_fn": 198,
+    "long_distance_cross_sentence_fn": 538,
+    "unreachable_cross_window": 53
+  },
+  "false_positive_category_counts": {
+    "both_causal_participants_no_direct_edge_fp": 1005,
+    "one_causal_participant_fp": 1688,
+    "neither_causal_participant_fp": 594,
+    "reversed_direction_fp": 11
+  },
+  "sampled_false_negatives": [
+    {
+      "error_type": "false_negative",
+      "category": "backward_order_fn",
+      "doc_id": "0028bf619f7c0bcb2565f1d2fe6481d7",
+      "title": "2012 Rakhine State riots",
+      "src_event_id": "EVENT_6b5089a1fd2c636d26ec7d3e9c9eff9b",
+      "src_triggers": [
+        "proposal"
+      ],
+      "tgt_event_id": "EVENT_8f6b797ccf50d2128d62ca73bbd4f3fb",
+      "tgt_triggers": [
+        "rejected"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "backward_order",
+      "min_sentence_distance": 0,
+      "min_subword_distance": 8,
+      "is_reachable": true,
+      "predicted_prob": 0.677,
+      "reverse_predicted_prob": 0.0438,
+      "context_excerpt": "The United Nations High Commissioner for Refugees and several human rights groups rejected the President Thein Sein's proposal to resettle the Rohingya abroad."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "backward_order_fn",
+      "doc_id": "0028bf619f7c0bcb2565f1d2fe6481d7",
+      "title": "2012 Rakhine State riots",
+      "src_event_id": "EVENT_7ad0214edce400d746afce01a105dad9",
+      "src_triggers": [
+        "arrests"
+      ],
+      "tgt_event_id": "EVENT_0a9bb4990450d0d9ad89cbee2aed1896",
+      "tgt_triggers": [
+        "accused"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "backward_order",
+      "min_sentence_distance": 0,
+      "min_subword_distance": 16,
+      "is_reachable": true,
+      "predicted_prob": 0.6385,
+      "reverse_predicted_prob": 0.003,
+      "context_excerpt": "Rohingya NGOs have accused the Burmese army and police of playing a role in targeting Rohingya through mass arrests and arbitrary violence though an in-depth research by the International Crisis Group reported that members of both communities were grateful for the protection provided by the military."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "long_distance_cross_sentence_fn",
+      "doc_id": "00fb52d98e46fba551cf33237a743c2b",
+      "title": "2012 Farmers Classic",
+      "src_event_id": "EVENT_4f7b2ccd0a769abd14b1a0b53712ad51",
+      "src_triggers": [
+        "played"
+      ],
+      "tgt_event_id": "EVENT_aa5d1ec11479a8f4e4bbc6e576328b71",
+      "tgt_triggers": [
+        "defeated"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 6,
+      "min_subword_distance": 174,
+      "is_reachable": true,
+      "predicted_prob": 0.3535,
+      "reverse_predicted_prob": 0.0,
+      "context_excerpt": "[S0] The 2012 Farmers Classic, presented by Mercedes-Benz, was a men's tennis tournament played on outdoor hard courts in Los Angeles. ... [S6] Defending champion, Querrey, who grew up in nearby Thousand Oaks, defeated Ričardas Berankis for his third Los Angeles title in four years on July 29, 2012."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "long_distance_cross_sentence_fn",
+      "doc_id": "00fb52d98e46fba551cf33237a743c2b",
+      "title": "2012 Farmers Classic",
+      "src_event_id": "EVENT_4f7b2ccd0a769abd14b1a0b53712ad51",
+      "src_triggers": [
+        "played"
+      ],
+      "tgt_event_id": "EVENT_cabe4d13b927c28591c38e2044fc43e7",
+      "tgt_triggers": [
+        "win"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 7,
+      "min_subword_distance": 212,
+      "is_reachable": true,
+      "predicted_prob": 0.1713,
+      "reverse_predicted_prob": 0.0,
+      "context_excerpt": "[S0] The 2012 Farmers Classic, presented by Mercedes-Benz, was a men's tennis tournament played on outdoor hard courts in Los Angeles. ... [S7] Xavier Malisse teamed up with Ruben Bemelmans this year to win the doubles championship."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "multi_mention_coref_fn",
+      "doc_id": "00fb52d98e46fba551cf33237a743c2b",
+      "title": "2012 Farmers Classic",
+      "src_event_id": "EVENT_09d05e30b1cbe89b80a79c131a69b505",
+      "src_triggers": [
+        "tournament",
+        "tournaments",
+        "tournament"
+      ],
+      "tgt_event_id": "EVENT_135298de6a1495c8da98acdda5e58922",
+      "tgt_triggers": [
+        "join"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 1,
+      "min_subword_distance": 28,
+      "is_reachable": true,
+      "predicted_prob": 0.3216,
+      "reverse_predicted_prob": 0.0,
+      "context_excerpt": "[S0] The 2012 Farmers Classic, presented by Mercedes-Benz, was a men's tennis tournament played on outdoor hard courts in Los Angeles. ... [S8] Querrey would also join fellow Americans, Andre Agassi and Jimmy Connors as the only three men to win 3 or more titles in the Open Era."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "multi_mention_coref_fn",
+      "doc_id": "00fb52d98e46fba551cf33237a743c2b",
+      "title": "2012 Farmers Classic",
+      "src_event_id": "EVENT_09d05e30b1cbe89b80a79c131a69b505",
+      "src_triggers": [
+        "tournament",
+        "tournaments",
+        "tournament"
+      ],
+      "tgt_event_id": "EVENT_aa5d1ec11479a8f4e4bbc6e576328b71",
+      "tgt_triggers": [
+        "defeated"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 1,
+      "min_subword_distance": 17,
+      "is_reachable": true,
+      "predicted_prob": 0.5173,
+      "reverse_predicted_prob": 0.0001,
+      "context_excerpt": "[S0] The 2012 Farmers Classic, presented by Mercedes-Benz, was a men's tennis tournament played on outdoor hard courts in Los Angeles. ... [S6] Defending champion, Querrey, who grew up in nearby Thousand Oaks, defeated Ričardas Berankis for his third Los Angeles title in four years on July 29, 2012."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "short_cross_sentence_fn",
+      "doc_id": "0028bf619f7c0bcb2565f1d2fe6481d7",
+      "title": "2012 Rakhine State riots",
+      "src_event_id": "EVENT_0f2743c0f16ca7428383687906508f1a",
+      "src_triggers": [
+        "murder"
+      ],
+      "tgt_event_id": "EVENT_beb36c32f7a0ebd32f1b6af604730629",
+      "tgt_triggers": [
+        "protest"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 1,
+      "min_subword_distance": 20,
+      "is_reachable": true,
+      "predicted_prob": 0.7886,
+      "reverse_predicted_prob": 0.0001,
+      "context_excerpt": "[S1] The riots started came after weeks of sectarian disputes including a gang rape and murder of a Rakhine woman by Rohingya Muslims. ... [S2] On 8 June 2012, Rohingyas started to protest from Friday's prayers in Maungdaw township."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "short_cross_sentence_fn",
+      "doc_id": "00fb52d98e46fba551cf33237a743c2b",
+      "title": "2012 Farmers Classic",
+      "src_event_id": "EVENT_aa5d1ec11479a8f4e4bbc6e576328b71",
+      "src_triggers": [
+        "defeated"
+      ],
+      "tgt_event_id": "EVENT_cabe4d13b927c28591c38e2044fc43e7",
+      "tgt_triggers": [
+        "win"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 1,
+      "min_subword_distance": 37,
+      "is_reachable": true,
+      "predicted_prob": 0.7106,
+      "reverse_predicted_prob": 0.0114,
+      "context_excerpt": "[S6] Defending champion, Querrey, who grew up in nearby Thousand Oaks, defeated Ričardas Berankis for his third Los Angeles title in four years on July 29, 2012. ... [S7] Xavier Malisse teamed up with Ruben Bemelmans this year to win the doubles championship."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "unreachable_cross_window",
+      "doc_id": "22af6ace3390d9ff665e39e9791c79bf",
+      "title": "2012 Delhi gang rape",
+      "src_event_id": "EVENT_4c2566ab6a2ca7a29c857144f9579947",
+      "src_triggers": [
+        "promulgated"
+      ],
+      "tgt_event_id": "EVENT_67ea6ef852fac5e584e1ed965618d35f",
+      "tgt_triggers": [
+        "improvement"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 1,
+      "min_subword_distance": 72,
+      "is_reachable": false,
+      "predicted_prob": null,
+      "reverse_predicted_prob": null,
+      "context_excerpt": "[S17] In 2013, the Criminal Law (Amendment) Ordinance, 2013 was promulgated by President Pranab Mukherjee, several new laws were passed, and six new fast-track courts were created to hear rape cases. ... [S18] Critics argue that the legal system remains slow to hear and prosecute rape cases, but most agree that the case has resulted in a tremendous increase in the public discussion of crimes against women and statistics show that there has been an improvement in the number of women willing to file a crime report."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "unreachable_cross_window",
+      "doc_id": "22af6ace3390d9ff665e39e9791c79bf",
+      "title": "2012 Delhi gang rape",
+      "src_event_id": "EVENT_4c2566ab6a2ca7a29c857144f9579947",
+      "src_triggers": [
+        "promulgated"
+      ],
+      "tgt_event_id": "EVENT_cf40aa51d3e9aef86bb7ee7c536675ba",
+      "tgt_triggers": [
+        "increase"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 1,
+      "min_subword_distance": 55,
+      "is_reachable": false,
+      "predicted_prob": null,
+      "reverse_predicted_prob": null,
+      "context_excerpt": "[S17] In 2013, the Criminal Law (Amendment) Ordinance, 2013 was promulgated by President Pranab Mukherjee, several new laws were passed, and six new fast-track courts were created to hear rape cases. ... [S18] Critics argue that the legal system remains slow to hear and prosecute rape cases, but most agree that the case has resulted in a tremendous increase in the public discussion of crimes against women and statistics show that there has been an improvement in the number of women willing to file a crime report."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "within_sentence_fn",
+      "doc_id": "0028bf619f7c0bcb2565f1d2fe6481d7",
+      "title": "2012 Rakhine State riots",
+      "src_event_id": "EVENT_312a64e390240b57be600e07af444ed2",
+      "src_triggers": [
+        "declared"
+      ],
+      "tgt_event_id": "EVENT_716d719ea32097386500a0c7e560cf67",
+      "tgt_triggers": [
+        "allowing"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 0,
+      "min_subword_distance": 5,
+      "is_reachable": true,
+      "predicted_prob": 0.4154,
+      "reverse_predicted_prob": 0.3547,
+      "context_excerpt": "State of emergency was declared in Rakhine, allowing military to participate in administration of the region."
+    },
+    {
+      "error_type": "false_negative",
+      "category": "within_sentence_fn",
+      "doc_id": "0138d81da2be6fcc75a4f2d0aa8e5249",
+      "title": "Battle of Ostrovo",
+      "src_event_id": "EVENT_5f7021d99934a445ba683b921af6b0db",
+      "src_triggers": [
+        "uprising"
+      ],
+      "tgt_event_id": "EVENT_ffba2d7a7e017db8c1bc456da2cd1f57",
+      "tgt_triggers": [
+        "proclaimed"
+      ],
+      "gold_relation_types": [
+        "PRECONDITION"
+      ],
+      "text_order": "forward_order",
+      "min_sentence_distance": 0,
+      "min_subword_distance": 7,
+      "is_reachable": true,
+      "predicted_prob": 0.4116,
+      "reverse_predicted_prob": 0.6932,
+      "context_excerpt": "In 1040 Peter Delyan, an illegitimate relative of Samuel, the Bulgar king, led an uprising against the Byzantines and was proclaimed Emperor of Bulgaria."
+    }
+  ],
+  "sampled_false_positives": [
+    {
+      "error_type": "false_positive",
+      "category": "both_causal_participants_no_direct_edge_fp",
+      "doc_id": "1ebe97a45c921061f0cb3a1cdb087904",
+      "title": "Typhoon Dot (1989)",
+      "src_event_id": "EVENT_1fae783fd49ca34d829a9997dd2d1be4",
+      "src_triggers": [
+        "Originating"
+      ],
+      "tgt_event_id": "EVENT_cae9ef203b9221a96658ac162595d666",
+      "tgt_triggers": [
+        "weakened"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": true,
+      "tgt_is_causal_participant": true,
+      "predicted_prob": 0.9979,
+      "sentence_distance": 3,
+      "context_excerpt": "[S1] Originating from a tropical disturbance near Palau on June 4, Dot tracked west-northwestward towards the Philippines. ... [S4] The system weakened slightly the next day before making landfall in Hainan Island."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "both_causal_participants_no_direct_edge_fp",
+      "doc_id": "1ebe97a45c921061f0cb3a1cdb087904",
+      "title": "Typhoon Dot (1989)",
+      "src_event_id": "EVENT_1fae783fd49ca34d829a9997dd2d1be4",
+      "src_triggers": [
+        "Originating"
+      ],
+      "tgt_event_id": "EVENT_ff96faa090cda983e539a7fc2745a7f5",
+      "tgt_triggers": [
+        "entered"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": true,
+      "tgt_is_causal_participant": true,
+      "predicted_prob": 0.9974,
+      "sentence_distance": 4,
+      "context_excerpt": "[S1] Originating from a tropical disturbance near Palau on June 4, Dot tracked west-northwestward towards the Philippines. ... [S5] A weakened storm then entered the Gulf of Tonkin before striking northern Vietnam and dissipating on June 12."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "both_causal_participants_no_direct_edge_fp",
+      "doc_id": "f01e5be5dd1982c7d960857d4512b7e9",
+      "title": "Nepalese Civil War",
+      "src_event_id": "EVENT_525f2859b8e85b6779e217ffe5cd8116",
+      "src_triggers": [
+        "conflict"
+      ],
+      "tgt_event_id": "EVENT_7027b17773b4a4b132bff8a22964f528",
+      "tgt_triggers": [
+        "deaths"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": true,
+      "tgt_is_causal_participant": true,
+      "predicted_prob": 0.9955,
+      "sentence_distance": 1,
+      "context_excerpt": "[S4] The conflict was characterized by summary executions, massacres, purges, kidnapping and other war crimes and crimes against humanity. ... [S5] The insurgency resulted in deaths of over 17,000 people including civilians, insurgents, army and police personnel, and internal displacement of hundreds of thousands of people (mostly of rural Nepal)."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "neither_causal_participant_fp",
+      "doc_id": "1abfbb3c13e896332c3ef98db9fd95e4",
+      "title": "Musket Wars",
+      "src_event_id": "EVENT_2df2c607846866559844f31176468167",
+      "src_triggers": [
+        "conflict"
+      ],
+      "tgt_event_id": "EVENT_23e6375a3ed694e797ce62d138a10716",
+      "tgt_triggers": [
+        "deaths"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": false,
+      "tgt_is_causal_participant": false,
+      "predicted_prob": 0.9887,
+      "sentence_distance": -7,
+      "context_excerpt": "[S8] Historian Michael King suggested the term \"holocaust\" could be applied to the Musket War period; another historian, Angela Ballara, has questioned the validity of the term \"musket wars\", suggesting the conflict was no more than a continuation of Māori \"tikanga\" (custom), but more destructive because of the widespread use of firearms. ... [S1] The battles resulted in the deaths of between 20,000 and 40,000 people and the enslavement of tens of thousands of Māori and significantly altered the \"rohe\", or tribal territorial boundaries, before the imposition of colonial government in the 1840s."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "neither_causal_participant_fp",
+      "doc_id": "1abfbb3c13e896332c3ef98db9fd95e4",
+      "title": "Musket Wars",
+      "src_event_id": "EVENT_2df2c607846866559844f31176468167",
+      "src_triggers": [
+        "conflict"
+      ],
+      "tgt_event_id": "EVENT_b9e4a24b614998e2c3de532c7d4e80a4",
+      "tgt_triggers": [
+        "enslavement"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": false,
+      "tgt_is_causal_participant": false,
+      "predicted_prob": 0.9849,
+      "sentence_distance": -7,
+      "context_excerpt": "[S8] Historian Michael King suggested the term \"holocaust\" could be applied to the Musket War period; another historian, Angela Ballara, has questioned the validity of the term \"musket wars\", suggesting the conflict was no more than a continuation of Māori \"tikanga\" (custom), but more destructive because of the widespread use of firearms. ... [S1] The battles resulted in the deaths of between 20,000 and 40,000 people and the enslavement of tens of thousands of Māori and significantly altered the \"rohe\", or tribal territorial boundaries, before the imposition of colonial government in the 1840s."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "neither_causal_participant_fp",
+      "doc_id": "c7f0fc8dd06fd07638b631f780cefa61",
+      "title": "Hurricane Fabian",
+      "src_event_id": "EVENT_84b94ca5926167f3916aad49c9ae7e41",
+      "src_triggers": [
+        "hurricane",
+        "hurricane",
+        "hurricane"
+      ],
+      "tgt_event_id": "EVENT_65148f919d0c5ca937fcd545f8113dad",
+      "tgt_triggers": [
+        "damage"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": false,
+      "tgt_is_causal_participant": false,
+      "predicted_prob": 0.9844,
+      "sentence_distance": 3,
+      "context_excerpt": "[S9] The hurricane's powerful winds resulted in moderate damage and destroyed roofs throughout the island. ... [S12] Strong swells resulted in damage in northern Puerto Rico and the Dominican Republic, and also caused four people to drown along the United States' Atlantic coast."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "one_causal_participant_fp",
+      "doc_id": "1ebe97a45c921061f0cb3a1cdb087904",
+      "title": "Typhoon Dot (1989)",
+      "src_event_id": "EVENT_1fae783fd49ca34d829a9997dd2d1be4",
+      "src_triggers": [
+        "Originating"
+      ],
+      "tgt_event_id": "EVENT_2277e773671e69474912fb5fcbf4510f",
+      "tgt_triggers": [
+        "dissipating"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": true,
+      "tgt_is_causal_participant": false,
+      "predicted_prob": 0.996,
+      "sentence_distance": 4,
+      "context_excerpt": "[S1] Originating from a tropical disturbance near Palau on June 4, Dot tracked west-northwestward towards the Philippines. ... [S5] A weakened storm then entered the Gulf of Tonkin before striking northern Vietnam and dissipating on June 12."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "one_causal_participant_fp",
+      "doc_id": "1ebe97a45c921061f0cb3a1cdb087904",
+      "title": "Typhoon Dot (1989)",
+      "src_event_id": "EVENT_1fae783fd49ca34d829a9997dd2d1be4",
+      "src_triggers": [
+        "Originating"
+      ],
+      "tgt_event_id": "EVENT_ca38411041b26c74a207b136e1f097c3",
+      "tgt_triggers": [
+        "landfall"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": true,
+      "tgt_is_causal_participant": false,
+      "predicted_prob": 0.9959,
+      "sentence_distance": 3,
+      "context_excerpt": "[S1] Originating from a tropical disturbance near Palau on June 4, Dot tracked west-northwestward towards the Philippines. ... [S4] The system weakened slightly the next day before making landfall in Hainan Island."
+    },
+    {
+      "error_type": "false_positive",
+      "category": "one_causal_participant_fp",
+      "doc_id": "1ebe97a45c921061f0cb3a1cdb087904",
+      "title": "Typhoon Dot (1989)",
+      "src_event_id": "EVENT_1fae783fd49ca34d829a9997dd2d1be4",
+      "src_triggers": [
+        "Originating"
+      ],
+      "tgt_event_id": "EVENT_d637f69241ed314f783b9ed13dee1cc2",
+      "tgt_triggers": [
+        "striking"
+      ],
+      "reverse_is_gold_causal": false,
+      "src_is_causal_participant": true,
+      "tgt_is_causal_participant": false,
+      "predicted_prob": 0.9938,
+      "sentence_distance": 4,
+      "context_excerpt": "[S1] Originating from a tropical disturbance near Palau on June 4, Dot tracked west-northwestward towards the Philippines. ... [S5] A weakened storm then entered the Gulf of Tonkin before striking northern Vietnam and dissipating on June 12."
+    }
+  ]
+}

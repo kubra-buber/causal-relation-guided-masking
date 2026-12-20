@@ -1,0 +1,27 @@
+\begin{figure}[t]
+\centering
+\footnotesize
+\setlength{\fboxsep}{4.5pt}
+\noindent\fcolorbox{black!25}{gray!6}{%
+\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\textbf{Excerpt:} ``It \textbf{produced} heavy rainfall and strong winds, \textbf{damaging} or \textbf{destroying} tens of thousands of houses and leaving up to 500,000 homeless. At least nine people \textcolor{red!70!black}{\underline{\textbf{died}}} as a result of the \textcolor{red!70!black}{\underline{\textbf{cyclone}}}.''\\[2.5pt]
+{\scriptsize\textbf{Relation:} \textcolor{red!70!black}{\textbf{cyclone}} (\texttt{cycl}+\texttt{one}) $\xrightarrow{\text{\textsc{cause}}}$ \textcolor{red!70!black}{\textbf{died}}.\quad \textbf{Bold}: event triggers (5); \textcolor{red!70!black}{\underline{\textbf{red underlined}}}: causal participants.}
+\end{minipage}}
+
+\vspace{4pt}
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}l l r r r c@{}}
+\toprule
+ & & \multicolumn{4}{c}{Full Window ($B=45$ targets)} \\
+\cmidrule(lr){3-6}
+Policy & Selected Event Targets in Excerpt & Event & Causal & Other & \texttt{M}/\texttt{R}/\texttt{K} \\
+\midrule
+M2 (Event) & \textbf{damaging}\,\textcolor{blue!70!black}{\texttt{[M]}}, \textbf{destroying}\,\textcolor{blue!70!black}{\texttt{[M]}}, \textcolor{red!70!black}{\underline{\textbf{died}}}\,\textcolor{orange!75!black}{\texttt{[K]}} & 11 & 3 & 8 & 34/7/4 \\
+M3 (Causal) & \textcolor{red!70!black}{\underline{\textbf{died}}}\,\textcolor{orange!75!black}{\texttt{[K]}}, \textcolor{red!70!black}{\underline{\textbf{cyclone}}}\,\textcolor{blue!70!black}{\texttt{[M,M]}} & 11 & \textbf{10} & 1 & 31/10/4 \\
+M4 (Shuffled) & \textbf{destroying}\,\textcolor{blue!70!black}{\texttt{[M]}} \textit{(no causal targets)} & 11 & 0 & 11 & 34/8/3 \\
+\bottomrule
+\end{tabular}
+\caption{Real MAVEN-ERE training example (\emph{2000 Sri Lanka cyclone}, window \texttt{W000}, seed~42, realization~0). Numerical counts apply to the full 300-eligible-subword window ($B=45$ MLM targets: shared quota $E=11$ event tokens plus 34 identical non-event tokens across M2--M4, including the period after ``homeless'' as \texttt{\textless mask\textgreater} here). All listed words are selected MLM prediction targets; corruption actions distinguish \textcolor{blue!70!black}{\texttt{[M]}} (\texttt{\textless mask\textgreater}, complete two-subword span \texttt{[M,M]} for \emph{cyclone}), \texttt{R} (random token), and \textcolor{orange!75!black}{\texttt{[K]}} (kept unchanged in input, e.g., \emph{died}, while still predicted in the MLM loss). In M4, two shuffled-designated triggers occur earlier in the window.}
+\label{fig:real_masking_example}
+\end{figure}

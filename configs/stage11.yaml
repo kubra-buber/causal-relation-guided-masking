@@ -1,0 +1,161 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: "11"
+  description: "Explicit directional causal-relation supervision as an auxiliary intermediate pre-training objective (M2 vs M7 vs M8 + 25% annotation-budget-matched M7_25pct/M8_25pct)"
+
+inputs:
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  train_windows_jsonl: "data/processed/train_windows_L512_O00.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  internal_dev_fixed_mlm_masks_jsonl: "data/processed/internal_dev_fixed_mlm_masks_L512_O00.jsonl"
+  downstream_dir: "data/processed/downstream"
+  stage8a_subset_manifest_json: "reports/stage8a/subset_manifest.json"
+  stage9b_downstream_csv: "reports/stage9b/downstream_results.csv"
+  stage9b_aggregate_csv: "reports/stage9b/aggregate_results.csv"
+  stage9b_mlm_csv: "reports/stage9b/mlm_results.csv"
+  # held_out_eval is STRICTLY FORBIDDEN in Stage 11.
+
+model:
+  base_checkpoint: "distilroberta-base"
+  max_length: 512
+  expected_hidden_size: 768
+  aux_head_hidden_size: 128
+  aux_head_dropout: 0.1
+  aux_pair_representation: "relational"
+  gradient_checkpointing: false
+
+conditions:
+  primary_conditions: ["M2", "M7", "M8"]
+  budget_matched_25pct_conditions: ["M7_25pct", "M8_25pct"]
+  all_stage11_conditions: ["M2", "M7", "M8", "M7_25pct", "M8_25pct"]
+  historical_context_conditions: ["M0", "M3", "M5"]
+
+seeds:
+  all_seeds: [42, 137, 2026]
+  pilot_seed: 42
+
+# Exact Stage 5 / Stage 8B / Stage 9B M2 generic event-trigger masking
+masking:
+  method: "M2"
+  mlm_rate: 0.15
+  event_budget_cap: 0.25
+  share_non_event_samples: true
+  corruption:
+    mask_prob: 0.80
+    random_prob: 0.10
+    keep_prob: 0.10
+
+# Auxiliary relational supervision & M8 constrained rewiring
+relational_aux:
+  provisional_lambda: 0.5
+  frozen_lambda: 1.0            # Selected and frozen from 50-update training-side gradient pilot (ratio @ 0.5 was 0.062; @ 1.0 projected ~0.12-0.19)
+  pilot_candidate_lambdas: [0.25, 0.5, 1.0]
+  pilot_updates: 50
+  aux_pos_weight: 4.0
+  target_neg_per_pos: 4         # 1 reversed-pos + 2 dist-matched Group-2 + 1 ordinary
+  max_pos_per_window: 24
+  max_pairs_per_window: 128
+  visible_triggers_only: true   # Require zero overlap with M2 MLM target positions
+  distance_match_tol_tokens: 15
+  m8_rewire_swap_passes: 12
+  gradient_diag_steps: [1, 50, 100, 200, 300, 400, 500]
+  divergence_diag_steps: [0, 100, 250, 500]
+
+# Exact locked 500-update intermediate schedule
+mlm_training:
+  max_updates: 500
+  resume_checkpoint_interval: 250
+  eval_interval: 100
+  log_interval: 50
+  microbatch_size: 8
+  grad_accum_steps: 4           # Effective batch = 32 windows/update
+  eval_batch_size: 16
+  use_length_grouped_batching: true
+  length_group_pool_multiplier: 32
+  lr: 5.0e-5
+  aux_head_lr: 2.0e-4           # Slightly faster warmup for randomly initialized 2-layer aux head
+  weight_decay: 0.01
+  warmup_ratio: 0.10            # 50 warmup updates -> linear decay to 0.0 at 500
+  scheduler: "linear"
+  max_grad_norm: 1.0
+  fp16: true
+  amp_init_scale: 1024.0
+  max_skipped_updates_allowed: 10
+
+# Downstream evaluation strictly on internal_dev (relational_h128 primary)
+downstream:
+  eval_split: "internal_dev"
+  readout_tag: "relational_h128"
+  pair_representation: "relational"
+  mlp_hidden_size: 128
+  mlp_dropout: 0.1
+  pos_weight: 10.0
+  pair_chunk_size: 2048
+  aggregation: "mean_logit"
+  default_threshold: 0.50
+  modes: ["frozen", "finetuned"]
+  subset_draw_key: "draw_0"     # Stage 8A deterministic stratified draw_0 (seed 101)
+  supervision_regimes:
+    - tag: "full_100pct"
+      fraction: 1.0
+      conditions: ["M2", "M7", "M8"]
+      regime_type: "primary_full"
+    - tag: "reduced_25pct_after_full"
+      fraction: 0.25
+      conditions: ["M2", "M7", "M8"]
+      regime_type: "reduced_downstream_after_full_aux"
+    - tag: "reduced_10pct_after_full"
+      fraction: 0.10
+      conditions: ["M2", "M7", "M8"]
+      regime_type: "reduced_downstream_after_full_aux"
+    - tag: "budget_matched_25pct"
+      fraction: 0.25
+      conditions: ["M7_25pct", "M8_25pct"]
+      reference_m2_regime: "reduced_25pct_after_full"
+      regime_type: "annotation_budget_matched_25pct"
+  frozen:
+    epochs: 8
+    early_stopping_patience: 2
+    batch_size: 16
+    lr_head: 1.0e-3
+    weight_decay: 0.01
+    warmup_ratio: 0.10
+    max_grad_norm: 1.0
+    use_mention_cache: true
+  finetuned:
+    epochs: 8
+    early_stopping_patience: 2
+    microbatch_size: 8
+    grad_accum_steps: 2         # Effective batch = 16 windows/update
+    eval_batch_size: 8
+    lr_encoder: 2.0e-5
+    lr_head: 1.0e-3
+    weight_decay: 0.01
+    warmup_ratio: 0.10
+    scheduler: "linear"
+    max_grad_norm: 1.0
+    use_length_grouped_batching: true
+    fp16: true
+
+evaluation:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 42
+  confidence_level: 0.95
+  multiplicity_method: "holm_bonferroni"
+  primary_comparisons:
+    - ["M7", "M2"]
+    - ["M7", "M8"]
+  secondary_comparisons:
+    - ["M8", "M2"]
+  budget_matched_primary_comparisons:
+    - ["M7_25pct", "M2"]
+    - ["M7_25pct", "M8_25pct"]
+  budget_matched_secondary_comparisons:
+    - ["M8_25pct", "M2"]
+  num_bootstrap_workers: 4
+
+outputs:
+  checkpoints_dir: "checkpoints/stage11"
+  reports_dir: "reports/stage11"
+  predictions_dir: "reports/stage11/predictions"
+  figures_dir: "reports/stage11/figures"

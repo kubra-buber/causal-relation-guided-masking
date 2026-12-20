@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-12-18T09:24:53.545480+00:00",
+  "dataset_name": "EventStoryLine",
+  "version": "v0.9",
+  "source_url": "https://github.com/tommasoc80/EventStoryLine/archive/refs/heads/master.tar.gz",
+  "archive_path": "data/raw/esl/EventStoryLine-master.tar.gz",
+  "archive_sha256": "3b641362038d6378c222697f77b3376cda23a608c143479ca373b55e01998cbe",
+  "license": "Creative Commons Attribution 3.0 Unported (CC BY 3.0)",
+  "primary_evaluation_convention": "undirected_binary_eci_v0.9_extended",
+  "references": [
+    "Caselli & Vossen (CNS @ EMNLP 2016): The Storyline Annotation and Representation Scheme (StaR): A Proposal",
+    "Caselli & Vossen (EventStory @ ACL 2017): The Event StoryLine Corpus: A New Benchmark for Causal and Temporal Relation Extraction",
+    "Gao, Choubey & Huang (NAACL 2019): Modeling Document-level Causal Structures for Event Causal Relation Identification",
+    "Phu & Nguyen (NAACL 2021): Graph Convolutional Networks for Event Causality Identification with Rich Document-level Structures",
+    "Cao et al. (ACL 2021): Knowledge-Enriched Event Causality Identification via Latent Structure Induction"
+  ],
+  "processed_artifacts": {
+    "windows_jsonl": "/home/kubra/cmpe586/data/processed/esl/esl_v09_windows.jsonl",
+    "windows_sha256": "c3531e28e33d16e452a34a9e3dd6750f0c0ec0cfeca1f36abb24bfcf9c4b7bad",
+    "gold_pairs_jsonl": "/home/kubra/cmpe586/data/processed/esl/esl_v09_gold_pairs.jsonl",
+    "gold_pairs_sha256": "6dc171ad416cd44ddd7c4f7249b10863e499979b7ef97d4c1fff791e022ddd0c"
+  }
+}

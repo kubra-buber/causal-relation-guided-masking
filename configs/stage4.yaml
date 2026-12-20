@@ -1,0 +1,73 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 4
+
+inputs:
+  downstream_dir: "data/processed/downstream"
+  manifest_path: "data/processed/downstream/manifest.json"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  # held_out_eval is NEVER loaded or accessed during Stage 4.
+
+model:
+  encoder_checkpoint: "distilroberta-base"
+  expected_hidden_size: 768
+  mlp_hidden_size: 256
+  mlp_dropout: 0.1
+  pair_chunk_size: 2048
+  pair_head_grad_checkpoint: false
+
+profiling:
+  seed: 42
+  microbatch_sizes: [1, 2, 4, 8]
+  warmup_steps: 2
+  measure_steps: 10
+  fp16: true
+  test_length_grouped: true
+  test_dense_stress_batch: true
+
+imbalance:
+  # Exact train mention-pair neg/pos ratio: 1,869,781 / 47,129 = 39.67368287041949
+  screen_pos_weights: [5.0, 10.0, 39.6737]
+  selected_pos_weight: null  # Determined strictly on internal_dev via frozen M0 screening
+
+frozen_m0:
+  mode: "frozen"
+  seed: 42
+  epochs: 8
+  batch_size: 16  # Over cached mention embeddings (very lightweight on GPU)
+  lr_head: 1.0e-3
+  weight_decay: 0.01
+  warmup_ratio: 0.10
+  max_grad_norm: 1.0
+  early_stopping_patience: 2
+  use_mention_cache: true
+
+finetuned_m0:
+  mode: "finetune"
+  seed: 42
+  paired_campaign_seeds: [42, 137, 2026]
+  microbatch_size: 8  # Selected from GPU profiling (2.1 GB VRAM, 93.3 win/s, 0 OOMs on dense stress)
+  grad_accum_steps: 2  # Effective batch size = 16 windows
+  use_length_grouped_batching: true
+  lr_encoder: 2.0e-5
+  lr_head: 1.0e-3  # Upgraded from 1e-4 after internal_dev diagnostic (1e-4: 29.28% F1 -> 1e-3: 36.24% F1 @ 5 ep)
+  weight_decay: 0.01
+  warmup_ratio: 0.10
+  scheduler: "linear"
+  max_grad_norm: 1.0
+  fp16: true
+  gradient_checkpointing: false
+  epochs: 8
+  max_epochs: 8
+  early_stopping_patience: 2
+  eval_batch_size: 8
+
+evaluation:
+  aggregation: "mean_logit"
+  default_threshold: 0.50
+  error_analysis_sample_size: 15
+
+outputs:
+  checkpoints_dir: "checkpoints/stage4/M0"
+  report_dir: "reports/stage4"
+  figures_dir: "reports/stage4/figures"

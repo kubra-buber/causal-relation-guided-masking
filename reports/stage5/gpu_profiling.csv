@@ -1,0 +1,12 @@
+microbatch_size,batching_mode,fp16,measured_steps,oom,nonfinite_skips,peak_allocated_mb,peak_reserved_mb,mean_fwd_bwd_ms,mean_opt_step_ms,windows_per_second,eligible_tokens_per_second,targets_per_second,padding_overhead_pct,gpu_utilization_pct,gpu_temperature_c,gpu_power_draw_w
+2,dynamic_shuffle,True,10,False,0,1593.2,1720.0,38.42,31.79,28.49,7574.8,1138.1,20.29,38.0,58.0,55.68
+2,length_grouped,True,10,False,0,1590.0,1732.0,32.78,32.04,30.85,7719.3,1160.1,1.1,90.0,59.0,54.52
+4,dynamic_shuffle,True,10,False,0,1821.4,1964.0,64.0,31.81,41.75,10044.5,1507.2,32.82,94.0,60.0,69.32
+4,length_grouped,True,10,False,0,1849.9,2280.0,57.68,31.76,44.72,13891.8,2086.3,1.78,92.0,60.0,65.78
+8,dynamic_shuffle,True,10,False,0,2531.9,2742.0,140.56,31.39,46.52,11868.9,1783.0,41.3,95.0,61.0,69.04
+8,length_grouped,True,10,False,0,2580.1,2810.0,121.24,31.26,52.46,18977.1,2853.9,2.77,100.0,62.0,69.1
+16,dynamic_shuffle,True,10,False,0,3870.2,4802.0,302.14,31.39,47.97,13425.8,2018.4,42.67,100.0,63.0,69.12
+16,length_grouped,True,10,False,0,3986.8,4560.0,174.87,31.27,75.68,21541.2,3239.1,2.67,99.0,63.0,68.78
+4,long_window_stress,True,4,False,0,1836.3,1982.0,79.39,31.21,36.17,18444.5,2784.8,0.0,0.0,63.0,52.91
+8,long_window_stress,True,4,False,0,2560.0,2712.0,152.02,31.59,43.57,22221.0,3354.9,0.0,92.0,63.0,68.93
+16,long_window_stress,True,4,False,0,3987.1,5118.0,293.57,31.3,49.25,25117.3,3792.2,0.0,100.0,64.0,68.68

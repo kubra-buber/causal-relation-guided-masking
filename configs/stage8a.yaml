@@ -1,0 +1,96 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: "8A"
+
+inputs:
+  splits_manifest_json: "data/splits/split_manifest.json"
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  downstream_dir: "data/processed/downstream"
+  downstream_manifest_json: "data/processed/downstream/manifest.json"
+  stage4_config_yaml: "configs/stage4.yaml"
+  stage5_checkpoint_manifest: "reports/stage5/checkpoint_manifest.json"
+  stage6_summary_json: "reports/stage6/summary.json"
+  stage6_raw_run_records_json: "reports/stage6/raw_run_records.json"
+  stage6_fairness_audit_json: "reports/stage6/fairness_audit.json"
+  # held_out_eval is NEVER loaded or accessed during Stage 8A.
+
+conditions:
+  order: ["M0", "M1", "M2", "M3", "M4"]
+  essential_trio: ["M2", "M3", "M4"]
+  encoders:
+    M0: "distilroberta-base"
+    M1: "checkpoints/stage5/M1/seed42"
+    M2: "checkpoints/stage5/M2/seed42"
+    M3: "checkpoints/stage5/M3/seed42"
+    M4: "checkpoints/stage5/M4/seed42"
+  stage6_predictions:
+    frozen:
+      M0: "reports/stage4/predictions_m0_frozen_seed42_dev.jsonl"
+      M1: "reports/stage6/mention_predictions/predictions_M1_frozen_seed42_dev.jsonl"
+      M2: "reports/stage6/mention_predictions/predictions_M2_frozen_seed42_dev.jsonl"
+      M3: "reports/stage6/mention_predictions/predictions_M3_frozen_seed42_dev.jsonl"
+      M4: "reports/stage6/mention_predictions/predictions_M4_frozen_seed42_dev.jsonl"
+    finetuned:
+      M0: "reports/stage4/predictions_m0_finetuned_seed42_dev.jsonl"
+      M1: "reports/stage6/mention_predictions/predictions_M1_finetuned_seed42_dev.jsonl"
+      M2: "reports/stage6/mention_predictions/predictions_M2_finetuned_seed42_dev.jsonl"
+      M3: "reports/stage6/mention_predictions/predictions_M3_finetuned_seed42_dev.jsonl"
+      M4: "reports/stage6/mention_predictions/predictions_M4_finetuned_seed42_dev.jsonl"
+
+experiment_a:
+  seed: 42
+  fractions: [0.10, 0.25, 1.00]
+  draw_seeds: [101, 202, 303]
+  conditions: ["M0", "M1", "M2", "M3", "M4"]
+  pair_representation: "concat"
+  mlp_hidden_size: 256
+  mlp_dropout: 0.1
+  pos_weight: 10.0
+  # Primary low-resource protocol: identical fixed max_epochs & early stopping as Stage 4/6
+  frozen_epochs: 8
+  frozen_batch_size: 16
+  frozen_patience: 2
+  finetuned_epochs: 8
+  finetuned_microbatch_size: 8
+  finetuned_grad_accum_steps: 2
+  finetuned_patience: 2
+  reuse_stage6_100pct: true
+  # Separate matched-update sensitivity on 10% Draw 0 (repeated exposures to match ~1,496 updates)
+  matched_update_sensitivity:
+    enabled: true
+    draw_id: 0
+    fraction_tag: "10pct"
+    conditions: ["M2", "M3", "M4"]
+    target_epochs: 40         # ~760 updates (5x more updates than 8-epoch 10% run)
+    eval_every_n_epochs: 4
+    patience: 4               # 4 eval intervals (= 16 epochs) without improvement
+
+experiment_b:
+  seed: 42
+  conditions: ["M0", "M1", "M2", "M3", "M4"]
+  pos_weight: 10.0
+  # Primary parameter-matched relational head: Linear(3072, 128) -> 393,473 params (vs 393,729 original)
+  primary_relational:
+    pair_representation: "relational"
+    mlp_hidden_size: 128
+    mlp_dropout: 0.1
+  # Optional capacity diagnostic: relational head with hidden_size=256 (786,945 params)
+  capacity_diagnostic:
+    enabled: true
+    pair_representation: "relational"
+    mlp_hidden_size: 256
+    mlp_dropout: 0.1
+    frozen_conditions: ["M0", "M1", "M2", "M3", "M4"]
+    finetuned_conditions: ["M2", "M3", "M4"]
+
+bootstrap:
+  num_resamples: 2000
+  confidence_level: 0.95
+  seed: 42
+
+outputs:
+  splits_dir: "data/splits/stage8a"
+  checkpoints_dir: "checkpoints/stage8a"
+  report_dir: "reports/stage8a"
+  figures_dir: "reports/stage8a/figures"

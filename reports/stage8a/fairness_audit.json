@@ -1,0 +1,104 @@
+{
+  "generated_utc": "2026-12-06T20:13:51.395463+00:00",
+  "stage": "8A",
+  "seed": 42,
+  "held_out_eval_accessed": false,
+  "stage6_dataset_hashes_match": true,
+  "pre_verification": {
+    "all_encoder_provenance_verified": true,
+    "all_architectures_identical_init_head": true,
+    "concat_h256_matches_stage6_init_head": true,
+    "encoders": {
+      "M0": {
+        "encoder_checkpoint": "distilroberta-base",
+        "encoder_sha256": "970806834fc91ce3747e0369a8f176a8540254dd57f41018dc254806182960e1",
+        "matches_stage5_manifest": true
+      },
+      "M1": {
+        "encoder_checkpoint": "checkpoints/stage5/M1/seed42",
+        "encoder_sha256": "72bc33da94c70792f4cefdbd8c0cf1203606997f60a8ea2b3aa89c3b3d1f4a95",
+        "matches_stage5_manifest": true
+      },
+      "M2": {
+        "encoder_checkpoint": "checkpoints/stage5/M2/seed42",
+        "encoder_sha256": "d951b4e78f1ced65e5206ffbde365d1963a3f459ebfb345d72df986b32ac66d1",
+        "matches_stage5_manifest": true
+      },
+      "M3": {
+        "encoder_checkpoint": "checkpoints/stage5/M3/seed42",
+        "encoder_sha256": "40f1dd47f66b8398001165eca5d5dd2388a28dc33c7c9abfa8e33ee9d959eba3",
+        "matches_stage5_manifest": true
+      },
+      "M4": {
+        "encoder_checkpoint": "checkpoints/stage5/M4/seed42",
+        "encoder_sha256": "f111dde99f6ea36c110471e06fc97309720cb4a6a01917a1f1f1c7224926909a",
+        "matches_stage5_manifest": true
+      }
+    },
+    "architectures": {
+      "concat_h256": {
+        "pair_representation": "concat",
+        "mlp_hidden_size": 256,
+        "pair_head_params": 393729,
+        "all_conditions_identical_init_head": true,
+        "shared_init_pair_head_sha256": "37212d0ecb8762507cb4123fce9b88d51d32e648386befc2cb98bc9e9c5b70d4"
+      },
+      "relational_h128": {
+        "pair_representation": "relational",
+        "mlp_hidden_size": 128,
+        "pair_head_params": 393473,
+        "all_conditions_identical_init_head": true,
+        "shared_init_pair_head_sha256": "42be5ddabcedfc0616d26b5f1a17d42fae929a597bc9a74805d8beed54ac0a5a"
+      },
+      "relational_h256": {
+        "pair_representation": "relational",
+        "mlp_hidden_size": 256,
+        "pair_head_params": 786945,
+        "all_conditions_identical_init_head": true,
+        "shared_init_pair_head_sha256": "829bbed6517dc3317d3f73fd2f10333bc5fc72b37b5dd9af94b4a3ce4721d56c"
+      }
+    }
+  },
+  "subset_nesting_verified": true,
+  "data_order_hashes": {
+    "frozen_10pct_draw0": "6dc7d6e5c3695062a6e1915c2b1dd21fb352b84fccefe63b652e8bffe54b3ac2",
+    "frozen_25pct_draw0": "bd94b57d12441c522dee662df2a431b6339a3237d59a5d49c35665971fe11d6d",
+    "frozen_10pct_draw1": "5b338c95b26b650c3f8e4e08083d13a93127337356beb6aaa3a0ae260e2695d9",
+    "frozen_25pct_draw1": "1003c06707c330d143d0dba816dcef30f62039122cf2d559e905c557a100c3a1",
+    "frozen_10pct_draw2": "6dc7d6e5c3695062a6e1915c2b1dd21fb352b84fccefe63b652e8bffe54b3ac2",
+    "frozen_25pct_draw2": "bd94b57d12441c522dee662df2a431b6339a3237d59a5d49c35665971fe11d6d",
+    "finetuned_10pct_draw0": "83de97e581bea659aa4d2f4fb50d81f022602f6c4c050aed2a33fec4df689582",
+    "finetuned_10pct_draw1": "11713e73ac7f0e67ad352a544ca4e05bd8439d5bbb5e7c61cd54848974ec5959",
+    "finetuned_10pct_draw2": "8c3df073e16d34c4195c2c0b61177af4a9806e896686b17ca9efd16affdc578f",
+    "finetuned_25pct_draw0": "0f828f093f8fce59879217771cb71eb28ce08e57e29dff1a1a808fe88301b5b2",
+    "finetuned_25pct_draw1": "d4ff70e05a9dc1fd90f45dd6bc4adf2d60c23870162f8c75667dad6827645736",
+    "finetuned_25pct_draw2": "2bbd92f57956b4f462ce4f9952f55fef0ccdfa05013757427eea89fa7f5c808d"
+  },
+  "all_zero_nonfinite_skips": true,
+  "pair_head_parameter_counts": {
+    "concat_h256": {
+      "pair_representation": "concat",
+      "input_dim": 1536,
+      "mlp_hidden_size": 256,
+      "layer1_params": 393472,
+      "layer2_params": 257,
+      "total_pair_head_params": 393729
+    },
+    "relational_h128": {
+      "pair_representation": "relational",
+      "input_dim": 3072,
+      "mlp_hidden_size": 128,
+      "layer1_params": 393344,
+      "layer2_params": 129,
+      "total_pair_head_params": 393473
+    },
+    "relational_h256": {
+      "pair_representation": "relational",
+      "input_dim": 3072,
+      "mlp_hidden_size": 256,
+      "layer1_params": 786688,
+      "layer2_params": 257,
+      "total_pair_head_params": 786945
+    }
+  }
+}

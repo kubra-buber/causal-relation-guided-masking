@@ -1,0 +1,1224 @@
+{
+  "base_seed": 42,
+  "exposure_id": 0,
+  "successful_examples": [
+    {
+      "case_type": "successful_separation",
+      "note": "Clean M5/M6 separation (event Jaccard=0.43): M5 co-masks 0/10 true edges (100% partner visible), while M6 co-masks 3 and M3 co-masks 4.",
+      "window_id": "022c0655cf066ff81e99dff5769f5712__L512_O00_W000",
+      "doc_id": "022c0655cf066ff81e99dff5769f5712",
+      "title": "2009 Hong Kong Cricket Sixes",
+      "original_excerpt": "The 2009 Hong Kong Cricket Sixes was the fifteenth contesting of the tournament , taking place at Kowloon Cricket Club , Hong Kong . Eight nations competed in twenty-two matches over two days , 31 October \u2013 1 November 2009 . South Africa won the tournament , narrowly defeating hosts Hong Kong in the final , after Farhaan Behardien hit the required six off the last ball of the match . Despite losing in the final , Hong Kong 's Irfan Ahmed was awarded the Ben Hollioake Trophy , given to the player of the tournament . He played in all seven of Hong Kong 's matches , and finished with 163 runs",
+      "annotated_causal_edges": [
+        {
+          "source": "hit (EVENT_484b735df48bf06d863b3f871abfd5b7)",
+          "target": "defeating (EVENT_45b3f7dfdec35cfaad655ab7baa61613)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 15,
+          "sent_dist": 0
+        },
+        {
+          "source": "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+          "target": "returning (EVENT_64264ee52693805e667b98e40fb51543)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 205,
+          "sent_dist": 7
+        },
+        {
+          "source": "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+          "target": "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 187,
+          "sent_dist": 7
+        },
+        {
+          "source": "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+          "target": "boosted (EVENT_e5c7aae42962867ab5168b728b1ebd02)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 195,
+          "sent_dist": 7
+        },
+        {
+          "source": "returning (EVENT_64264ee52693805e667b98e40fb51543)",
+          "target": "boosted (EVENT_e5c7aae42962867ab5168b728b1ebd02)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 10,
+          "sent_dist": 0
+        },
+        {
+          "source": "played (EVENT_7319138f5dbab1d137f768148ef1e064)",
+          "target": "finished (EVENT_65f7a63395a1e3754e378117cee5bf52)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 12,
+          "sent_dist": 0
+        },
+        {
+          "source": "claimed (EVENT_a8504841d660fa5059655509651652ee)",
+          "target": "ranking (EVENT_c0b9a8b9a4f69ba519142926937cab01)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 19,
+          "sent_dist": 0
+        },
+        {
+          "source": "competed (EVENT_c78b7c664fa6013764453bab7312ba73)",
+          "target": "losing (EVENT_fd497e272ecfed5af730b5c693ef5fa0)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 52,
+          "sent_dist": 2
+        },
+        {
+          "source": "claimed (EVENT_cc3e7daf6f3839bd761bb811e35898d5)",
+          "target": "taking (EVENT_bde7bfbc8a9095dd748be0feabd2d068)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 6,
+          "sent_dist": 0
+        },
+        {
+          "source": "awarded (EVENT_f65a9e4835d36b615a743291d9466f05)",
+          "target": "given (EVENT_f369592bc566570cc60bb1c0f9b6f9cd)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 8,
+          "sent_dist": 0
+        }
+      ],
+      "num_total_true_edges": 10,
+      "m6_shuffled_edges_sample": [
+        {
+          "source": "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+          "target": "competed (EVENT_c78b7c664fa6013764453bab7312ba73)",
+          "tier": "G2",
+          "tok_dist": 20
+        },
+        {
+          "source": "defeating (EVENT_45b3f7dfdec35cfaad655ab7baa61613)",
+          "target": "returning (EVENT_64264ee52693805e667b98e40fb51543)",
+          "tier": "G2",
+          "tok_dist": 161
+        },
+        {
+          "source": "defeating (EVENT_45b3f7dfdec35cfaad655ab7baa61613)",
+          "target": "taking (EVENT_bde7bfbc8a9095dd748be0feabd2d068)",
+          "tier": "G2",
+          "tok_dist": 133
+        },
+        {
+          "source": "defeating (EVENT_45b3f7dfdec35cfaad655ab7baa61613)",
+          "target": "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+          "tier": "G2",
+          "tok_dist": 143
+        },
+        {
+          "source": "returning (EVENT_64264ee52693805e667b98e40fb51543)",
+          "target": "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+          "tier": "G2",
+          "tok_dist": 18
+        },
+        {
+          "source": "given (EVENT_f369592bc566570cc60bb1c0f9b6f9cd)",
+          "target": "claimed (EVENT_cc3e7daf6f3839bd761bb811e35898d5)",
+          "tier": "G2",
+          "tok_dist": 78
+        },
+        {
+          "source": "finished (EVENT_65f7a63395a1e3754e378117cee5bf52)",
+          "target": "claimed (EVENT_a8504841d660fa5059655509651652ee)",
+          "tier": "G2",
+          "tok_dist": 20
+        },
+        {
+          "source": "hit (EVENT_484b735df48bf06d863b3f871abfd5b7)",
+          "target": "awarded (EVENT_f65a9e4835d36b615a743291d9466f05)",
+          "tier": "G2",
+          "tok_dist": 26
+        },
+        {
+          "source": "ranking (EVENT_c0b9a8b9a4f69ba519142926937cab01)",
+          "target": "boosted (EVENT_e5c7aae42962867ab5168b728b1ebd02)",
+          "tier": "G2",
+          "tok_dist": 42
+        },
+        {
+          "source": "played (EVENT_7319138f5dbab1d137f768148ef1e064)",
+          "target": "losing (EVENT_fd497e272ecfed5af730b5c693ef5fa0)",
+          "tier": "G2",
+          "tok_dist": 30
+        }
+      ],
+      "methods": {
+        "M2": {
+          "total_targets_B": 38,
+          "event_targets_E": 10,
+          "true_causal_tokens": 9,
+          "other_event_tokens": 1,
+          "selected_event_triggers": [
+            "competed [EVENT_c78b7c664fa6013764453bab7312ba73, causal]",
+            "defeating [EVENT_45b3f7dfdec35cfaad655ab7baa61613, causal]",
+            "losing [EVENT_fd497e272ecfed5af730b5c693ef5fa0, causal]",
+            "finished [EVENT_65f7a63395a1e3754e378117cee5bf52, causal]",
+            "claimed [EVENT_a8504841d660fa5059655509651652ee, causal]",
+            "claimed [EVENT_cc3e7daf6f3839bd761bb811e35898d5, causal]",
+            "taking [EVENT_bde7bfbc8a9095dd748be0feabd2d068, causal]",
+            "boosted [EVENT_e5c7aae42962867ab5168b728b1ebd02, causal]",
+            "returning [EVENT_64264ee52693805e667b98e40fb51543, causal]",
+            "lost [EVENT_b14236da8b72050201b812e09752614a, other]"
+          ],
+          "vis_any_pre_pct": 55.6,
+          "vis_all_pre_pct": 33.3,
+          "edges_both_masked_pre": 3,
+          "total_undir_edges": 10,
+          "corrupted_excerpt": "The 2009 Hong Kong Cricket Sixes was the fifteenth contesting of<mask> tournament , taking place at Kowloon Cricket Club , Hong Kong . Eight nations<mask> in twenty-two matches over two days , 31 October \u2013 1 November 2009 .<mask> Africa won the tournament<mask> narrowly<mask> hosts Hong Kong in the final , after Farhaan Behardien hit<mask>aults six off Cosmetic last ball of<mask> match . Despite losing in<mask> final , Hong Kong '<mask> Irfan Ahmed was awarded the Ben Hollioake Trophy , given to the player272 the tournament . He played in all<mask> of Hong Kong 's matches , and<mask> with 163 runs"
+        },
+        "M3": {
+          "total_targets_B": 38,
+          "event_targets_E": 10,
+          "true_causal_tokens": 10,
+          "other_event_tokens": 0,
+          "selected_event_triggers": [
+            "competed [EVENT_c78b7c664fa6013764453bab7312ba73, causal]",
+            "defeating [EVENT_45b3f7dfdec35cfaad655ab7baa61613, causal]",
+            "losing [EVENT_fd497e272ecfed5af730b5c693ef5fa0, causal]",
+            "awarded [EVENT_f65a9e4835d36b615a743291d9466f05, causal]",
+            "given [EVENT_f369592bc566570cc60bb1c0f9b6f9cd, causal]",
+            "played [EVENT_7319138f5dbab1d137f768148ef1e064, causal]",
+            "finished [EVENT_65f7a63395a1e3754e378117cee5bf52, causal]",
+            "claimed [EVENT_a8504841d660fa5059655509651652ee, causal]",
+            "claimed [EVENT_cc3e7daf6f3839bd761bb811e35898d5, causal]",
+            "taking [EVENT_bde7bfbc8a9095dd748be0feabd2d068, causal]"
+          ],
+          "vis_any_pre_pct": 20.0,
+          "vis_all_pre_pct": 20.0,
+          "edges_both_masked_pre": 4,
+          "total_undir_edges": 10,
+          "corrupted_excerpt": "The 2009 Hong Kong Cricket Sixes was the fifteenth contesting of<mask> tournament , taking place at Kowloon Cricket Club , Hong Kong . Eight nations<mask> in twenty-two matches over two days , 31 October \u2013 1 November 2009 .<mask> Africa won the tournament<mask> narrowly<mask> hosts Hong Kong in the final , after Farhaan Behardien hit<mask>aults six off Cosmetic last ball of<mask> match . Despite losing in<mask> final , Hong Kong '<mask> Irfan Ahmed was<mask> the Ben Hollioake Trophy ,<mask> to the player272 the tournament . He<mask> in all<mask> of Hong Kong 's matches , and<mask> with 163 runs"
+        },
+        "M5": {
+          "total_targets_B": 38,
+          "event_targets_E": 10,
+          "true_causal_tokens": 8,
+          "other_event_tokens": 2,
+          "selected_event_triggers": [
+            "contesting [EVENT_5cda22249e483de0363150693ef720e1, causal]",
+            "taking place [EVENT_de94241c5be42820fc2724e779bda26a, other]",
+            "competed [EVENT_c78b7c664fa6013764453bab7312ba73, causal]",
+            "defeating [EVENT_45b3f7dfdec35cfaad655ab7baa61613, causal]",
+            "awarded [EVENT_f65a9e4835d36b615a743291d9466f05, causal]",
+            "finished [EVENT_65f7a63395a1e3754e378117cee5bf52, causal]",
+            "ranking [EVENT_c0b9a8b9a4f69ba519142926937cab01, causal]",
+            "claimed [EVENT_cc3e7daf6f3839bd761bb811e35898d5, causal]"
+          ],
+          "vis_any_pre_pct": 100.0,
+          "vis_all_pre_pct": 100.0,
+          "edges_both_masked_pre": 0,
+          "total_undir_edges": 10,
+          "corrupted_excerpt": "The 2009 Hong Kong Cricket Sixes was the fifteenth<mask><mask> of<mask> tournament ,<mask> place at Kowloon Cricket Club , Hong Kong . Eight nations<mask> in twenty-two matches over two days , 31 October \u2013 1 November 2009 .<mask> Africa won the tournament<mask> narrowly<mask> hosts Hong Kong in the final , after Farhaan Behardien hit<mask>aults six off Cosmetic last ball of<mask> match . Despite losing in<mask> final , Hong Kong '<mask> Irfan Ahmed was<mask> the Ben Hollioake Trophy , given to the player272 the tournament . He played in all<mask> of Hong Kong 's matches , and<mask> with 163 runs",
+          "protected_partners": [
+            "hit (EVENT_484b735df48bf06d863b3f871abfd5b7)",
+            "returning (EVENT_64264ee52693805e667b98e40fb51543)",
+            "played (EVENT_7319138f5dbab1d137f768148ef1e064)",
+            "claimed (EVENT_a8504841d660fa5059655509651652ee)",
+            "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+            "taking (EVENT_bde7bfbc8a9095dd748be0feabd2d068)",
+            "boosted (EVENT_e5c7aae42962867ab5168b728b1ebd02)",
+            "given (EVENT_f369592bc566570cc60bb1c0f9b6f9cd)",
+            "losing (EVENT_fd497e272ecfed5af730b5c693ef5fa0)"
+          ],
+          "coordinated_pairs": [
+            {
+              "target": "awarded (EVENT_f65a9e4835d36b615a743291d9466f05)",
+              "partner": "given (EVENT_f369592bc566570cc60bb1c0f9b6f9cd)",
+              "masked_role": "cause",
+              "tier": "TRUE",
+              "tok_dist": 8
+            },
+            {
+              "target": "finished (EVENT_65f7a63395a1e3754e378117cee5bf52)",
+              "partner": "played (EVENT_7319138f5dbab1d137f768148ef1e064)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 12
+            },
+            {
+              "target": "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+              "partner": "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+              "masked_role": "cause",
+              "tier": "TRUE",
+              "tok_dist": 187
+            },
+            {
+              "target": "competed (EVENT_c78b7c664fa6013764453bab7312ba73)",
+              "partner": "losing (EVENT_fd497e272ecfed5af730b5c693ef5fa0)",
+              "masked_role": "cause",
+              "tier": "TRUE",
+              "tok_dist": 52
+            },
+            {
+              "target": "defeating (EVENT_45b3f7dfdec35cfaad655ab7baa61613)",
+              "partner": "hit (EVENT_484b735df48bf06d863b3f871abfd5b7)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 15
+            },
+            {
+              "target": "claimed (EVENT_cc3e7daf6f3839bd761bb811e35898d5)",
+              "partner": "taking (EVENT_bde7bfbc8a9095dd748be0feabd2d068)",
+              "masked_role": "cause",
+              "tier": "TRUE",
+              "tok_dist": 6
+            },
+            {
+              "target": "ranking (EVENT_c0b9a8b9a4f69ba519142926937cab01)",
+              "partner": "claimed (EVENT_a8504841d660fa5059655509651652ee)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 19
+            }
+          ]
+        },
+        "M6": {
+          "total_targets_B": 38,
+          "event_targets_E": 10,
+          "true_causal_tokens": 7,
+          "other_event_tokens": 3,
+          "selected_event_triggers": [
+            "taking place [EVENT_de94241c5be42820fc2724e779bda26a, other]",
+            "competed [EVENT_c78b7c664fa6013764453bab7312ba73, causal]",
+            "defeating [EVENT_45b3f7dfdec35cfaad655ab7baa61613, causal]",
+            "hit [EVENT_484b735df48bf06d863b3f871abfd5b7, causal]",
+            "losing [EVENT_fd497e272ecfed5af730b5c693ef5fa0, causal]",
+            "claimed [EVENT_a8504841d660fa5059655509651652ee, causal]",
+            "ranking [EVENT_c0b9a8b9a4f69ba519142926937cab01, causal]",
+            "claimed [EVENT_cc3e7daf6f3839bd761bb811e35898d5, causal]",
+            "lost [EVENT_b14236da8b72050201b812e09752614a, other]"
+          ],
+          "vis_any_pre_pct": 14.3,
+          "vis_all_pre_pct": 14.3,
+          "edges_both_masked_pre": 3,
+          "total_undir_edges": 10,
+          "corrupted_excerpt": "The 2009 Hong Kong Cricket Sixes was the fifteenth contesting of<mask> tournament ,<mask> place at Kowloon Cricket Club , Hong Kong . Eight nations<mask> in twenty-two matches over two days , 31 October \u2013 1 November 2009 .<mask> Africa won the tournament<mask> narrowly<mask> hosts Hong Kong in the final , after Farhaan Behardien<mask><mask>aults six off Cosmetic last ball of<mask> match . Despite losing in<mask> final , Hong Kong '<mask> Irfan Ahmed was awarded the Ben Hollioake Trophy , given to the player272 the tournament . He played in all<mask> of Hong Kong 's matches , and finished with 163 runs",
+          "protected_partners": [
+            "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+            "returning (EVENT_64264ee52693805e667b98e40fb51543)",
+            "finished (EVENT_65f7a63395a1e3754e378117cee5bf52)",
+            "played (EVENT_7319138f5dbab1d137f768148ef1e064)",
+            "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+            "taking (EVENT_bde7bfbc8a9095dd748be0feabd2d068)",
+            "boosted (EVENT_e5c7aae42962867ab5168b728b1ebd02)",
+            "given (EVENT_f369592bc566570cc60bb1c0f9b6f9cd)",
+            "awarded (EVENT_f65a9e4835d36b615a743291d9466f05)"
+          ],
+          "coordinated_pairs": [
+            {
+              "target": "hit (EVENT_484b735df48bf06d863b3f871abfd5b7)",
+              "partner": "awarded (EVENT_f65a9e4835d36b615a743291d9466f05)",
+              "masked_role": "cause",
+              "tier": "G2",
+              "tok_dist": 26
+            },
+            {
+              "target": "losing (EVENT_fd497e272ecfed5af730b5c693ef5fa0)",
+              "partner": "played (EVENT_7319138f5dbab1d137f768148ef1e064)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 30
+            },
+            {
+              "target": "defeating (EVENT_45b3f7dfdec35cfaad655ab7baa61613)",
+              "partner": "topped (EVENT_bc10937975ce7c62a702798d78a03f05)",
+              "masked_role": "cause",
+              "tier": "G2",
+              "tok_dist": 143
+            },
+            {
+              "target": "competed (EVENT_c78b7c664fa6013764453bab7312ba73)",
+              "partner": "contesting (EVENT_5cda22249e483de0363150693ef720e1)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 20
+            },
+            {
+              "target": "claimed (EVENT_a8504841d660fa5059655509651652ee)",
+              "partner": "finished (EVENT_65f7a63395a1e3754e378117cee5bf52)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 20
+            },
+            {
+              "target": "ranking (EVENT_c0b9a8b9a4f69ba519142926937cab01)",
+              "partner": "boosted (EVENT_e5c7aae42962867ab5168b728b1ebd02)",
+              "masked_role": "cause",
+              "tier": "G2",
+              "tok_dist": 42
+            },
+            {
+              "target": "claimed (EVENT_cc3e7daf6f3839bd761bb811e35898d5)",
+              "partner": "given (EVENT_f369592bc566570cc60bb1c0f9b6f9cd)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 78
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_type": "successful_separation",
+      "note": "Clean M5/M6 separation (event Jaccard=0.43): M5 co-masks 0/4 true edges (100% partner visible), while M6 co-masks 1 and M3 co-masks 4.",
+      "window_id": "0234890408eb5f83dcf73f8dbc018522__L512_O00_W000",
+      "doc_id": "0234890408eb5f83dcf73f8dbc018522",
+      "title": "Million Puppet March",
+      "original_excerpt": "Initially called the Million Muppet March , Million Puppet March was a grassroots rally organized during the 2012 Presidential campaign in support of continued public funding of public media . The March took place of November 3 , 2012 . Co-organized by Michael Bellavia and Chris Mecham , the march was inspired by the comments of Presidential hopeful Mitt Romney during his 2012 presidential debate with Barack Obama . Romney promised to end funding for public broadcasting , saying during the debate that he would stop the federal subsidy to PBS . In particular , Romney added , `` I like PBS , I love Big Bird . '' Bellavia and Mecham viewed Romney 's threat as a straw man argument",
+      "annotated_causal_edges": [
+        {
+          "source": "comments (EVENT_80717d72a67f13b13eaea59ecde8d745)",
+          "target": "inspired (EVENT_74397773636b9e5ebaf62b97dfe08b9c)",
+          "relation_type": "CAUSE",
+          "tok_dist": 3,
+          "sent_dist": 0
+        },
+        {
+          "source": "took place (EVENT_54a1955f4df08b71e37757beee4c2027)",
+          "target": "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 128,
+          "sent_dist": 5
+        },
+        {
+          "source": "took place (EVENT_54a1955f4df08b71e37757beee4c2027)",
+          "target": "received (EVENT_a1e4ff04c82bf966bee1870c9ed9b813)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 133,
+          "sent_dist": 5
+        },
+        {
+          "source": "promised (EVENT_6f6cba91ff67e5b90346f8d563dcec24)",
+          "target": "end (EVENT_9bab26f1ab97e101d6f65ec026c5e661)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 2,
+          "sent_dist": 0
+        }
+      ],
+      "num_total_true_edges": 4,
+      "m6_shuffled_edges_sample": [
+        {
+          "source": "took place (EVENT_54a1955f4df08b71e37757beee4c2027)",
+          "target": "inspired (EVENT_74397773636b9e5ebaf62b97dfe08b9c)",
+          "tier": "G2",
+          "tok_dist": 23
+        },
+        {
+          "source": "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+          "target": "end (EVENT_9bab26f1ab97e101d6f65ec026c5e661)",
+          "tier": "G2",
+          "tok_dist": 84
+        },
+        {
+          "source": "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+          "target": "received (EVENT_a1e4ff04c82bf966bee1870c9ed9b813)",
+          "tier": "G2",
+          "tok_dist": 5
+        },
+        {
+          "source": "promised (EVENT_6f6cba91ff67e5b90346f8d563dcec24)",
+          "target": "comments (EVENT_80717d72a67f13b13eaea59ecde8d745)",
+          "tier": "G2",
+          "tok_dist": 16
+        }
+      ],
+      "methods": {
+        "M2": {
+          "total_targets_B": 41,
+          "event_targets_E": 10,
+          "true_causal_tokens": 4,
+          "other_event_tokens": 6,
+          "selected_event_triggers": [
+            "organized [EVENT_6bc71bc0933df86caa088003d421f52a, other]",
+            "march [EVENT_c43a1c3eede08796ec6ddfffd41deb09, other]",
+            "inspired [EVENT_74397773636b9e5ebaf62b97dfe08b9c, causal]",
+            "comments [EVENT_80717d72a67f13b13eaea59ecde8d745, causal]",
+            "debate [EVENT_b440bfaec287b21e438db2d9d0be53dd, other]",
+            "promised [EVENT_6f6cba91ff67e5b90346f8d563dcec24, causal]",
+            "end [EVENT_9bab26f1ab97e101d6f65ec026c5e661, causal]",
+            "saying [EVENT_e6a96a2277e0a50dec2a16964da0a536, other]",
+            "added [EVENT_688e49576b6fef75de4ffee235ad650a, other]",
+            "threat [EVENT_9ded12d2b40d95987ebbf87cdb8c77a0, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 2,
+          "total_undir_edges": 4,
+          "corrupted_excerpt": "<mask> called the Million Muppet March , Million Puppet March was a grassroots rally<mask> during the 2012 Presidential campaign in support<mask> continued public funding of public media .<mask> Kend took place of November 3 ,<mask> . Co-organized<mask><mask> Bellavia and Chris Mecham , the<mask> was<mask><mask> theadequ of Presidential hopeful Mitt<mask> during his 2012<mask><mask> with Barack sixty . Romney<mask> to<mask> funding for public broadcasting<mask><mask> during the debate that he would stop the federal subsidy to PBS . In<mask> , Romney<mask> , `` I like PBS , I love Big Bird<mask><mask> Bellavia and Mecham viewed Romney 's<mask> as a straw man argument"
+        },
+        "M3": {
+          "total_targets_B": 41,
+          "event_targets_E": 10,
+          "true_causal_tokens": 8,
+          "other_event_tokens": 2,
+          "selected_event_triggers": [
+            "took place [EVENT_54a1955f4df08b71e37757beee4c2027, causal]",
+            "inspired [EVENT_74397773636b9e5ebaf62b97dfe08b9c, causal]",
+            "comments [EVENT_80717d72a67f13b13eaea59ecde8d745, causal]",
+            "promised [EVENT_6f6cba91ff67e5b90346f8d563dcec24, causal]",
+            "end [EVENT_9bab26f1ab97e101d6f65ec026c5e661, causal]",
+            "stop [EVENT_50c7f20f9e776e9d8c4117919c61a0d3, other]",
+            "convey [EVENT_985bd44c3768df87409fc5da9f442fff, other]",
+            "drew [EVENT_9eddca59161cfb922d791076374ba5ec, causal]",
+            "received [EVENT_a1e4ff04c82bf966bee1870c9ed9b813, causal]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 4,
+          "total_undir_edges": 4,
+          "corrupted_excerpt": "<mask> called the Million Muppet March , Million Puppet March was a grassroots rally organized during the 2012 Presidential campaign in support<mask> continued public funding of public media .<mask> Kend<mask> place of November 3 ,<mask> . Co-organized<mask><mask> Bellavia and Chris Mecham , the march was<mask><mask> theadequ of Presidential hopeful Mitt<mask> during his 2012<mask> debate with Barack sixty . Romney<mask> to<mask> funding for public broadcasting<mask> saying during the debate that he would<mask> the federal subsidy to PBS . In<mask> , Romney added , `` I like PBS , I love Big Bird<mask><mask> Bellavia and Mecham viewed Romney 's threat as a straw man argument"
+        },
+        "M5": {
+          "total_targets_B": 41,
+          "event_targets_E": 10,
+          "true_causal_tokens": 4,
+          "other_event_tokens": 6,
+          "selected_event_triggers": [
+            "support [EVENT_0a21d77ad50afccdc103c24f41725890, other]",
+            "took place [EVENT_54a1955f4df08b71e37757beee4c2027, causal]",
+            "comments [EVENT_80717d72a67f13b13eaea59ecde8d745, causal]",
+            "debate [EVENT_b440bfaec287b21e438db2d9d0be53dd, other]",
+            "end [EVENT_9bab26f1ab97e101d6f65ec026c5e661, causal]",
+            "added [EVENT_688e49576b6fef75de4ffee235ad650a, other]",
+            "issue [EVENT_479e04c081310fc39dc547355a627b74, other]",
+            "march [EVENT_c43a1c3eede08796ec6ddfffd41deb09, other]",
+            "support [EVENT_0ab928e5ecc4dc3116bf3041de70b9c0, other]"
+          ],
+          "vis_any_pre_pct": 100.0,
+          "vis_all_pre_pct": 100.0,
+          "edges_both_masked_pre": 0,
+          "total_undir_edges": 4,
+          "corrupted_excerpt": "<mask> called the Million Muppet March , Million Puppet March was a grassroots rally organized during the 2012 Presidential campaign in<mask><mask> continued public funding of public media .<mask> Kend<mask> place of November 3 ,<mask> . Co-organized<mask><mask> Bellavia and Chris Mecham , the march was inspired<mask> theadequ of Presidential hopeful Mitt<mask> during his 2012<mask><mask> with Barack sixty . Romney promised to<mask> funding for public broadcasting<mask> saying during the debate that he would stop the federal subsidy to PBS . In<mask> , Romney<mask> , `` I like PBS , I love Big Bird<mask><mask> Bellavia and Mecham viewed Romney 's threat as a straw man argument",
+          "protected_partners": [
+            "promised (EVENT_6f6cba91ff67e5b90346f8d563dcec24)",
+            "inspired (EVENT_74397773636b9e5ebaf62b97dfe08b9c)",
+            "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+            "received (EVENT_a1e4ff04c82bf966bee1870c9ed9b813)"
+          ],
+          "coordinated_pairs": [
+            {
+              "target": "comments (EVENT_80717d72a67f13b13eaea59ecde8d745)",
+              "partner": "inspired (EVENT_74397773636b9e5ebaf62b97dfe08b9c)",
+              "masked_role": "cause",
+              "tier": "TRUE",
+              "tok_dist": 3
+            },
+            {
+              "target": "took place (EVENT_54a1955f4df08b71e37757beee4c2027)",
+              "partner": "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+              "masked_role": "cause",
+              "tier": "TRUE",
+              "tok_dist": 128
+            },
+            {
+              "target": "end (EVENT_9bab26f1ab97e101d6f65ec026c5e661)",
+              "partner": "promised (EVENT_6f6cba91ff67e5b90346f8d563dcec24)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 2
+            }
+          ]
+        },
+        "M6": {
+          "total_targets_B": 41,
+          "event_targets_E": 10,
+          "true_causal_tokens": 5,
+          "other_event_tokens": 5,
+          "selected_event_triggers": [
+            "called [EVENT_b41a17b49b1cc99da643a398e9024700, other]",
+            "organized [EVENT_6bc71bc0933df86caa088003d421f52a, other]",
+            "took place [EVENT_54a1955f4df08b71e37757beee4c2027, causal]",
+            "march [EVENT_c43a1c3eede08796ec6ddfffd41deb09, other]",
+            "comments [EVENT_80717d72a67f13b13eaea59ecde8d745, causal]",
+            "debate [EVENT_b440bfaec287b21e438db2d9d0be53dd, other]",
+            "end [EVENT_9bab26f1ab97e101d6f65ec026c5e661, causal]",
+            "issue [EVENT_479e04c081310fc39dc547355a627b74, other]",
+            "received [EVENT_a1e4ff04c82bf966bee1870c9ed9b813, causal]"
+          ],
+          "vis_any_pre_pct": 75.0,
+          "vis_all_pre_pct": 50.0,
+          "edges_both_masked_pre": 1,
+          "total_undir_edges": 4,
+          "corrupted_excerpt": "<mask><mask> the Million Muppet March , Million Puppet March was a grassroots rally<mask> during the 2012 Presidential campaign in support<mask> continued public funding of public media .<mask> Kend<mask> place of November 3 ,<mask> . Co-organized<mask><mask> Bellavia and Chris Mecham , the<mask> was inspired<mask> theadequ of Presidential hopeful Mitt<mask> during his 2012<mask><mask> with Barack sixty . Romney promised to<mask> funding for public broadcasting<mask> saying during the debate that he would stop the federal subsidy to PBS . In<mask> , Romney added , `` I like PBS , I love Big Bird<mask><mask> Bellavia and Mecham viewed Romney 's threat as a straw man argument",
+          "protected_partners": [
+            "promised (EVENT_6f6cba91ff67e5b90346f8d563dcec24)",
+            "inspired (EVENT_74397773636b9e5ebaf62b97dfe08b9c)",
+            "drew (EVENT_9eddca59161cfb922d791076374ba5ec)"
+          ],
+          "coordinated_pairs": [
+            {
+              "target": "end (EVENT_9bab26f1ab97e101d6f65ec026c5e661)",
+              "partner": "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 84
+            },
+            {
+              "target": "took place (EVENT_54a1955f4df08b71e37757beee4c2027)",
+              "partner": "inspired (EVENT_74397773636b9e5ebaf62b97dfe08b9c)",
+              "masked_role": "cause",
+              "tier": "G2",
+              "tok_dist": 23
+            },
+            {
+              "target": "comments (EVENT_80717d72a67f13b13eaea59ecde8d745)",
+              "partner": "promised (EVENT_6f6cba91ff67e5b90346f8d563dcec24)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 16
+            },
+            {
+              "target": "received (EVENT_a1e4ff04c82bf966bee1870c9ed9b813)",
+              "partner": "drew (EVENT_9eddca59161cfb922d791076374ba5ec)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case_type": "successful_separation",
+      "note": "Clean M5/M6 separation (event Jaccard=0.43): M5 co-masks 0/5 true edges (100% partner visible), while M6 co-masks 3 and M3 co-masks 4.",
+      "window_id": "0456407c93caa0add765f5f68011ec9d__L512_O00_W000",
+      "doc_id": "0456407c93caa0add765f5f68011ec9d",
+      "title": "1931 Southwest Sumatra earthquake",
+      "original_excerpt": "The 1931 Southwest Sumatra earthquake occurred on 25 September at 05:59 UTC . It was located between the Enggano Island and Sumatra , Indonesia , then under the rule of Dutch East Indies . It had a magnitude of 7.3 , or 7.5 . The earthquake occurred off southwest Sumatra . Some huts were shifted by about 0.5 metre . The earthquake could be felt in Padang , more than 500 km away and in Bandung , about 600 km away . It was reported that the earthquake was even felt in Pamekasan , Madura Island , about 1250 km away . A tsunami of 1 metre high",
+      "annotated_causal_edges": [
+        {
+          "source": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+          "target": "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+          "relation_type": "CAUSE",
+          "tok_dist": 9,
+          "sent_dist": 1
+        },
+        {
+          "source": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+          "target": "tsunami (EVENT_a76256cf3b6ef0016d61b195957d7989)",
+          "relation_type": "CAUSE",
+          "tok_dist": 49,
+          "sent_dist": 2
+        },
+        {
+          "source": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+          "target": "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 25,
+          "sent_dist": 1
+        },
+        {
+          "source": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+          "target": "reported (EVENT_d9b9dd195af32a167f87ade9eaa7cdf7)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 55,
+          "sent_dist": 2
+        },
+        {
+          "source": "tsunami (EVENT_a76256cf3b6ef0016d61b195957d7989)",
+          "target": "reported (EVENT_d9b9dd195af32a167f87ade9eaa7cdf7)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 6,
+          "sent_dist": 0
+        }
+      ],
+      "num_total_true_edges": 5,
+      "m6_shuffled_edges_sample": [
+        {
+          "source": "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+          "target": "reported (EVENT_d9b9dd195af32a167f87ade9eaa7cdf7)",
+          "tier": "G2",
+          "tok_dist": 64
+        },
+        {
+          "source": "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+          "target": "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)",
+          "tier": "G2",
+          "tok_dist": 34
+        },
+        {
+          "source": "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+          "target": "tsunami (EVENT_a76256cf3b6ef0016d61b195957d7989)",
+          "tier": "G2",
+          "tok_dist": 58
+        },
+        {
+          "source": "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)",
+          "target": "tsunami (EVENT_a76256cf3b6ef0016d61b195957d7989)",
+          "tier": "G2",
+          "tok_dist": 24
+        },
+        {
+          "source": "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)",
+          "target": "reported (EVENT_d9b9dd195af32a167f87ade9eaa7cdf7)",
+          "tier": "G2",
+          "tok_dist": 30
+        }
+      ],
+      "methods": {
+        "M2": {
+          "total_targets_B": 20,
+          "event_targets_E": 5,
+          "true_causal_tokens": 4,
+          "other_event_tokens": 1,
+          "selected_event_triggers": [
+            "occurred [EVENT_3f86ba4ecf57fab09b9529ba4ce92ad4, other]",
+            "earthquake [EVENT_5ebe2e335a7918126ad1cdc47493023a, causal]",
+            "shifted [EVENT_3f071eff2b798c0bbec44336b282958d, causal]",
+            "earthquake [EVENT_5ebe2e335a7918126ad1cdc47493023a, causal]",
+            "reported [EVENT_d9b9dd195af32a167f87ade9eaa7cdf7, causal]"
+          ],
+          "vis_any_pre_pct": 66.7,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 2,
+          "total_undir_edges": 5,
+          "corrupted_excerpt": "The 1931 Southwest Sumatra earthquake<mask> on<mask><mask> at 05:59 UTC .<mask> was located between the Enggano Island and<mask>atra , Indonesia , then under the rule of Dutch East Indies . It<mask> a magnitude of 7.3 , or 7.5 .<mask><mask> occurred off southwest Sumatra<mask> Some huts<mask> launched by about 0.5 metre . The needles could be felt in Padang<mask><mask> than 500 km away and in Bandung , about 600 km away . It<mask> reported thatowners earthquake was even felt in Pamekasan ,<mask>ura Island<mask> about 1250 km away . A tsunami of 1 metre high"
+        },
+        "M3": {
+          "total_targets_B": 20,
+          "event_targets_E": 5,
+          "true_causal_tokens": 5,
+          "other_event_tokens": 0,
+          "selected_event_triggers": [
+            "earthquake [EVENT_5ebe2e335a7918126ad1cdc47493023a, causal]",
+            "earthquake [EVENT_5ebe2e335a7918126ad1cdc47493023a, causal]",
+            "shifted [EVENT_3f071eff2b798c0bbec44336b282958d, causal]",
+            "tsunami [EVENT_a76256cf3b6ef0016d61b195957d7989, causal]",
+            "reported [EVENT_d9b9dd195af32a167f87ade9eaa7cdf7, causal]"
+          ],
+          "vis_any_pre_pct": 25.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 4,
+          "total_undir_edges": 5,
+          "corrupted_excerpt": "The 1931 Southwest Sumatra<mask> occurred on<mask><mask> at 05:59 UTC .<mask> was located between the Enggano Island and<mask>atra , Indonesia , then under the rule of Dutch East Indies . It<mask> a magnitude of 7.3 , or 7.5 .<mask><mask> occurred off southwest Sumatra<mask> Some huts<mask> launched by about 0.5 metre . The earthquake could be felt in Padang<mask><mask> than 500 km away and in Bandung , about 600 km away . It<mask> reported thatowners earthquake was even felt in Pamekasan ,<mask>ura Island<mask> about 1250 km away . A<mask> of 1 metre high"
+        },
+        "M5": {
+          "total_targets_B": 20,
+          "event_targets_E": 5,
+          "true_causal_tokens": 3,
+          "other_event_tokens": 2,
+          "selected_event_triggers": [
+            "occurred [EVENT_3f86ba4ecf57fab09b9529ba4ce92ad4, other]",
+            "occurred [EVENT_765002cb7e7db7d8cf43c80c67156569, other]",
+            "shifted [EVENT_3f071eff2b798c0bbec44336b282958d, causal]",
+            "reported [EVENT_639ba979d466f12f2ad046c038d34c1a, causal]",
+            "reported [EVENT_d9b9dd195af32a167f87ade9eaa7cdf7, causal]"
+          ],
+          "vis_any_pre_pct": 100.0,
+          "vis_all_pre_pct": 100.0,
+          "edges_both_masked_pre": 0,
+          "total_undir_edges": 5,
+          "corrupted_excerpt": "The 1931 Southwest Sumatra earthquake<mask> on<mask><mask> at 05:59 UTC .<mask> was located between the Enggano Island and<mask>atra , Indonesia , then under the rule of Dutch East Indies . It<mask> a magnitude of 7.3 , or 7.5 .<mask> earthquake<mask> off southwest Sumatra<mask> Some huts<mask> launched by about 0.5 metre . The earthquake could be felt in Padang<mask><mask> than 500 km away and in Bandung , about 600 km away . It<mask> reported thatowners earthquake was even felt in Pamekasan ,<mask>ura Island<mask> about 1250 km away . A tsunami of 1 metre high",
+          "protected_partners": [
+            "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+            "tsunami (EVENT_a76256cf3b6ef0016d61b195957d7989)"
+          ],
+          "coordinated_pairs": [
+            {
+              "target": "reported (EVENT_d9b9dd195af32a167f87ade9eaa7cdf7)",
+              "partner": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 55
+            },
+            {
+              "target": "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+              "partner": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 9
+            },
+            {
+              "target": "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)",
+              "partner": "earthquake (EVENT_5ebe2e335a7918126ad1cdc47493023a)",
+              "masked_role": "effect",
+              "tier": "TRUE",
+              "tok_dist": 25
+            }
+          ]
+        },
+        "M6": {
+          "total_targets_B": 20,
+          "event_targets_E": 5,
+          "true_causal_tokens": 3,
+          "other_event_tokens": 2,
+          "selected_event_triggers": [
+            "occurred [EVENT_3f86ba4ecf57fab09b9529ba4ce92ad4, other]",
+            "occurred [EVENT_765002cb7e7db7d8cf43c80c67156569, other]",
+            "earthquake [EVENT_5ebe2e335a7918126ad1cdc47493023a, causal]",
+            "tsunami [EVENT_a76256cf3b6ef0016d61b195957d7989, causal]",
+            "reported [EVENT_d9b9dd195af32a167f87ade9eaa7cdf7, causal]"
+          ],
+          "vis_any_pre_pct": 33.3,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 3,
+          "total_undir_edges": 5,
+          "corrupted_excerpt": "The 1931 Southwest Sumatra earthquake<mask> on<mask><mask> at 05:59 UTC .<mask> was located between the Enggano Island and<mask>atra , Indonesia , then under the rule of Dutch East Indies . It<mask> a magnitude of 7.3 , or 7.5 .<mask> earthquake<mask> off southwest Sumatra<mask> Some huts<mask> shifted by about 0.5 metre . The needles could be felt in Padang<mask><mask> than 500 km away and in Bandung , about 600 km away . It<mask> reported thatowners earthquake was even felt in Pamekasan ,<mask>ura Island<mask> about 1250 km away . A<mask> of 1 metre high",
+          "protected_partners": [
+            "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+            "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)"
+          ],
+          "coordinated_pairs": [
+            {
+              "target": "tsunami (EVENT_a76256cf3b6ef0016d61b195957d7989)",
+              "partner": "shifted (EVENT_3f071eff2b798c0bbec44336b282958d)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 58
+            },
+            {
+              "target": "reported (EVENT_d9b9dd195af32a167f87ade9eaa7cdf7)",
+              "partner": "reported (EVENT_639ba979d466f12f2ad046c038d34c1a)",
+              "masked_role": "effect",
+              "tier": "G2",
+              "tok_dist": 30
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "collapse_examples": [
+    {
+      "case_type": "collapse_small_window_g1_fallback",
+      "note": "Collapse case: window has only 2 causal events connected by 1 edge (0 non-causal G2 pairs available); M6 falls back to a G1 (causal, other) pair and selects the identical event targets as M5.",
+      "window_id": "079924109151c35a4e3e7f2e493a9fa6__L512_O00_W000",
+      "doc_id": "079924109151c35a4e3e7f2e493a9fa6",
+      "title": "Wakestock (Wales)",
+      "original_excerpt": "Wakestock was Europe 's largest wakeboard music festival , combining the cultures of music and wakeboarding . It was held on the Ll\u0177n Peninsula in North Wales , in between Pwllheli and Llanbedrog . Founded by Mark Durston , the festival began in Abersoch , North Wales back in 2000 , when it was a wakeboard contest with a party in a car park for 800 people , and from then on played host to some of the industry 's leading bands and DJ 's , along with the biggest wakeboard competition in Europe . In 2008 50 % of the festival was sold to Kil",
+      "annotated_causal_edges": [
+        {
+          "source": "began (EVENT_f5ae10e6cb310c678dffc91f369c05e1)",
+          "target": "entered (EVENT_72ac5cb079fc525a967d23242a2681a4)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 86,
+          "sent_dist": 2
+        }
+      ],
+      "num_total_true_edges": 1,
+      "m6_shuffled_edges_sample": [
+        {
+          "source": "began (EVENT_f5ae10e6cb310c678dffc91f369c05e1)",
+          "target": "become (EVENT_0314705c272b73cb4e5b4735a3091272)",
+          "tier": "G1_FB",
+          "tok_dist": 91
+        }
+      ],
+      "methods": {
+        "M2": {
+          "total_targets_B": 63,
+          "event_targets_E": 16,
+          "true_causal_tokens": 2,
+          "other_event_tokens": 14,
+          "selected_event_triggers": [
+            "combining [EVENT_04d23c1ff78c6953ae6b4a6f7f9c4bed, other]",
+            "began [EVENT_f5ae10e6cb310c678dffc91f369c05e1, causal]",
+            "sold [EVENT_a15319ccbd6a830cfd0a0a6c0ce8f48c, other]",
+            "entered [EVENT_72ac5cb079fc525a967d23242a2681a4, causal]",
+            "become [EVENT_0314705c272b73cb4e5b4735a3091272, other]",
+            "looks [EVENT_625c4bfe36b4f3f3889ad8779134fb20, other]",
+            "allows [EVENT_6eda59b8585c8e4ceb9f2f3a69c2eddc, other]",
+            "consisted [EVENT_fa8e48d2f3c0a8c16c5d76926d97282c, other]",
+            "connected [EVENT_88d9250d85f4397cac16d64344c77a39, other]",
+            "towed [EVENT_ac21dfa0b1dccda567578d08640ce48b, other]",
+            "announced [EVENT_609e9be84ae912de4e5bc2df20a3a493, other]",
+            "return [EVENT_979bf2edceded95d4a900c324b169721, other]",
+            "cancelled [EVENT_9d2b8fad3af7a6569ac2a4af001b702f, other]",
+            "said [EVENT_b28cce03f3b24ea87ee1097a5f191a30, other]",
+            "takes place [EVENT_37e48c0be2b89ff8e39187ba67b52521, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 1,
+          "total_undir_edges": 1,
+          "corrupted_excerpt": "Wakestock was<mask> 's largest wake<mask> music festival ,<mask> the cultures of music and wakeboarding . It was held<mask><mask> Ll\u0177n Peninsula in<mask> Wales , in<mask> Pwll<mask>i and Llanbedrog . Founded by Mark<mask>ston<mask> the festivalSet in<mask>bersoch , North Wales back in 2000 , when it was a wakeboard contest with a party in a car park for 800 people<mask> and from then on played Sear to<mask> of the industry scenarios leading<mask> and DJ ' IF , along with the biggest wakeboard competition<mask> Europe .<mask> 2008 50 % of the festival was<mask><mask> Kil"
+        },
+        "M3": {
+          "total_targets_B": 63,
+          "event_targets_E": 16,
+          "true_causal_tokens": 2,
+          "other_event_tokens": 14,
+          "selected_event_triggers": [
+            "combining [EVENT_04d23c1ff78c6953ae6b4a6f7f9c4bed, other]",
+            "began [EVENT_f5ae10e6cb310c678dffc91f369c05e1, causal]",
+            "sold [EVENT_a15319ccbd6a830cfd0a0a6c0ce8f48c, other]",
+            "entered [EVENT_72ac5cb079fc525a967d23242a2681a4, causal]",
+            "become [EVENT_0314705c272b73cb4e5b4735a3091272, other]",
+            "looks [EVENT_625c4bfe36b4f3f3889ad8779134fb20, other]",
+            "allows [EVENT_6eda59b8585c8e4ceb9f2f3a69c2eddc, other]",
+            "consisted [EVENT_fa8e48d2f3c0a8c16c5d76926d97282c, other]",
+            "connected [EVENT_88d9250d85f4397cac16d64344c77a39, other]",
+            "towed [EVENT_ac21dfa0b1dccda567578d08640ce48b, other]",
+            "announced [EVENT_609e9be84ae912de4e5bc2df20a3a493, other]",
+            "return [EVENT_979bf2edceded95d4a900c324b169721, other]",
+            "cancelled [EVENT_9d2b8fad3af7a6569ac2a4af001b702f, other]",
+            "said [EVENT_b28cce03f3b24ea87ee1097a5f191a30, other]",
+            "takes place [EVENT_37e48c0be2b89ff8e39187ba67b52521, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 1,
+          "total_undir_edges": 1,
+          "corrupted_excerpt": "Wakestock was<mask> 's largest wake<mask> music festival ,<mask> the cultures of music and wakeboarding . It was held<mask><mask> Ll\u0177n Peninsula in<mask> Wales , in<mask> Pwll<mask>i and Llanbedrog . Founded by Mark<mask>ston<mask> the festivalSet in<mask>bersoch , North Wales back in 2000 , when it was a wakeboard contest with a party in a car park for 800 people<mask> and from then on played Sear to<mask> of the industry scenarios leading<mask> and DJ ' IF , along with the biggest wakeboard competition<mask> Europe .<mask> 2008 50 % of the festival was<mask><mask> Kil"
+        },
+        "M5": {
+          "total_targets_B": 63,
+          "event_targets_E": 16,
+          "true_causal_tokens": 2,
+          "other_event_tokens": 14,
+          "selected_event_triggers": [
+            "combining [EVENT_04d23c1ff78c6953ae6b4a6f7f9c4bed, other]",
+            "began [EVENT_f5ae10e6cb310c678dffc91f369c05e1, causal]",
+            "sold [EVENT_a15319ccbd6a830cfd0a0a6c0ce8f48c, other]",
+            "entered [EVENT_72ac5cb079fc525a967d23242a2681a4, causal]",
+            "become [EVENT_0314705c272b73cb4e5b4735a3091272, other]",
+            "looks [EVENT_625c4bfe36b4f3f3889ad8779134fb20, other]",
+            "allows [EVENT_6eda59b8585c8e4ceb9f2f3a69c2eddc, other]",
+            "consisted [EVENT_fa8e48d2f3c0a8c16c5d76926d97282c, other]",
+            "connected [EVENT_88d9250d85f4397cac16d64344c77a39, other]",
+            "towed [EVENT_ac21dfa0b1dccda567578d08640ce48b, other]",
+            "announced [EVENT_609e9be84ae912de4e5bc2df20a3a493, other]",
+            "return [EVENT_979bf2edceded95d4a900c324b169721, other]",
+            "cancelled [EVENT_9d2b8fad3af7a6569ac2a4af001b702f, other]",
+            "said [EVENT_b28cce03f3b24ea87ee1097a5f191a30, other]",
+            "takes place [EVENT_37e48c0be2b89ff8e39187ba67b52521, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 1,
+          "total_undir_edges": 1,
+          "corrupted_excerpt": "Wakestock was<mask> 's largest wake<mask> music festival ,<mask> the cultures of music and wakeboarding . It was held<mask><mask> Ll\u0177n Peninsula in<mask> Wales , in<mask> Pwll<mask>i and Llanbedrog . Founded by Mark<mask>ston<mask> the festivalSet in<mask>bersoch , North Wales back in 2000 , when it was a wakeboard contest with a party in a car park for 800 people<mask> and from then on played Sear to<mask> of the industry scenarios leading<mask> and DJ ' IF , along with the biggest wakeboard competition<mask> Europe .<mask> 2008 50 % of the festival was<mask><mask> Kil",
+          "protected_partners": [],
+          "coordinated_pairs": []
+        },
+        "M6": {
+          "total_targets_B": 63,
+          "event_targets_E": 16,
+          "true_causal_tokens": 2,
+          "other_event_tokens": 14,
+          "selected_event_triggers": [
+            "combining [EVENT_04d23c1ff78c6953ae6b4a6f7f9c4bed, other]",
+            "began [EVENT_f5ae10e6cb310c678dffc91f369c05e1, causal]",
+            "sold [EVENT_a15319ccbd6a830cfd0a0a6c0ce8f48c, other]",
+            "entered [EVENT_72ac5cb079fc525a967d23242a2681a4, causal]",
+            "become [EVENT_0314705c272b73cb4e5b4735a3091272, other]",
+            "looks [EVENT_625c4bfe36b4f3f3889ad8779134fb20, other]",
+            "allows [EVENT_6eda59b8585c8e4ceb9f2f3a69c2eddc, other]",
+            "consisted [EVENT_fa8e48d2f3c0a8c16c5d76926d97282c, other]",
+            "connected [EVENT_88d9250d85f4397cac16d64344c77a39, other]",
+            "towed [EVENT_ac21dfa0b1dccda567578d08640ce48b, other]",
+            "announced [EVENT_609e9be84ae912de4e5bc2df20a3a493, other]",
+            "return [EVENT_979bf2edceded95d4a900c324b169721, other]",
+            "cancelled [EVENT_9d2b8fad3af7a6569ac2a4af001b702f, other]",
+            "said [EVENT_b28cce03f3b24ea87ee1097a5f191a30, other]",
+            "takes place [EVENT_37e48c0be2b89ff8e39187ba67b52521, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 1,
+          "total_undir_edges": 1,
+          "corrupted_excerpt": "Wakestock was<mask> 's largest wake<mask> music festival ,<mask> the cultures of music and wakeboarding . It was held<mask><mask> Ll\u0177n Peninsula in<mask> Wales , in<mask> Pwll<mask>i and Llanbedrog . Founded by Mark<mask>ston<mask> the festivalSet in<mask>bersoch , North Wales back in 2000 , when it was a wakeboard contest with a party in a car park for 800 people<mask> and from then on played Sear to<mask> of the industry scenarios leading<mask> and DJ ' IF , along with the biggest wakeboard competition<mask> Europe .<mask> 2008 50 % of the festival was<mask><mask> Kil",
+          "protected_partners": [],
+          "coordinated_pairs": []
+        }
+      }
+    },
+    {
+      "case_type": "partial_collapse_quota_fill_fallback",
+      "note": "Quota-conflict fallback case: insufficient non-causal events remain to satisfy exact event quota E after partner protection, so M5 falls back to unbanned causal mentions (preserving exact E).",
+      "window_id": "07f2b50e186d31aa0ed9404dfd63066c__L512_O00_W000",
+      "doc_id": "07f2b50e186d31aa0ed9404dfd63066c",
+      "title": "1962 Rangoon University protests",
+      "original_excerpt": "The 1962 Rangoon University protests were a series of marches , demonstrations , and protests against stricter campus regulations , the end of the system of university self-administration , and the policy of the new military regime of General Ne Win . The main events took place in Rangoon , Burma ( Myanmar ) on 7\u20138 July 1962 . On 7 July 1962 , the military regime violently suppressed a student demonstration at Rangoon University attended by some 2,000 students . This resulted in the deaths of more than one hundred , and the arrest of more than 3,000 students according to unofficial but reliable sources . However , official government statements put the",
+      "annotated_causal_edges": [
+        {
+          "source": "reforms (EVENT_b0a947af233d05aa6e7b0a3c483b96d1)",
+          "target": "hampered (EVENT_3339f17a823c4859083433245863ccea)",
+          "relation_type": "CAUSE",
+          "tok_dist": 22,
+          "sent_dist": 0
+        },
+        {
+          "source": "suppressed (EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5)",
+          "target": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "relation_type": "CAUSE",
+          "tok_dist": 21,
+          "sent_dist": 1
+        },
+        {
+          "source": "suppressed (EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5)",
+          "target": "arrest (EVENT_7dc8583402c5117145d6faac27cfd44c)",
+          "relation_type": "CAUSE",
+          "tok_dist": 30,
+          "sent_dist": 1
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "hampered (EVENT_3339f17a823c4859083433245863ccea)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 386,
+          "sent_dist": 11
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 92,
+          "sent_dist": 3
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "ending (EVENT_78df899294bd8b050b26d75fef0d0953)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 301,
+          "sent_dist": 9
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "arrest (EVENT_7dc8583402c5117145d6faac27cfd44c)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 101,
+          "sent_dist": 3
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "reforms (EVENT_b0a947af233d05aa6e7b0a3c483b96d1)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 364,
+          "sent_dist": 11
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "erupted (EVENT_cc04be6fbc0850ecdd136f27926c5a83)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 426,
+          "sent_dist": 12
+        },
+        {
+          "source": "protests (EVENT_a4b0191490af213898528a7f4c492495)",
+          "target": "suppressed (EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 71,
+          "sent_dist": 2
+        },
+        {
+          "source": "reforms (EVENT_b0a947af233d05aa6e7b0a3c483b96d1)",
+          "target": "erupted (EVENT_cc04be6fbc0850ecdd136f27926c5a83)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 62,
+          "sent_dist": 1
+        },
+        {
+          "source": "suppressed (EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5)",
+          "target": "ending (EVENT_78df899294bd8b050b26d75fef0d0953)",
+          "relation_type": "PRECONDITION",
+          "tok_dist": 230,
+          "sent_dist": 7
+        }
+      ],
+      "num_total_true_edges": 12,
+      "m6_shuffled_edges_sample": [
+        {
+          "source": "suppressed (EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5)",
+          "target": "erupted (EVENT_cc04be6fbc0850ecdd136f27926c5a83)",
+          "tier": "G2",
+          "tok_dist": 355
+        },
+        {
+          "source": "ending (EVENT_78df899294bd8b050b26d75fef0d0953)",
+          "target": "reforms (EVENT_b0a947af233d05aa6e7b0a3c483b96d1)",
+          "tier": "G2",
+          "tok_dist": 63
+        },
+        {
+          "source": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "target": "erupted (EVENT_cc04be6fbc0850ecdd136f27926c5a83)",
+          "tier": "G2",
+          "tok_dist": 334
+        },
+        {
+          "source": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "target": "reforms (EVENT_b0a947af233d05aa6e7b0a3c483b96d1)",
+          "tier": "G2",
+          "tok_dist": 272
+        },
+        {
+          "source": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "target": "arrest (EVENT_7dc8583402c5117145d6faac27cfd44c)",
+          "tier": "G2",
+          "tok_dist": 9
+        },
+        {
+          "source": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "target": "hampered (EVENT_3339f17a823c4859083433245863ccea)",
+          "tier": "G2",
+          "tok_dist": 294
+        },
+        {
+          "source": "deaths (EVENT_46879601d6d059e6d9e035055e7eb3a9)",
+          "target": "ending (EVENT_78df899294bd8b050b26d75fef0d0953)",
+          "tier": "G2",
+          "tok_dist": 209
+        },
+        {
+          "source": "suppressed (EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5)",
+          "target": "hampered (EVENT_3339f17a823c4859083433245863ccea)",
+          "tier": "G2",
+          "tok_dist": 315
+        },
+        {
+          "source": "ending (EVENT_78df899294bd8b050b26d75fef0d0953)",
+          "target": "arrest (EVENT_7dc8583402c5117145d6faac27cfd44c)",
+          "tier": "G2",
+          "tok_dist": 200
+        },
+        {
+          "source": "hampered (EVENT_3339f17a823c4859083433245863ccea)",
+          "target": "erupted (EVENT_cc04be6fbc0850ecdd136f27926c5a83)",
+          "tier": "G2",
+          "tok_dist": 40
+        },
+        {
+          "source": "ending (EVENT_78df899294bd8b050b26d75fef0d0953)",
+          "target": "hampered (EVENT_3339f17a823c4859083433245863ccea)",
+          "tier": "G2",
+          "tok_dist": 85
+        },
+        {
+          "source": "arrest (EVENT_7dc8583402c5117145d6faac27cfd44c)",
+          "target": "erupted (EVENT_cc04be6fbc0850ecdd136f27926c5a83)",
+          "tier": "G2",
+          "tok_dist": 325
+        }
+      ],
+      "methods": {
+        "M2": {
+          "total_targets_B": 77,
+          "event_targets_E": 19,
+          "true_causal_tokens": 8,
+          "other_event_tokens": 11,
+          "selected_event_triggers": [
+            "protests [EVENT_a4b0191490af213898528a7f4c492495, causal]",
+            "took place [EVENT_df6c73f629d70ad5bb46008becabf98c, other]",
+            "suppressed [EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5, causal]",
+            "attended [EVENT_436c7ac9d3cbf65d108706d1ec4886b2, other]",
+            "deaths [EVENT_46879601d6d059e6d9e035055e7eb3a9, causal]",
+            "arrest [EVENT_7dc8583402c5117145d6faac27cfd44c, causal]",
+            "blew up [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]",
+            "struggle [EVENT_3c87803a48d80ac351c46cb3fb6306d2, other]",
+            "demonstrated [EVENT_445243c5b1be92c677b75b087527a9ee, other]",
+            "began [EVENT_299ff65d7d28c34dd2826b4078d98379, other]",
+            "ending [EVENT_78df899294bd8b050b26d75fef0d0953, causal]",
+            "created [EVENT_85522dd212aed7802ba94b8e8fa70b28, other]",
+            "sent [EVENT_caed51933231ec12d95b22b44cab4bcf, other]",
+            "reforms [EVENT_b0a947af233d05aa6e7b0a3c483b96d1, causal]",
+            "hampered [EVENT_3339f17a823c4859083433245863ccea, causal]",
+            "erupted [EVENT_cc04be6fbc0850ecdd136f27926c5a83, causal]",
+            "destruction [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 12,
+          "total_undir_edges": 12,
+          "corrupted_excerpt": "The 1962 Rang<mask> University<mask> were a series of marches , demonstrations<mask> and protests against stricter campus<mask> , the end of the system of university self<mask>administration , and the policy of the new military regime of<mask> Ne Win . The amnesty<mask><mask><mask> in Rangoon , Burma ( Myanmar ) on 7\u20138 July 1962 . On 7 July 1962 , the military regime violently<mask><mask> student demonstration at Rangoon University<mask> by some 2,000 students . This resulted in the<mask> of more than<mask> hundred , and the<mask> of more than 3,000 students according to unofficial but reliable sources . However , official government statements put the"
+        },
+        "M3": {
+          "total_targets_B": 77,
+          "event_targets_E": 19,
+          "true_causal_tokens": 8,
+          "other_event_tokens": 11,
+          "selected_event_triggers": [
+            "protests [EVENT_a4b0191490af213898528a7f4c492495, causal]",
+            "took place [EVENT_df6c73f629d70ad5bb46008becabf98c, other]",
+            "suppressed [EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5, causal]",
+            "attended [EVENT_436c7ac9d3cbf65d108706d1ec4886b2, other]",
+            "deaths [EVENT_46879601d6d059e6d9e035055e7eb3a9, causal]",
+            "arrest [EVENT_7dc8583402c5117145d6faac27cfd44c, causal]",
+            "blew up [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]",
+            "struggle [EVENT_3c87803a48d80ac351c46cb3fb6306d2, other]",
+            "demonstrated [EVENT_445243c5b1be92c677b75b087527a9ee, other]",
+            "began [EVENT_299ff65d7d28c34dd2826b4078d98379, other]",
+            "ending [EVENT_78df899294bd8b050b26d75fef0d0953, causal]",
+            "created [EVENT_85522dd212aed7802ba94b8e8fa70b28, other]",
+            "sent [EVENT_caed51933231ec12d95b22b44cab4bcf, other]",
+            "reforms [EVENT_b0a947af233d05aa6e7b0a3c483b96d1, causal]",
+            "hampered [EVENT_3339f17a823c4859083433245863ccea, causal]",
+            "erupted [EVENT_cc04be6fbc0850ecdd136f27926c5a83, causal]",
+            "destruction [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 12,
+          "total_undir_edges": 12,
+          "corrupted_excerpt": "The 1962 Rang<mask> University<mask> were a series of marches , demonstrations<mask> and protests against stricter campus<mask> , the end of the system of university self<mask>administration , and the policy of the new military regime of<mask> Ne Win . The amnesty<mask><mask><mask> in Rangoon , Burma ( Myanmar ) on 7\u20138 July 1962 . On 7 July 1962 , the military regime violently<mask><mask> student demonstration at Rangoon University<mask> by some 2,000 students . This resulted in the<mask> of more than<mask> hundred , and the<mask> of more than 3,000 students according to unofficial but reliable sources . However , official government statements put the"
+        },
+        "M5": {
+          "total_targets_B": 77,
+          "event_targets_E": 19,
+          "true_causal_tokens": 8,
+          "other_event_tokens": 11,
+          "selected_event_triggers": [
+            "protests [EVENT_a4b0191490af213898528a7f4c492495, causal]",
+            "took place [EVENT_df6c73f629d70ad5bb46008becabf98c, other]",
+            "suppressed [EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5, causal]",
+            "attended [EVENT_436c7ac9d3cbf65d108706d1ec4886b2, other]",
+            "deaths [EVENT_46879601d6d059e6d9e035055e7eb3a9, causal]",
+            "arrest [EVENT_7dc8583402c5117145d6faac27cfd44c, causal]",
+            "blew up [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]",
+            "struggle [EVENT_3c87803a48d80ac351c46cb3fb6306d2, other]",
+            "demonstrated [EVENT_445243c5b1be92c677b75b087527a9ee, other]",
+            "began [EVENT_299ff65d7d28c34dd2826b4078d98379, other]",
+            "ending [EVENT_78df899294bd8b050b26d75fef0d0953, causal]",
+            "created [EVENT_85522dd212aed7802ba94b8e8fa70b28, other]",
+            "sent [EVENT_caed51933231ec12d95b22b44cab4bcf, other]",
+            "reforms [EVENT_b0a947af233d05aa6e7b0a3c483b96d1, causal]",
+            "hampered [EVENT_3339f17a823c4859083433245863ccea, causal]",
+            "erupted [EVENT_cc04be6fbc0850ecdd136f27926c5a83, causal]",
+            "destruction [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 12,
+          "total_undir_edges": 12,
+          "corrupted_excerpt": "The 1962 Rang<mask> University<mask> were a series of marches , demonstrations<mask> and protests against stricter campus<mask> , the end of the system of university self<mask>administration , and the policy of the new military regime of<mask> Ne Win . The amnesty<mask><mask><mask> in Rangoon , Burma ( Myanmar ) on 7\u20138 July 1962 . On 7 July 1962 , the military regime violently<mask><mask> student demonstration at Rangoon University<mask> by some 2,000 students . This resulted in the<mask> of more than<mask> hundred , and the<mask> of more than 3,000 students according to unofficial but reliable sources . However , official government statements put the",
+          "protected_partners": [],
+          "coordinated_pairs": []
+        },
+        "M6": {
+          "total_targets_B": 77,
+          "event_targets_E": 19,
+          "true_causal_tokens": 8,
+          "other_event_tokens": 11,
+          "selected_event_triggers": [
+            "protests [EVENT_a4b0191490af213898528a7f4c492495, causal]",
+            "took place [EVENT_df6c73f629d70ad5bb46008becabf98c, other]",
+            "suppressed [EVENT_eda9d689cdde7c76dcf5f38b9b6a32f5, causal]",
+            "attended [EVENT_436c7ac9d3cbf65d108706d1ec4886b2, other]",
+            "deaths [EVENT_46879601d6d059e6d9e035055e7eb3a9, causal]",
+            "arrest [EVENT_7dc8583402c5117145d6faac27cfd44c, causal]",
+            "blew up [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]",
+            "struggle [EVENT_3c87803a48d80ac351c46cb3fb6306d2, other]",
+            "demonstrated [EVENT_445243c5b1be92c677b75b087527a9ee, other]",
+            "began [EVENT_299ff65d7d28c34dd2826b4078d98379, other]",
+            "ending [EVENT_78df899294bd8b050b26d75fef0d0953, causal]",
+            "created [EVENT_85522dd212aed7802ba94b8e8fa70b28, other]",
+            "sent [EVENT_caed51933231ec12d95b22b44cab4bcf, other]",
+            "reforms [EVENT_b0a947af233d05aa6e7b0a3c483b96d1, causal]",
+            "hampered [EVENT_3339f17a823c4859083433245863ccea, causal]",
+            "erupted [EVENT_cc04be6fbc0850ecdd136f27926c5a83, causal]",
+            "destruction [EVENT_c5b39feca87a531902f5a4f6b8095c38, other]"
+          ],
+          "vis_any_pre_pct": 0.0,
+          "vis_all_pre_pct": 0.0,
+          "edges_both_masked_pre": 12,
+          "total_undir_edges": 12,
+          "corrupted_excerpt": "The 1962 Rang<mask> University<mask> were a series of marches , demonstrations<mask> and protests against stricter campus<mask> , the end of the system of university self<mask>administration , and the policy of the new military regime of<mask> Ne Win . The amnesty<mask><mask><mask> in Rangoon , Burma ( Myanmar ) on 7\u20138 July 1962 . On 7 July 1962 , the military regime violently<mask><mask> student demonstration at Rangoon University<mask> by some 2,000 students . This resulted in the<mask> of more than<mask> hundred , and the<mask> of more than 3,000 students according to unofficial but reliable sources . However , official government statements put the",
+          "protected_partners": [],
+          "coordinated_pairs": []
+        }
+      }
+    }
+  ]
+}

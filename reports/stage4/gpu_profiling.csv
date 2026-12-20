@@ -1,0 +1,11 @@
+microbatch_size,batching_mode,fp16,measured_steps,oom,numerically_stable,peak_allocated_mb,peak_reserved_mb,mean_fwd_bwd_ms,mean_opt_step_ms,windows_per_second,pairs_per_second,nonpad_token_ratio,padding_overhead_pct,gpu_utilization_pct,gpu_temperature_c,gpu_power_draw_w
+1,dynamic_shuffle,True,10,False,True,1577.5,1706.0,23.94,31.94,17.9,13948.1,1.0,0.0,76.0,55.0,39.76
+1,length_grouped,True,10,False,True,1574.7,1714.0,22.46,31.9,18.4,12105.8,1.0,0.0,34.0,56.0,42.22
+2,dynamic_shuffle,True,10,False,True,1588.4,1740.0,29.77,31.9,32.43,26702.2,0.8017,19.83,76.0,58.0,45.79
+2,length_grouped,True,10,False,True,1588.3,1750.0,25.92,31.77,34.67,25552.8,0.9887,1.13,64.0,58.0,45.96
+4,dynamic_shuffle,True,10,False,True,1600.5,1838.0,48.25,31.53,50.14,42663.0,0.7109,28.91,95.0,59.0,64.17
+4,length_grouped,True,10,False,True,1591.2,1868.0,38.78,32.01,56.5,37576.9,0.9863,1.37,92.0,59.0,55.01
+8,dynamic_shuffle,True,10,False,True,2003.2,2290.0,97.28,31.88,61.94,50421.4,0.651,34.9,94.0,60.0,68.63
+8,length_grouped,True,10,False,True,1992.7,2098.0,53.68,32.05,93.32,45534.4,0.9687,3.13,92.0,61.0,68.04
+4,dense_stress,True,3,False,True,1677.2,1906.0,66.71,31.81,40.6,170521.0,0.9933,0.67,20.0,58.0,37.97
+8,dense_stress,True,3,False,True,2251.4,2440.0,143.48,31.55,45.71,173414.7,0.9849,1.51,98.0,61.0,52.71

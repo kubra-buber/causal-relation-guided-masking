@@ -1,0 +1,17 @@
+{
+  "mode": "finetuned",
+  "readout_tag": "relational_h128",
+  "pair_representation": "relational",
+  "mlp_hidden_size": 128,
+  "condition": "M4",
+  "seed": 2026,
+  "best_epoch": 5,
+  "epochs_run": 7,
+  "optimizer_steps_total": 1309,
+  "train_seconds": 67.055,
+  "checkpoint_dir": "checkpoints/stage9b/downstream/relational_h128/M4/finetuned_seed2026",
+  "checkpoint_sha256": "fb1b7a83e903c79f324c2637c2b515eb619280ee51657a96563527d4e7e42f4b",
+  "predictions_path": "reports/stage9b/predictions/finetuned_relational_h128_M4_s2026.jsonl",
+  "nonfinite_skips": 0,
+  "reused_from": "trained_stage9b"
+}

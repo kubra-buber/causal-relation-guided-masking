@@ -1,0 +1,43 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 3
+
+inputs:
+  splits_dir: "data/splits"
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  held_out_eval_parsed_jsonl: "data/processed/held_out_eval_parsed.jsonl"
+  # held_out_eval is mechanically preprocessed with the frozen protocol,
+  # checked strictly for structural integrity, and NEVER used for model selection,
+  # baseline evaluation, or design decisions.
+
+tokenizer:
+  model_name: "distilroberta-base"
+  use_fast: true
+  add_prefix_space: true
+
+windowing:
+  max_length: 512
+  overlap_fraction: 0.0
+
+downstream:
+  processed_dir: "data/processed/downstream"
+  causal_relation_types: ["CAUSE", "PRECONDITION"]
+  exclude_same_event_pairs: true
+  primary_aggregation: "mean_logit"
+  secondary_aggregation: "max_logit"
+  default_threshold: 0.50
+  imbalance:
+    primary_strategy: "class_weighted_bce_all_pairs"
+    diagnostic_neg_ratios: [5, 10]
+  bootstrap:
+    num_resamples: 1000
+    confidence_level: 0.95
+    seed: 42
+  collator_benchmark:
+    batch_sizes: [4, 8, 16]
+    hidden_size: 768
+
+outputs:
+  report_dir: "reports/stage3"
+  figures_dir: "reports/stage3/figures"

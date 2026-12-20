@@ -1,0 +1,4 @@
+split,num_docs,num_sentences,num_words,num_events,num_mentions,num_causal_relations,num_cause_relations,num_precondition_relations,num_causal_events,causal_event_fraction,num_causal_mentions,causal_mention_fraction,docs_without_causal_relations,docs_without_causal_fraction,docs_all_events_causal,docs_all_events_causal_fraction,annotation_issues
+train,2622,29262,752110,61348,66743,32811,6197,26614,29834,0.4863076220903697,33135,0.496456557241958,80,0.03051106025934401,36,0.013729977116704805,0
+internal_dev,291,3169,80076,6636,7196,3505,600,2905,3205,0.48297166968053046,3521,0.4892996108949416,5,0.01718213058419244,6,0.020618556701030927,0
+held_out_eval,710,8042,204556,16301,17780,9698,1623,8075,8214,0.5038954665357953,9143,0.5142294713160855,22,0.030985915492957747,7,0.009859154929577466,0

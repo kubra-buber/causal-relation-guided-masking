@@ -1,0 +1,80 @@
+project:
+  name: causal-relation-guided-mlm
+  stage: 7
+
+inputs:
+  raw_train_jsonl: "data/raw/maven_ere/MAVEN_ERE/train.jsonl"
+  splits_manifest_json: "data/splits/split_manifest.json"
+  train_parsed_jsonl: "data/processed/train_parsed.jsonl"
+  internal_dev_parsed_jsonl: "data/processed/internal_dev_parsed.jsonl"
+  train_windows_jsonl: "data/processed/train_windows_L512_O00.jsonl"
+  internal_dev_fixed_mlm_masks_jsonl: "data/processed/internal_dev_fixed_mlm_masks_L512_O00.jsonl"
+  downstream_dir: "data/processed/downstream"
+  downstream_manifest_json: "data/processed/downstream/manifest.json"
+  stage5_config_yaml: "configs/stage5.yaml"
+  stage4_config_yaml: "configs/stage4.yaml"
+  stage6_config_yaml: "configs/stage6.yaml"
+  stage5_checkpoint_manifest: "reports/stage5/checkpoint_manifest.json"
+  stage5_masking_audit_csv: "reports/stage5/training_masking_audit.csv"
+  stage5_summary_json: "reports/stage5/summary.json"
+  stage6_summary_json: "reports/stage6/summary.json"
+  stage6_fairness_audit_json: "reports/stage6/fairness_audit.json"
+  stage6_raw_run_records_json: "reports/stage6/raw_run_records.json"
+  stage6_baseline_comparison_csv: "reports/stage6/baseline_comparison.csv"
+  stage6_participant_group_fpr_csv: "reports/stage6/participant_group_fpr.csv"
+  stage6_directional_diagnostics_csv: "reports/stage6/directional_diagnostics.csv"
+  # held_out_eval is NEVER loaded or accessed during Stage 7.
+
+checkpoints:
+  base_encoder: "distilroberta-base"
+  mlm_seed42:
+    M0: "distilroberta-base"
+    M1: "checkpoints/stage5/M1/seed42"
+    M2: "checkpoints/stage5/M2/seed42"
+    M3: "checkpoints/stage5/M3/seed42"
+    M4: "checkpoints/stage5/M4/seed42"
+  frozen_seed42:
+    M0: "checkpoints/stage4/M0/frozen_seed42"
+    M1: "checkpoints/stage6/M1/frozen_seed42"
+    M2: "checkpoints/stage6/M2/frozen_seed42"
+    M3: "checkpoints/stage6/M3/frozen_seed42"
+    M4: "checkpoints/stage6/M4/frozen_seed42"
+  finetuned_seed42:
+    M0: "checkpoints/stage4/M0/finetuned_seed42"
+    M1: "checkpoints/stage6/M1/finetuned_seed42"
+    M2: "checkpoints/stage6/M2/finetuned_seed42"
+    M3: "checkpoints/stage6/M3/finetuned_seed42"
+    M4: "checkpoints/stage6/M4/finetuned_seed42"
+
+predictions:
+  frozen_seed42:
+    M0: "reports/stage4/predictions_m0_frozen_seed42_dev.jsonl"
+    M1: "reports/stage6/mention_predictions/predictions_M1_frozen_seed42_dev.jsonl"
+    M2: "reports/stage6/mention_predictions/predictions_M2_frozen_seed42_dev.jsonl"
+    M3: "reports/stage6/mention_predictions/predictions_M3_frozen_seed42_dev.jsonl"
+    M4: "reports/stage6/mention_predictions/predictions_M4_frozen_seed42_dev.jsonl"
+  finetuned_seed42:
+    M0: "reports/stage4/predictions_m0_finetuned_seed42_dev.jsonl"
+    M1: "reports/stage6/mention_predictions/predictions_M1_finetuned_seed42_dev.jsonl"
+    M2: "reports/stage6/mention_predictions/predictions_M2_finetuned_seed42_dev.jsonl"
+    M3: "reports/stage6/mention_predictions/predictions_M3_finetuned_seed42_dev.jsonl"
+    M4: "reports/stage6/mention_predictions/predictions_M4_finetuned_seed42_dev.jsonl"
+
+audit:
+  seed: 42
+  num_traced_relations: 8
+  masking_spotcheck_windows: 200
+  repr_batch_size: 16
+  repr_train_sample_windows: 322
+  repr_non_event_tokens_per_window: 16
+  repr_cka_max_samples: 3000
+  probe_layers_participation: [1, 2, 3, 4, 5, 6]
+  probe_layers_pair: [2, 4, 6]
+  probe_pair_max_train_neg_per_pos: 5
+  probe_logreg_c: 1.0
+  probe_logreg_max_iter: 1000
+  bootstrap_resamples: 2000
+
+outputs:
+  report_dir: "reports/stage7"
+  figures_dir: "reports/stage7/figures"

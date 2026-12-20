@@ -1,0 +1,235 @@
+{
+  "generated_utc": "2026-12-18T09:34:00.998893+00:00",
+  "test_topics_accessed": false,
+  "runs": {
+    "frozen": {
+      "mode": "frozen",
+      "condition": "M0",
+      "seed": 42,
+      "fold": 0,
+      "pos_weight": 3.2766,
+      "best_epoch": 12,
+      "dev_selected_threshold": 0.36,
+      "dev_e2e_f1": 0.38009,
+      "dev_e2e_ap": 0.371699,
+      "init_pair_head_sha256": "e8b94e400866edd1e9842ad4e2af3c932532c691d83fd8a77961109a61d70da0",
+      "frozen_encoder_immutable": true,
+      "nonfinite_skips": 0,
+      "peak_vram_mb": 493.73,
+      "wall_seconds": 8.853,
+      "num_test_predictions": 0,
+      "predictions_path": null,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.666757,
+          "dev_e2e_f1": 0.26285,
+          "dev_e2e_ap": 0.18032,
+          "dev_thr": 0.38
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.483658,
+          "dev_e2e_f1": 0.257709,
+          "dev_e2e_ap": 0.189504,
+          "dev_thr": 0.36
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.435269,
+          "dev_e2e_f1": 0.280954,
+          "dev_e2e_ap": 0.223201,
+          "dev_thr": 0.38
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.396711,
+          "dev_e2e_f1": 0.29294,
+          "dev_e2e_ap": 0.263542,
+          "dev_thr": 0.78
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.379219,
+          "dev_e2e_f1": 0.343832,
+          "dev_e2e_ap": 0.350497,
+          "dev_thr": 0.5
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.359628,
+          "dev_e2e_f1": 0.341533,
+          "dev_e2e_ap": 0.341193,
+          "dev_thr": 0.32
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.344018,
+          "dev_e2e_f1": 0.338897,
+          "dev_e2e_ap": 0.331121,
+          "dev_thr": 0.42
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.338012,
+          "dev_e2e_f1": 0.370889,
+          "dev_e2e_ap": 0.365846,
+          "dev_thr": 0.4
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.328793,
+          "dev_e2e_f1": 0.37066,
+          "dev_e2e_ap": 0.373082,
+          "dev_thr": 0.56
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.32316,
+          "dev_e2e_f1": 0.374603,
+          "dev_e2e_ap": 0.374381,
+          "dev_thr": 0.32
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.308084,
+          "dev_e2e_f1": 0.358923,
+          "dev_e2e_ap": 0.35091,
+          "dev_thr": 0.38
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.300167,
+          "dev_e2e_f1": 0.38009,
+          "dev_e2e_ap": 0.371699,
+          "dev_thr": 0.36
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.294502,
+          "dev_e2e_f1": 0.373909,
+          "dev_e2e_ap": 0.364895,
+          "dev_thr": 0.38
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.290082,
+          "dev_e2e_f1": 0.378692,
+          "dev_e2e_ap": 0.368594,
+          "dev_thr": 0.44
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.288025,
+          "dev_e2e_f1": 0.378289,
+          "dev_e2e_ap": 0.368372,
+          "dev_thr": 0.38
+        }
+      ]
+    },
+    "finetuned": {
+      "mode": "finetuned",
+      "condition": "M0",
+      "seed": 42,
+      "fold": 0,
+      "pos_weight": 3.2766,
+      "best_epoch": 8,
+      "dev_selected_threshold": 0.38,
+      "dev_e2e_f1": 0.4,
+      "dev_e2e_ap": 0.379911,
+      "init_pair_head_sha256": "e8b94e400866edd1e9842ad4e2af3c932532c691d83fd8a77961109a61d70da0",
+      "frozen_encoder_immutable": null,
+      "nonfinite_skips": 0,
+      "peak_vram_mb": 1957.66,
+      "wall_seconds": 42.355,
+      "num_test_predictions": 0,
+      "predictions_path": null,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.699561,
+          "dev_e2e_f1": 0.264075,
+          "dev_e2e_ap": 0.186602,
+          "dev_thr": 0.36
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.486232,
+          "dev_e2e_f1": 0.29249,
+          "dev_e2e_ap": 0.21012,
+          "dev_thr": 0.4
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.406786,
+          "dev_e2e_f1": 0.315328,
+          "dev_e2e_ap": 0.235172,
+          "dev_thr": 0.52
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.374905,
+          "dev_e2e_f1": 0.329655,
+          "dev_e2e_ap": 0.331786,
+          "dev_thr": 0.18
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.326224,
+          "dev_e2e_f1": 0.365134,
+          "dev_e2e_ap": 0.361259,
+          "dev_thr": 0.28
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.288633,
+          "dev_e2e_f1": 0.373256,
+          "dev_e2e_ap": 0.359694,
+          "dev_thr": 0.3
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.262405,
+          "dev_e2e_f1": 0.384,
+          "dev_e2e_ap": 0.363331,
+          "dev_thr": 0.32
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.232066,
+          "dev_e2e_f1": 0.4,
+          "dev_e2e_ap": 0.379911,
+          "dev_thr": 0.38
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.214024,
+          "dev_e2e_f1": 0.399568,
+          "dev_e2e_ap": 0.385575,
+          "dev_thr": 0.24
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.197548,
+          "dev_e2e_f1": 0.396794,
+          "dev_e2e_ap": 0.386732,
+          "dev_thr": 0.38
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.184186,
+          "dev_e2e_f1": 0.397246,
+          "dev_e2e_ap": 0.385653,
+          "dev_thr": 0.18
+        }
+      ]
+    }
+  },
+  "runtime_estimates_minutes": {
+    "primary_120_runs_1gpu_min": 51.21,
+    "primary_120_runs_2gpu_min": 25.6,
+    "full_270_runs_1gpu_min": 115.22,
+    "full_270_runs_2gpu_min": 57.61
+  },
+  "elapsed_seconds": 53.383
+}
